@@ -1,12 +1,122 @@
 {
   "weekId": "2026-11-09",
-  "weekLabel": "2026.11.09 ~ 2026.11.09",
-  "searchAnalysis": "**11월 9일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 실행, 검색 색인 지연). 목요일 run에서 확장 예정.",
+  "weekLabel": "2026.11.09 ~ 2026.11.15",
+  "searchAnalysis": "**11월 9일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 실행, 검색 색인 지연). 목요일 run에서 확장 예정.\n**11월 12일(목) 수집:** 11/9~11/12 범위 11건(뉴스룸 9건 + 검색 2건). 주요: SOLUM 프랑크푸르트 KISIDE 플래그십(ESL·e-paper 리테일 미디어), 한샤우 Merlin 스마트카트 RTIH 수상, 모리슨스 미디어 그룹 편의점 1,700곳 RMN 확대, 디치코&선즈 심비 전 매장 확대(결품 -35%), 미 CISA·FBI 냉장설비 해킹 경보, 스캔디트 재고 데이터 신뢰도 조사, OBI-블루욘더, ENOC 저스트 워크 아웃, 울워스 얼굴인식 시험, 아식스 재고 드론, 아마존 스마트 글라스. [커버리지] Hanshow=방문·1건(+소급1) / Vusion=방문·무기사(최신 11/4 기수집) / Pricer=방문·무기사(최신 10/22) / ZKONG=무기사(최신 9/23) / SOLUM=SPA차단→Retail Optimiser·GroceryTradeNews로 대체 1건 / EInk=날짜없음·신규 ESL글 없음 / RTIH=/home·ESLs·Retail media·Stores·Hanshow 태그 방문(최신 11/11)·6건 / Retail Optimiser=방문(최신 11/11)·1건 / Retail Dive·Grocery Dive=방문(최신 11/10)·2건 / Supermarket News=방문(최신 11/6) / Retail Detail=방문(최신 11/10)·무관련 / ESM=날짜 미표기(개별 확인→소급1) / Digitimes=무관련. [STALE:Progressive Grocer 2024 헤드라인→검색 대체] [STALE:Chain Store Age news-briefs 최신 11/3→검색 대체] [실패] Google News RSS=robots 차단, The Grocer=client_error→site: 검색 대체, Talking Retail/Retail Bulletin 차단→RTIH 원문 사용. [제외] Retail Optimiser 11/10 월마트-심보틱 기사는 10/30 기수집 뉴스의 재보도. [감사] RTIH·ESM·Retail/Grocery Dive·The Grocer site: 대조 결과 범위 내 추가 미수집 0건.",
   "sections": {
-    "industryTrends": [],
-    "customerAdoption": {},
-    "majorCompanies": [],
-    "solutionProviders": [],
-    "technology": []
+    "industryTrends": [
+      {
+        "title": "미국 CISA·FBI, 유럽 슈퍼마켓 냉장설비 해킹 확산에 '인터넷 노출 냉장 제어기' 긴급 보안 경보",
+        "summary": "• 미국 사이버보안·인프라보안청(CISA)과 FBI가 USDA·HHS·교통부와 함께 인터넷에 노출된 산업용 냉장·콜드체인 모니터링 시스템이 원격 해킹 위험에 처했다며 공동 성명을 냈다.\n• 10월 초 프랑스 수백 개 식료품점의 냉장 제어기(PLC)가 해킹돼 온도가 120°F(약 49°C)까지 올라 화재·식품 폐기·수백만 달러 피해가 발생했고, 수주 뒤 유럽 여러 국가 대형 체인에서 2차 공격(제상 모드 강제 전환)이 이어졌다.\n• 유럽 2차 공격에서는 스웨덴 ICA 23개점·Coop 7개점, 독일 에데카, 벨기에 까르푸 15개점 등이 피해를 입었고 댄포스(Danfoss) 시스템이 표적이 됐다(ESM 11/3 보도).\n• 당국은 제어 장비를 공용 인터넷에서 분리하고 펌웨어를 최신화하며 이상 징후를 즉시 신고하라고 권고했다.",
+        "implications": "[🔴 위협] 매장 IoT 기기가 실제 물리적 피해로 이어지는 공격 표적이 되면서, 수만~수십만 개 무선 단말을 운영하는 ESL·디지털 사이니지 인프라에도 보안 검증 요구가 커질 수 있다. [⚡ 액션] SOLUM ESL 게이트웨이·서버의 네트워크 분리, 펌웨어 서명·암호화, 보안 인증 현황을 영업 자료로 정리해 유통사 IT 보안 심사에 선제 대응할 필요가 있다.",
+        "imageUrl": "https://imgproxy.divecdn.com/8d3yZ_M0jQcenMuWJm2moBP8z9xmzwcjgNIKXur55CQ/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NZWlqZXJfQ2FyYm9uX0VtaXNzaW9ucy5qcGc=.webp",
+        "pubDate": "2026-11-10",
+        "sourceUrl": "https://www.grocerydive.com/news/cisa-cybersecurity-grocery-refrigeration-attacks/874208/",
+        "sourceName": "Grocery Dive"
+      }
+    ],
+    "customerAdoption": {
+      "슈퍼마켓": [
+        {
+          "title": "미국 디치코&선즈, 시범 운영 후 심비 '스토어 인텔리전스' 전 매장 확대…결품 35% 감소",
+          "summary": "• 뉴욕·코네티컷에서 12개 매장을 운영하는 식료품 체인 디치코&선즈(DeCicco & Sons)가 심비(Simbe)의 선반 스캔 로봇 '탤리(Tally)' 기반 스토어 인텔리전스를 전 매장으로 확대한다.\n• 시범 매장에서 도입 60일 만에 결품이 35% 줄었고, 품목별 평균 결품 지속 시간은 최대 28% 단축됐다.\n• 탤리가 하루 여러 차례 선반 상태를 촬영하고, 선반 데이터·통로 이미지·위치 정보를 API로 기존 시스템에 연동한다.\n• 심비는 약 12개국 75개 이상 리테일 배너, 3,000개 이상 매장과 계약했다고 밝혔다(크로거·BJ's 등).",
+          "implications": "[🔵 트렌드] 중소 지역 체인까지 선반 비전 로봇을 '전 매장' 단위로 확대하며 온셸프 가용성 데이터가 표준 인프라로 자리잡고 있다. [🟢 기회] SOLUM-심비 유럽 파트너십을 미국으로 넓혀, 로봇이 감지한 결품·가격 불일치를 ESL LED·화면으로 즉시 표시하는 연동 패키지를 지역 체인에 제안할 수 있다.",
+          "imageUrl": "",
+          "pubDate": "2026-11-10",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/10/us-retailer-decicco-sons-expands-simbe-store-intelligence-technology-roll-out-following-pilot",
+          "sourceName": "Retail Technology Innovation Hub"
+        }
+      ],
+      "DIY/홈": [
+        {
+          "title": "독일 OBI, 블루욘더 도입해 유럽 660여 개 매장 수요예측·자동 보충 통합",
+          "summary": "• 유럽 DIY·홈가든 유통사 OBI 그룹이 블루욘더(Blue Yonder)의 수요 계획(Demand Planning)과 엔드투엔드 보충 솔루션을 매장·물류센터에 도입한다.\n• 매장부터 순차 적용해 10개국 660개 이상 전 매장으로 확대할 계획이다.\n• 여러 시스템을 단일 플랫폼으로 통합하고 AI 기반 예측과 물류센터→매장 선반 자동 보충을 구현한다.",
+          "implications": "[🔵 트렌드] 유럽 DIY 대형사가 AI 예측·보충을 통합하면서 매장 선반 단위의 실시간 재고·가격 데이터 수요가 커지고 있다. [🟢 기회] OBI는 대형 DIY 채널로, 보충 시스템과 연동되는 ESL(피킹 지시·재고 표시)·선반 비전을 결합한 매장 실행 솔루션 영업 기회가 있다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32072/OBI.png",
+          "pubDate": "2026-11-11",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/11/obi-group-taps-blue-yonder-technology-to-unify-demand-planning-and-replenishment-across-european-stores",
+          "sourceName": "Retail Technology Innovation Hub"
+        }
+      ],
+      "편의점": [
+        {
+          "title": "UAE ENOC, 두바이 신규 'ZOOM' 매장에 아마존 '저스트 워크 아웃' 도입…중동 첫 사례",
+          "summary": "• 에미레이트 국영석유회사 그룹(ENOC)이 두바이 시티워크 맞은편 ZOOM 편의점에 아마존의 무인결제 기술 '저스트 워크 아웃(Just Walk Out)'을 적용했다.\n• AWS는 이번 매장이 중동 최초의 저스트 워크 아웃 도입 사례라고 밝혔다.\n• 카메라·센서로 고객이 집은 상품을 인식해 계산대 없이 퇴장하면 자동 결제된다.",
+          "implications": "[🔵 트렌드] 중동 주유소·편의점 채널에서도 체크아웃 프리 매장이 확산되며 매장 무인화·디지털화 투자가 이어지고 있다. [🟢 기회] 무인 매장은 가격 표시를 전량 전자화해야 하므로, 중동 편의점·주유소 체인을 대상으로 ESL+무인결제 연동 레퍼런스를 확보할 여지가 있다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32037/ENOC.jpeg",
+          "pubDate": "2026-11-09",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/9/emirates-national-oil-company-group-enoc-taps-amazon-just-walk-out-technology-at-new-dubai-store",
+          "sourceName": "Retail Technology Innovation Hub"
+        }
+      ]
+    },
+    "majorCompanies": [
+      {
+        "title": "모리슨스 미디어 그룹, 리테일 미디어를 편의점 '모리슨스 데일리' 1,700개점으로 확대",
+        "summary": "• 영국 모리슨스의 리테일 미디어 조직 모리슨스 미디어 그룹(MMG)이 약 1,700개 편의점(Morrisons Daily)을 리테일 미디어 상품에 편입한다.\n• SMG의 리테일 미디어 역량과 모리슨스의 1st 파티 데이터 생태계 'MoreViu'를 결합해 캠페인을 기획한다.\n• 모리슨스는 2026 RTIH 이노베이션 어워드 종합 우승사로, 5개 매장 '카트 컨트롤' 프로그램으로 연 82.1톤 CO₂e 절감 효과도 공개했다.",
+        "implications": "[🔵 트렌드] 대형 슈퍼마켓 중심이던 인스토어 리테일 미디어가 소형 편의점 네트워크까지 확장되고 있다. [🟢 기회] 모리슨스는 뷰전 ESL 전 매장 도입사이지만 편의점 포맷은 공간 제약상 선반 엣지 디스플레이·전자종이 광고 수요가 커질 수 있어, SOLUM의 리테일 미디어 하드웨어(Newton 디스플레이·대형 e-paper) 제안 여지를 점검할 만하다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32080/UNP-Morrisons-Daily-47046-Castleford015.JPG",
+        "pubDate": "2026-11-11",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/11/morrisons-media-group-announces-retail-media-proposition-expansion-across-1700-convenience-stores",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "호주 울워스, 캔버라 2개 매장서 얼굴인식 기술 시험 추진…매장 내 폭력 대응",
+        "summary": "• 울워스가 캔버라 워든·궁갈린 매장에서 얼굴인식 카메라 시험 운영을 계획 중이며, 직원 협의 후 11월 30일 시작 예정이다.\n• 입장 고객을 감시 명단과 대조하고 중앙 직원 2명이 일치 여부를 확인한 뒤 매장에 알리며, 불일치 데이터는 1초 내 삭제한다.\n• 울워스는 2025년 전국에서 폭력·위협 사건 6,300건 이상을 기록했고, 약 30%가 상습범 관련이었다.\n• 호주에서는 버닝스의 얼굴인식 사용이 2026년 2월 행정심판에서 적법 판단을 받은 바 있다.",
+        "implications": "[🔵 트렌드] 매장 내 카메라·비전 인프라가 보안 용도로 확대되면서 개인정보·감시 이슈도 함께 부각되고 있다. [🔴 위협] '감시 가격' 논란처럼 매장 기술 전반에 대한 소비자 감시 우려가 ESL로 번질 수 있어, 개인정보를 쓰지 않는 ESL 운영 원칙을 명확히 소통할 필요가 있다.",
+        "imageUrl": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/35sFyBanpD896MKnAH5FRtj/1a2127c4-5632-46ac-9c78-40625f963da7.jpg/r0_213_4104_2368_w1200_h630_fmax.jpg",
+        "pubDate": "2026-11-10",
+        "sourceUrl": "https://canberratimes.com.au/story/9388467/woolworths-plans-technology-trial-in-two-act-stores-to-curb-crime",
+        "sourceName": "The Canberra Times"
+      }
+    ],
+    "solutionProviders": [
+      {
+        "title": "SOLUM, 프랑크푸르트에 'KISIDE' 플래그십 매장 오픈…ESL·전자종이로 리테일 미디어 시연",
+        "summary": "• SOLUM이 독일 프랑크푸르트 노르트베스트첸트룸에 K-뷰티 큐레이션 플랫폼 'KISIDE'의 첫 유럽(독일) 플래그십 매장을 열었다. 운영은 파트너사 에볼럭(Evoluck GmbH)이 맡는다.\n• 매장에는 ESL, 브랜드 스토리를 보여주는 선반 엣지 디스플레이, 브랜드 캠페인용 대형 e-paper 디스플레이가 설치돼 운영사의 리테일 미디어 수익원 역할도 한다.\n• 향후 AI 피부 분석 태블릿이 추천 제품을 고르면 해당 선반 라벨 LED가 켜지는 기능을 도입할 계획이다.\n• SOLUM은 KISIDE가 36개국 45개 이상 유통 파트너를 통해 5만9천여 곳에 숍인숍·팝업 형태로 진출했다고 밝혔다.",
+        "implications": "[🟢 기회] 자사 ESL·사이니지·e-paper를 실제 매장에서 상업적으로 운영하는 쇼케이스로, 유럽 유통사 대상 리테일 미디어·ESL 통합 데모 거점으로 활용할 수 있다. [⚡ 액션] AI 피부 분석–ESL LED 연동 등 체험형 사례를 정량 성과(매출·광고 수익)와 함께 레퍼런스화하는 것이 중요하다.",
+        "imageUrl": "https://retail-optimiser.de/wp-content/uploads/2026/11/KISIDE_1024.jpg",
+        "pubDate": "2026-11-11",
+        "sourceUrl": "https://retail-optimiser.de/en/solum-opens-kiside-flagship-store-in-frankfurt/",
+        "sourceName": "Retail Optimiser"
+      },
+      {
+        "title": "한샤우, 스마트카트 'Merlin'으로 2026 RTIH 이노베이션 어워드 리테일 미디어 혁신상 수상",
+        "summary": "• 한샤우가 shopreme·Lucky cart와 공동 개발한 Merlin 스마트카트 솔루션으로 올해 신설된 '리테일 미디어 혁신' 부문을 수상했다고 11월 11일 발표했다.\n• 한샤우는 스마트카트 하드웨어와 인스토어 디지털 인프라를, shopreme은 셀프 체크아웃·유통사 시스템 연동 소프트웨어를, Lucky cart는 개인화·리테일 미디어 기능을 맡는다.\n• 기존 카트에 부착하는 클립온 방식이라 대규모 인프라 교체 없이 디지털 쇼핑·매장 광고를 도입할 수 있다.\n• 심사위원단에는 월마트·아마존·부츠 등 유통사 관계자가 참여했다.",
+        "implications": "[🔴 위협] 한샤우가 ESL을 넘어 스마트카트 기반 인스토어 미디어로 영역을 넓히며, 인스타카트 Caper 철수로 생긴 스마트카트 공백을 선점하려 하고 있다. [⚡ 액션] SOLUM도 ESL·선반 디스플레이·카트/모바일을 잇는 리테일 미디어 접점 전략과 파트너 생태계(셀프체크아웃·광고 플랫폼)를 정비할 필요가 있다.",
+        "imageUrl": "https://storage.hanshow.com/production/storage/images/pages/news/press-releases/202611%20RTIH%20innovation%20awards/获奖图片/RTIH%20innovation%20awards_Hanshow.jpg",
+        "pubDate": "2026-11-11",
+        "sourceUrl": "https://www.hanshow.com/en/news/hanshow-wins-2026-rtih-innovation-award-for-merlin-smart-cart-with-shopreme-and-lucky-cart",
+        "sourceName": "Hanshow"
+      }
+    ],
+    "technology": [
+      {
+        "title": "스캔디트 조사: 매장 재고 데이터, 실제 선반과 일치하는 비율 46%에 그쳐…AI 투자 리스크 경고",
+        "summary": "• 스캔디트가 사피오 리서치에 의뢰해 7개국(미·독·영·프·이·캐·폴) 대형 유통사 매장 직원 2,200명을 조사한 결과, 재고 정보가 실제 선반과 일치하는 비율은 46%였다.\n• 매장 데이터를 완전히 신뢰한다는 응답은 8%(영국 3%)에 불과했고, 직원들은 주당 평균 5.85회 수동 재고 확인을 했다.\n• 영국 직원은 신뢰할 수 있는 데이터가 있으면 주당 3.96시간을 절약할 수 있어, 직원 1만 명 기준 연 2,300만 파운드 인건비에 해당한다.\n• 데이터가 부정확하면 AI 투자 효과도 떨어진다는 점을 강조했다.",
+        "implications": "[🔵 트렌드] '정확한 선반 데이터'가 매장 AI의 전제 조건으로 부각되고 있다. [🟢 기회] ESL+선반 카메라·NFC 기반 실시간 재고·가격 동기화는 이 데이터 신뢰 문제를 직접 해결하는 가치 제안이므로, 해당 수치를 영업 근거로 활용할 수 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32056/sainsburys-colleague-restocking-apples.jpg",
+        "pubDate": "2026-11-10",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/10/scandit-research-flags-ai-investment-risks-as-stock-data-wrong-more-often-than-right",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "아식스, 멤피스 물류센터에 코버스 로보틱스 재고 드론 도입…고위험 구역 재고조사 6배 증가",
+        "summary": "• 아식스가 미국 멤피스 인근 바이할리아 물류센터에 코버스 로보틱스의 자율 재고 드론 'Corvus One'을 도입했다.\n• 약 4만4천 SKU, 신발 230만 켤레 등 300만 개 가까운 재고를 대상으로 매일 밤 7회 비행하며, 고위험 2개 구역 실사 주기를 연 2회에서 월 1회로 늘렸다.\n• 분실 재고 회수 속도가 약 60% 빨라졌고 월 200시간의 수작업 재고조사를 다른 업무로 돌렸다.\n• 재고 신뢰도가 높아져 온라인 마켓플레이스에 보류하던 재고(100개 중 12~15개)를 전량 노출하게 됐다.",
+        "implications": "[🔵 트렌드] 컴퓨터 비전 기반 자율 재고 실사가 매장에 이어 물류센터로 확산되는 인접 트렌드다. 매장–물류 재고 정확도가 높아질수록 선반 단위 실시간 표시(ESL)의 가치도 커진다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32069/asics-dark-drone-shot-aisle-full.jpg",
+        "pubDate": "2026-11-11",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/11/asics-deploys-corvus-robotics-drones-to-manage-inventory-for-three-million-plus-shoes-in-dc-outside-memphis",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "아마존, 배송기사용 스마트 글라스 수천 대 배치…2027년 말까지 2만 대 이상 목표",
+        "summary": "• 아마존이 올해 배송기사용 스마트 글라스 5,000대를 배치하고 2027년 말까지 2만 대 이상으로 늘릴 계획이다.\n• 300개 이상 배송 파트너사의 기사 수백 명이 지난해부터 사용해 왔으며, 착용은 선택 사항이다.\n• 시야에 내비게이션·출입 코드·배송 지시를 표시하고 반려동물 경고, 주소 불일치 경고 기능을 제공한다.\n• 얼굴·번호판은 자동 비식별화되며 영상·음성은 녹화하지 않는다.",
+        "implications": "[🔵 트렌드] 현장 작업자용 웨어러블·AR이 배송에서 상용화 단계로 접어들었다. 인접 트렌드로, 매장 직원 웨어러블과 ESL(피킹·보충 위치 표시) 연동 시나리오를 검토할 만하다.",
+        "imageUrl": "https://imgproxy.divecdn.com/nNNWxO0hVr3x8HuQMaDfxae5maUbb0zjnC9DOdTLNl4/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hbWF6b25nbGFzc2VzMi5qcGc=.webp",
+        "pubDate": "2026-11-09",
+        "sourceUrl": "https://www.retaildive.com/news/amazon-deploys-thousands-of-smart-glasses-to-delivery-drivers/873762/",
+        "sourceName": "Retail Dive"
+      }
+    ]
   }
 }

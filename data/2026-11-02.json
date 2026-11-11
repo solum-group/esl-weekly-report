@@ -1,7 +1,7 @@
 {
   "weekId": "2026-11-02",
   "weekLabel": "2026.11.02 ~ 2026.11.08",
-  "searchAnalysis": "**11월 9일(월) 수집:** 11/2~11/8 범위 5건(11/3~11/5; 목요일 run 누락분 포함). 주요: M&S의 뷰전 커넥티드 스토어 도입, RTIH 어워드(뷰전·프라이서·SOLUM·한샤우 수상), JD스포츠 RFID. [커버리지] RTIH=/home·ESLs 태그·주간요약 방문(최신 11/8) / Retail Dive·Grocery Dive·Vusion·SOLUM·Retail Optimiser=WebFetch 권한 미응답(PROVENANCE_REQUIRED)으로 미확인 / Hanshow·Pricer·ZKONG·Google News RSS=검색 대체·범위 내 PR 미확인. [감사] 11/9 이후 신규는 검색상 미확인.\n[재점검 11/9] Retail Optimiser·Grocery Dive·Retail Dive·Vusion 뉴스룸 열람 성공. Kroger RFID·비전, Salling 휴머노이드 2건 추가. M&S-Vusion은 Retail Optimiser(11/6)·Vusion 뉴스룸에서도 확인(기수집).",
+  "searchAnalysis": "**11월 9일(월) 수집:** 11/2~11/8 범위 5건(11/3~11/5; 목요일 run 누락분 포함). 주요: M&S의 뷰전 커넥티드 스토어 도입, RTIH 어워드(뷰전·프라이서·SOLUM·한샤우 수상), JD스포츠 RFID. [커버리지] RTIH=/home·ESLs 태그·주간요약 방문(최신 11/8) / Retail Dive·Grocery Dive·Vusion·SOLUM·Retail Optimiser=WebFetch 권한 미응답(PROVENANCE_REQUIRED)으로 미확인 / Hanshow·Pricer·ZKONG·Google News RSS=검색 대체·범위 내 PR 미확인. [감사] 11/9 이후 신규는 검색상 미확인.\n[재점검 11/9] Retail Optimiser·Grocery Dive·Retail Dive·Vusion 뉴스룸 열람 성공. Kroger RFID·비전, Salling 휴머노이드 2건 추가. M&S-Vusion은 Retail Optimiser(11/6)·Vusion 뉴스룸에서도 확인(기수집).\n[소급 11/05 추가] 한샤우 3분기 매출 +88% — 2026-11-12 run에서 뒤늦게 포착(한샤우 뉴스룸).",
   "sections": {
     "industryTrends": [],
     "customerAdoption": {
@@ -37,6 +37,15 @@
         "pubDate": "2026-11-05",
         "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/5/morrisons-waitrose-and-dunelm-take-top-honours-at-2026-rtih-innovation-awards-ceremony-in-london",
         "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "한샤우, 3분기 매출 전년 대비 88.24% 증가…호주 300개 매장에 스마트카트 1만800대 초기 배치",
+        "summary": "• 한샤우가 2026년 3분기 매출이 전년 동기 대비 88.24% 증가했다고 발표했다(절대 금액·이익은 미공개).\n• 해외 시장 확대와 글로벌 입지 강화가 성장 배경으로 제시됐다.\n• 스마트카트 사업에서는 호주 약 300개 매장에 1만800대를 초기 배치했다고 밝혔다.",
+        "implications": "[🔴 위협] 경쟁사 한샤우가 고성장을 이어가며 ESL 외 스마트카트까지 대규모 수주를 확보하고 있다. [⚡ 액션] 한샤우의 지역별 수주(유럽·호주) 동향을 지속 추적하고, SOLUM의 분기 성장률·수주 지표와 비교해 가격·제품 전략을 점검할 필요가 있다.",
+        "imageUrl": "https://storage.hanshow.com/production/storage/images/pages/news/press-releases/2026.11.05_Q3%20Earnings/财报海报（横）%20拷贝(1).jpg",
+        "pubDate": "2026-11-05",
+        "sourceUrl": "https://www.hanshow.com/en/news/hanshow-delivers-strong-q3-performance",
+        "sourceName": "Hanshow"
       }
     ],
     "technology": [

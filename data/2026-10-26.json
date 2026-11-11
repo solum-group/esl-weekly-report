@@ -1,7 +1,7 @@
 {
   "weekId": "2026-10-26",
   "weekLabel": "2026.10.26 ~ 2026.11.01",
-  "searchAnalysis": "**11월 9일(월) 소급 수집:** 목요일 run 누락 주차를 월요일 run에서 보완. RTIH 주간 요약 경유로 범위 내 1건(Walmart-Symbotic, 10/30) 포착. [커버리지] RTIH=/home·ESLs 태그 방문(ESL 태그 최신 10/15) / Retail Dive·Grocery Dive·Vusion·SOLUM·Retail Optimiser=WebFetch 권한 미응답(PROVENANCE_REQUIRED)으로 미확인 / 검색 대체. 해당 주 ESL 직접 기사는 미확인 상태.\n[재점검 11/9] Retail Optimiser·Grocery Dive·Retail Dive·Vusion 뉴스룸 직접 열람 성공. 범위 내 5건 추가(Vusion-ISM 인수 완료, Instacart Caper 철수, Lidl 카메라 레일, DoorDash-Instacart 인수). SOLUM 뉴스룸은 SPA로 목록 미확인.",
+  "searchAnalysis": "**11월 9일(월) 소급 수집:** 목요일 run 누락 주차를 월요일 run에서 보완. RTIH 주간 요약 경유로 범위 내 1건(Walmart-Symbotic, 10/30) 포착. [커버리지] RTIH=/home·ESLs 태그 방문(ESL 태그 최신 10/15) / Retail Dive·Grocery Dive·Vusion·SOLUM·Retail Optimiser=WebFetch 권한 미응답(PROVENANCE_REQUIRED)으로 미확인 / 검색 대체. 해당 주 ESL 직접 기사는 미확인 상태.\n[재점검 11/9] Retail Optimiser·Grocery Dive·Retail Dive·Vusion 뉴스룸 직접 열람 성공. 범위 내 5건 추가(Vusion-ISM 인수 완료, Instacart Caper 철수, Lidl 카메라 레일, DoorDash-Instacart 인수). SOLUM 뉴스룸은 SPA로 목록 미확인.\n[소급 10/30 추가] 에로스키 인스토어 RMN 확대(스크린 400대+) — 2026-11-12 run에서 뒤늦게 포착(ESM).",
   "sections": {
     "industryTrends": [
       {
@@ -14,7 +14,19 @@
         "sourceName": "Retail Dive"
       }
     ],
-    "customerAdoption": {},
+    "customerAdoption": {
+      "슈퍼마켓": [
+        {
+          "title": "스페인 에로스키, 인스토어 리테일 미디어 네트워크 확대…38개점·디지털 스크린 400대 이상",
+          "summary": "• 스페인 슈퍼마켓 체인 에로스키가 제조사들과 AECOC를 통해 공동 개발한 인스토어 리테일 미디어 네트워크를 확대했다.\n• 소형점·슈퍼마켓·하이퍼마켓 38곳에 비디오월·카운터·선반 스크린·계산대 모니터 등 400대 이상 디지털 스크린을 설치했다.\n• 구매 데이터·매장 유동인구·상품 지표를 결합하며, 검증 단계에서 광고 상품의 80%가 카테고리 점유율을 높였다.",
+          "implications": "[🔵 트렌드] 유럽 식료품 유통사들이 선반 단위 스크린까지 포함한 인스토어 RMN을 본격 확대하고 있다. [🟢 기회] 에로스키는 뷰전 ESL 고객사로 알려져 있으나, 선반 스크린·e-paper 광고 영역에서 SOLUM 사이니지 제안 여지를 점검할 수 있다.",
+          "imageUrl": "",
+          "pubDate": "2026-10-30",
+          "sourceUrl": "https://www.esmmagazine.com/technology/eroski-expands-in-store-retail-media-network-324767",
+          "sourceName": "ESM Magazine"
+        }
+      ]
+    },
     "majorCompanies": [
       {
         "title": "월마트·심보틱, 미국 25개 지역 물류센터 자동화로 협력 확대(약 60억 달러)",

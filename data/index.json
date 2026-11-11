@@ -202,16 +202,16 @@
   {
     "weekId": "2026-10-26",
     "weekLabel": "2026.10.26 ~ 2026.11.01",
-    "articleCount": 5
+    "articleCount": 6
   },
   {
     "weekId": "2026-11-02",
     "weekLabel": "2026.11.02 ~ 2026.11.08",
-    "articleCount": 7
+    "articleCount": 8
   },
   {
     "weekId": "2026-11-09",
-    "weekLabel": "2026.11.09 ~ 2026.11.09",
-    "articleCount": 0
+    "weekLabel": "2026.11.09 ~ 2026.11.15",
+    "articleCount": 11
   }
 ]
