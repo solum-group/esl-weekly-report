@@ -1,12 +1,151 @@
 {
   "weekId": "2026-11-16",
-  "weekLabel": "2026.11.16 ~ 2026.11.16",
-  "searchAnalysis": "**11월 16일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 실행, 검색 색인 지연). 목요일 run에서 확장 예정.",
+  "weekLabel": "2026.11.16 ~ 2026.11.22",
+  "searchAnalysis": "**11월 16일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 실행, 검색 색인 지연). 목요일 run에서 확장 예정.\n**11월 19일(목) 수집:** 11/16~11/19 범위 14건(뉴스룸 9건 + 채널목록(3A) 5건 + 검색 0건) + 소급 1건(11/02주 한샤우). 주요: 뷰전의 프라이서 공개매수(주당 6크로나·약 9.8억 크로나, 프라이서 이사회 만장일치 권고·최대주주 14% 수락 약정), 뷰전 2030 전략(매출 30억 유로·VAS 40%·16만 매장), dm 독일 약 2,000개점 차세대 엣지센스 도입, 뷰전-RELEX AI 보충 연계, 레베 트리고 무인매장 종료, VF-SAP AI 파일럿 매장(뷰전 비디오 레일), 존 루이스 인스토어 미디어, 월마트 온·오프라인 격차, DOJ 도어대시-인스타카트 심사, 콜루이트 와인 어시스턴트, 플래시푸드 유타 진출, 우버이츠-콜스, 베스트바이-서카나, 에이서 3D 홀로그램. [커버리지] Vusion=방문·4건(11/17~18 PR 4건) / Pricer=방문·이사회 성명(뷰전 건과 통합) / Hanshow=방문·이번 주 무기사(11/8 미수집분 소급 1건) / ZKONG=무기사(최신 9/23) / SOLUM=SPA(목록 미렌더)→검색 대체, 신규 PR 미발견 / EInk=검색·신규 없음 / RTIH=/home(최신 11/18)·ESLs 카테고리 방문·5건 / Retail Optimiser=방문(최신 11/17)·2건(+뷰전·레베 동일건) / Retail Dive=방문(최신 11/17)·무관련(아식스 드론은 11/11 RTIH 기수집) / Grocery Dive=방문(최신 11/17)·1건 / Supermarket News=방문(최신 11/17)·2건 / ESM=날짜 미표기·신규 ESL 기사 없음(모리슨스 기수집) / The Grocer=site: 검색·범위 내 없음 / 중·일·한 ESL 검색=범위 내 신규 없음. [STALE:Chain Store Age news-briefs 최신 11/3→검색 대체] [실패] Retail Dive·Grocery Dive sitemap-news=client_error→토픽면 직접 방문으로 대체. [제외] J.Crew AI 스타일 어드바이저(온라인 전용), Watsons 향기 체험·Detroit City FC·인사 기사(매장기술 연관 약함), Walmart 이사 선임(인사). [감사] RTIH /home·ESLs 카테고리·Retail Optimiser·Dive·ESM site: 대조 결과 범위 내 추가 미수집 0건.",
   "sections": {
-    "industryTrends": [],
-    "customerAdoption": {},
-    "majorCompanies": [],
-    "solutionProviders": [],
-    "technology": []
+    "industryTrends": [
+      {
+        "title": "미 법무부, 도어대시의 인스타카트 인수(약 170억 달러) 심사 착수",
+        "summary": "• 로이터에 따르면 미 법무부(DOJ)가 도어대시의 인스타카트 인수(약 170억 달러)를 심사한다(11월 17일 보도). DOJ 대변인은 '가격 적정성과 경쟁'을 우선 고려하겠다고 밝혔다.\n• 양사는 10월 말 최종 계약을 체결했으며 거래 종결은 2027년 말 또는 2028년 상반기로 예상되고, 무산 시 도어대시가 12.5억 달러를 지급한다.\n• 인스타카트는 식료품 유통사 대상 리테일 미디어·매장 기술(케이퍼 카트 등)을 보유해 왔다.",
+        "implications": "[🔵 트렌드] 식료품 디지털 인프라 사업자의 대형 통합이 규제 심사를 받으면서, 유통사들은 플랫폼 종속을 피하기 위해 매장 기술 공급자를 다변화하려는 경향이 강해질 수 있다.",
+        "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt58a1f8f560a1ab0e/blt95f60078431035d2/6afca4b57071adc018454ae0/The_logos_of_DoorDash_and_Instacart_joined_together.webp?disable=upscale&width=1200&height=630&fit=crop",
+        "pubDate": "2026-11-17",
+        "sourceUrl": "https://www.supermarketnews.com/mergers-acquisitions/doj-will-look-over-doordash-instacart-deal",
+        "sourceName": "Supermarket News"
+      }
+    ],
+    "customerAdoption": {
+      "드럭스토어": [
+        {
+          "title": "독일 dm, 뷰전과 파트너십 확대…3년간 독일 약 2,000개 매장에 차세대 '엣지센스' 플랫폼 배치",
+          "summary": "• 유럽 최대 드럭스토어 dm-drogerie markt가 뷰전과의 협력을 확대해 향후 3년간 독일 약 2,000개 매장에 최신 세대 엣지센스(EdgeSense) 플랫폼을 도입한다(11월 18일).\n• dm은 이 차세대 엣지센스를 세계 최초로 도입하는 유통사로, 초기 활용 분야는 가격 표시·온라인 주문 피킹·재고 보충이다.\n• dm은 유럽 4,200개 이상(독일 2,150개 이상) 매장을 운영하며, 양사는 실내 내비게이션·디지털 상품 지도·상황 인식형 AI 쇼핑 에이전트 등을 실매장에서 공동 연구·시험할 계획이다.\n• 엣지센스는 Ubica가 매장에 배치하는 로봇과도 기본 연동된다.",
+          "implications": "[🔴 위협] 독일 대형 드럭스토어의 사실상 전국 단위 프로젝트를 뷰전이 확보해 DACH 지역 레퍼런스가 강화됐다. [🔵 트렌드] ESL이 가격 표시를 넘어 피킹·내비게이션·AI 에이전트·로봇 연동 인프라로 진화하고 있다. [⚡ 액션] 독일·유럽 드럭스토어/헬스&뷰티 채널에서 SOLUM의 피킹·로케이션 기능을 앞세운 경쟁 제안이 필요하다.",
+          "imageUrl": "https://www.vusion.com/sites/default/files/styles/insight_image_large/public/2026-11/dm.png.webp?itok=pMGgvNmV",
+          "pubDate": "2026-11-18",
+          "sourceUrl": "https://www.vusion.com/newsroom/dm-expands-its-partnership-with-vusion-to-digitalize-about-2000-stores-in-germany",
+          "sourceName": "Vusion Newsroom"
+        }
+      ],
+      "백화점": [
+        {
+          "title": "배로우즈 커넥티드 스토어, 존 루이스 런던 옥스퍼드 스트리트점에 프리미엄 인스토어 미디어 구축",
+          "summary": "• 배로우즈 커넥티드 스토어(Barrows Connected Store)가 존 루이스 옥스퍼드 스트리트점 아트리움에 대형 디지털 터치포인트 6개로 구성된 인스토어 미디어를 선보였다(11월 17일).\n• 브랜드에 스토리텔링 공간과 구매 영향력 기회를 제공하는 프리미엄 디지털 인스토어 미디어 상품이다.\n• 1년이 채 안 된 블루워터점에 이은 두 번째 사이트로, 연말 성수기를 앞두고 출시됐다.",
+          "implications": "[🔵 트렌드] 영국 백화점에서도 인스토어 리테일 미디어가 매장 단위로 확산 중이다. [🟢 기회] 대형 스크린 중심 RMN과 함께 진열대 단의 전자종이·ESL 미디어를 결합한 'shelf-to-atrium' 제안이 가능하다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32143/John-Lewis.jpeg",
+          "pubDate": "2026-11-17",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/17/barrows-connected-store-ramps-up-john-lewis-partnership-with-oxford-street-london-launch",
+          "sourceName": "Retail Technology Innovation Hub"
+        }
+      ],
+      "슈퍼마켓": [
+        {
+          "title": "미국 어소시에이티드 푸드 스토어, 유통기한 임박 식품 할인 앱 플래시푸드를 솔트레이크시티 11개 매장에 도입",
+          "summary": "• 유타주 기반 식료품 협동조합 어소시에이티드 푸드 스토어(약 500개 매장)가 플래시푸드(Flashfood)를 솔트레이크시티 일대 11개 매장에 도입한다고 11월 16일 발표했다.\n• 쇼핑객은 앱에서 유통기한이 임박한 상품을 할인가로 찾아 구매할 수 있으며, 이번이 플래시푸드의 유타주 첫 진출이다.\n• 플래시푸드의 도입 매장은 2,100곳을 넘었고, 최근 뷸러스(오하이오 14개점)·로우즈 푸드(5개점 시범) 등으로 확대되고 있다.",
+          "implications": "[🔵 트렌드] 유통기한 기반 동적 할인 수요가 커지고 있다. [🟢 기회] ESL의 자동 마크다운(유통기한 연동 가격 변경) 기능을 식품 폐기 감소 솔루션으로 패키징할 수 있다.",
+          "imageUrl": "https://imgproxy.divecdn.com/bZi-QWGBfPjGs9N7HJdbC0JIcwYtH6YOsHxrtzMDiy8/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JbmRlcGVuZGVudF9GbGFzaGZvb2RfWm9uZS5qcGc=.webp",
+          "pubDate": "2026-11-17",
+          "sourceUrl": "https://www.grocerydive.com/news/associated-food-stores-flashfood-utah/874807/",
+          "sourceName": "Grocery Dive"
+        },
+        {
+          "title": "벨기에 콜루이트, 디지털 와인 어시스턴트 전 매장 확대…2027년 3월까지 벨기에·룩셈부르크 전점 설치",
+          "summary": "• 콜루이트(Colruyt)가 8개 매장 4개월 시범 후 터치스크린 기반 디지털 와인 어시스턴트를 벨기에·룩셈부르크 전 매장으로 확대한다(11월 16일).\n• 400개 품목을 대상으로 와인 종류·원산지·음식 페어링·예산으로 필터링해 최대 18개 와인을 추천하며, 프로모션 상품을 강조 표시하고 2주마다 추천을 갱신한다.\n• 시범 기간 약 2,500명이 사용했고 약 4분의 3이 추천에 만족했으며, 디지털 에이전시 In The Pocket과 2023년부터 개발했다.",
+          "implications": "[🔵 트렌드] 진열대 앞 디지털 셀프 가이드가 카테고리별로 확산 중이다. [🟢 기회] 와인 등 고관여 카테고리에서 대형 전자종이·ESL과 연동한 상품 하이라이트(점멸·위치 안내) 제안 여지가 있다.",
+          "imageUrl": "https://retail-optimiser.de/wp-content/uploads/2026/11/CoverColruytWine.jpg",
+          "pubDate": "2026-11-16",
+          "sourceUrl": "https://retail-optimiser.de/en/colruyt-uncorks-nationwide-rollout-for-its-digital-wine-assistant/",
+          "sourceName": "Retail Optimiser"
+        }
+      ],
+      "패션/스포츠": [
+        {
+          "title": "VF코퍼레이션-SAP, 독일 발도르프에 AI 파일럿 매장 'S.Fashion' 개장…RFID·비디오 분석·뷰전 비디오 레일 적용",
+          "summary": "• SAP와 VF코퍼레이션이 SAP 본사(독일 발도르프)에 노스페이스·반스·팀버랜드 상품을 판매하는 AI 파일럿 매장 'S.Fashion'을 열었다(11월 17일 보도).\n• 3개월 반 만에 구축했으며 SAP 애플리케이션·AI 에이전트와 19개 파트너 기술을 결합했다. 단품 RFID로 재고·주문이행·가격·보충을 관리하고, 앱 기반 AI 어시스턴트와 매장 지도를 제공한다.\n• 진열대에는 뷰전 비디오 레일(Video Rails)로 상품 정보·디지털 콘텐츠를 표시하고, 천장 카메라 영상 분석으로 집은 상품과 결제 상품을 대조하며 홀로그램 피팅룸·스마트 미러·셀프계산대도 갖췄다.",
+          "implications": "[🔵 트렌드] ERP 벤더(SAP)가 RFID·비전·셸프 디스플레이를 묶은 '쇼케이스 매장'을 운영하며 매장 기술 통합의 주도권을 노리고 있다. [🔴 위협] 셸프 디스플레이 파트너로 뷰전이 채택됐다. [⚡ 액션] SAP 리테일 생태계 내 SOLUM ESL·Newton 디스플레이 연동 인증·파트너 등록을 점검할 필요가 있다.",
+          "imageUrl": "https://retail-optimiser.de/wp-content/uploads/2026/11/Store_Front2.jpg",
+          "pubDate": "2026-11-17",
+          "sourceUrl": "https://retail-optimiser.de/en/vf-corporation-and-sap-open-ai-powered-pilot-store/",
+          "sourceName": "Retail Optimiser"
+        }
+      ]
+    },
+    "majorCompanies": [
+      {
+        "title": "독일 레베, 트리고 기반 무인매장 'Pick & Go' 프로젝트 종료…7개 매장 운영 5년 만에",
+        "summary": "• 레베 그룹(REWE)이 2021년부터 트리고(Trigo)와 진행해 온 컴퓨터 비전 기반 무인 계산 'Pick & Go' 프로젝트를 종료한다(11월 17일).\n• 이 기술은 독일 내 7개 Pick & Go 매장에서 운영됐으며, 레베는 '사전에 설정한 학습 목표를 달성했다'고 설명했다.\n• 레베는 다른 형태의 컴퓨터 비전·자동화 쇼핑 콘셉트는 계속 시험한다는 입장이며, 업계에서는 지난해 아마존 고 폐점에 이어 스캔리스 기술의 ROI에 대한 의문이 커지고 있다.",
+        "implications": "[🔵 트렌드] 고비용 무인매장(카메라 전면 도입)의 ROI 한계가 재확인되며, 유통사의 매장 디지털화 투자가 ESL·셸프 카메라 등 투자 대비 효과가 명확한 운영 효율 영역으로 이동할 가능성이 크다. [🟢 기회] SOLUM은 ESL 기반의 점진적·검증된 ROI 스토리를 강조할 수 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32152/REWE-Pick-and-Go.jpg",
+        "pubDate": "2026-11-17",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/17/rewe-pulls-plug-on-its-trigo-technology-powered-pick-and-go-autonomous-store-project",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "월마트, 온라인은 급성장·오프라인 매장은 역성장…월마트닷컴 매출 125억 달러 증가 vs 매장 69억 달러 감소",
+        "summary": "• 뉴메레이터 데이터에 따르면 월마트닷컴은 소비재 매출 125억 달러와 2억 1,700만 건의 쇼핑 횟수를 늘린 반면, 오프라인 매장은 69억 달러 매출과 2억 1,000만 건의 방문이 줄었다(11월 17일).\n• 온라인 지출은 18.2% 증가했고, 월마트 매장은 2.4%, 네이버후드 마켓은 4.8% 감소했다. 전체적으로는 CPG 점유율이 18bp 상승했다.\n• 고소득 가구의 매장 구매는 늘었지만 저소득 가구는 5.6% 이탈했으며, 이탈 고객의 51%가 아마존, 42%가 지역 식료품점, 33%가 달러스토어로 옮겼다.",
+        "implications": "[🔵 트렌드] 대형 유통사의 매장 내 주문 피킹 비중이 커지며 ESL의 피킹 지원(점멸·위치 안내) 기능 가치가 높아지고 있다. [⚡ 액션] 월마트 ESL 공급 구도(뷰전)를 감안해, 미국 내 온·오프라인 통합 피킹 수요가 큰 지역 체인을 SOLUM 타깃으로 설정할 만하다.",
+        "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt58a1f8f560a1ab0e/blt76c9461eee3b6a6c/6afc9f800357876a4cfece2c/The_Walmart_logo_placed_diagonally.webp?disable=upscale&width=1200&height=630&fit=crop",
+        "pubDate": "2026-11-17",
+        "sourceUrl": "https://www.supermarketnews.com/grocery-technology/walmart-is-killing-it-online-but-not-in-store",
+        "sourceName": "Supermarket News"
+      },
+      {
+        "title": "우버이츠-콜스, 미국 전역 온디맨드 배송 제휴…1,100개 이상 매장 상품 판매",
+        "summary": "• 우버와 콜스(Kohl's)가 미국 전역 제휴를 발표해, 우버이츠에서 콜스 1,100개 이상 매장의 상품을 예약·즉시 배송으로 구매할 수 있게 됐다(11월 18일).\n• 의류·신발·홈 필수품·선물·뷰티를 판매하며, 기존 우버-세포라 제휴를 바탕으로 '세포라 앳 콜스' 상품도 제공된다.\n• 연말 선물 수요를 겨냥한 출시로, 매장을 배송 거점으로 활용하는 흐름의 일환이다.",
+        "implications": "[🔵 트렌드] 백화점·비식품 매장도 매장 기반 퀵커머스 거점이 되며, 매장 내 피킹 효율화 수요(ESL 점멸 피킹 등)가 비식품 채널로 확대될 수 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32159/Uber-Eats.jpg",
+        "pubDate": "2026-11-18",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/18/uber-eats-and-kohls-team-up-for-on-demand-delivery-service-across-the-usa",
+        "sourceName": "Retail Technology Innovation Hub"
+      }
+    ],
+    "solutionProviders": [
+      {
+        "title": "뷰전, 경쟁사 프라이서 공개매수 제안…주당 6스웨덴크로나·총 약 9.8억 크로나, 프라이서 이사회 만장일치 수락 권고",
+        "summary": "• 뷰전(VusionGroup)이 11월 17일 스웨덴 ESL 업체 프라이서(Pricer) 전 주주를 대상으로 주당 6.00크로나 현금 공개매수를 발표했다. 프라이서 전체 가치는 약 9억 8,040만 크로나다.\n• 제안가는 직전 거래일 종가(4.63크로나) 대비 약 29.6%, 90일 VWAP 대비 41.4%, 180일 VWAP 대비 64.4% 프리미엄이며, 그랜트 손튼은 재무적으로 공정하다는 의견을 냈다.\n• 최대주주 스털링 전략가치펀드(지분 약 14.15%)가 취소 불가 수락을 약정했고, 공개매수 기간은 12월 8일~2027년 1월 5일(예정), 90% 초과 지분 확보가 완료 조건이다.\n• 뷰전은 프라이서 고객에게 비전 AI·리테일 미디어·분석·수익화 등 확장 플랫폼을 제공하겠다며, 현 시점 운영·인력의 중대한 변경 계획은 없다고 밝혔다.",
+        "implications": "[🔴 위협] 글로벌 ESL 1위 뷰전이 유럽 경쟁사 프라이서를 흡수하면 유럽(특히 북유럽·프랑스) 시장 점유율이 한층 집중되고, 프라이서 고객 기반(카르푸 일부·북유럽 유통사 등)이 뷰전 플랫폼으로 전환될 가능성이 크다. [🟢 기회] 인수 과정에서 기술 로드맵 불확실성을 우려하는 프라이서 고객을 대상으로 SOLUM이 대체 공급자로 접근할 창이 열린다. [⚡ 액션] 프라이서 주요 고객 리스트·계약 갱신 시점을 점검해 2027년 상반기 전환 영업을 준비할 필요가 있다.",
+        "imageUrl": "https://www.pricer.com/hubfs/raw_assets/public/syndicut-boilerplate/resources/images/social-share.jpeg",
+        "pubDate": "2026-11-17",
+        "sourceUrl": "https://www.vusion.com/newsroom/vusion-announces-a-recommended-public-takeover-offer-to-the-shareholders-of-pricer",
+        "sourceName": "Vusion Newsroom"
+      },
+      {
+        "title": "뷰전, 2030 중기 전략 발표…매출 30억 유로·EBITDA 마진 23%, 부가가치서비스(VAS) 비중 40% 목표",
+        "summary": "• 뷰전이 11월 18일 캐피털 마켓 데이에서 2030년 매출 30억 유로(2026년 추정 16~17억 유로), EBITDA 7억 유로(마진 23%) 목표를 제시했다.\n• VAS(부가가치서비스) 매출을 2026년 약 3억 유로에서 12억 유로(전체의 약 40%)로 4배 키우고, 그중 반복 매출을 8억 유로로 늘린다는 계획이다.\n• 설치 매장 수는 약 8.5만 곳에서 16만 곳으로, IoT 기기 설치 기반은 약 8억 개에서 16억 개로 확대하는 것이 목표다.\n• 매장 디지털화 시장 규모를 2030년 약 120억 유로로 보고, 매장 생산성·비전 AI·로컬 이커머스·리테일 미디어를 핵심 축으로 삼으며 장기적으로 아시아 확장을 언급했다.",
+        "implications": "[🔴 위협] 뷰전이 하드웨어보다 VAS·반복 매출 중심의 'AIoT 플랫폼'으로 사업 모델을 재정의하고 아시아 진출까지 예고해, SOLUM의 하드웨어 경쟁력만으로는 대형 RFP에서 열세가 될 수 있다. [🔵 트렌드] 2027년부터 신제품 출시를 예고해 차세대 라벨·비전 경쟁이 가속될 전망이다. [⚡ 액션] SOLUM도 소프트웨어·리테일 미디어 반복 매출 지표를 대외적으로 제시할 수 있는 전략 정리가 필요하다.",
+        "imageUrl": "",
+        "pubDate": "2026-11-18",
+        "sourceUrl": "https://www.vusion.com/newsroom/vusion-unveils-strategic-ambitions-2030",
+        "sourceName": "Vusion Newsroom"
+      },
+      {
+        "title": "뷰전-RELEX, 파트너십 확대…스마트 라벨·컴퓨터 비전 데이터와 AI 수요예측·자동보충 연계",
+        "summary": "• 뷰전과 공급망 계획 솔루션 기업 RELEX가 매장 운영에 AI 적용을 가속하기 위해 파트너십을 확대했다(11월 18일).\n• 뷰전의 AIoT 플랫폼(스마트 라벨·컴퓨터 비전·센서)이 진열대의 상품 가용성·가격·위치를 실시간으로 파악하고, RELEX는 수요예측·보충·재고 최적화를 맡는다.\n• 빈 진열대·머천다이징 문제 감지, 진열 관측치와 재고 기록 대조, 재고 정확도 개선, 시정 조치 권고 등을 공동 제공하며 이미 2개 유통 체인이 실매장 시범 중이다.\n• RELEX는 서클K·홈디포·달러트리 등 700곳 이상의 고객 배치 실적을 보유하고 있다.",
+        "implications": "[🔴 위협] ESL·비전 데이터가 리테일 계획 시스템(RELEX)과 직접 연결되며 '셸프 신호 → 자동 보충'의 폐루프가 뷰전 생태계에 묶이고 있다. [⚡ 액션] SOLUM도 RELEX·블루욘더 등 수요예측 벤더와 ESL/셸프 데이터 연동 파트너십을 강화해 같은 가치 제안을 확보해야 한다.",
+        "imageUrl": "",
+        "pubDate": "2026-11-18",
+        "sourceUrl": "https://www.vusion.com/newsroom/vusion-and-relex-expand-their-partnership-to-accelerate-ai-adoption-in-stores",
+        "sourceName": "Vusion Newsroom"
+      }
+    ],
+    "technology": [
+      {
+        "title": "베스트바이, 서카나 'Gateway' 프로그램 합류…공급사에 1st-party 판매·쇼퍼 행동 데이터 제공",
+        "summary": "• 베스트바이가 서카나(Circana)의 Gateway 프로그램에 합류해 공급사가 자사 상품의 판매 성과와 고객 쇼핑 행동을 더 정밀하게 파악할 수 있도록 한다(11월 17일).\n• Gateway는 서카나의 Liquid Data 플랫폼과 Liquid AI 기술 위에 구축돼 베스트바이의 1st-party 데이터와 서카나 분석·AI 도구를 결합한다.\n• 공급사는 이를 통해 판매 기회를 발굴하고 의사결정을 개선할 수 있다.",
+        "implications": "[🔵 트렌드] 유통사 1st-party 데이터의 공급사 수익화가 확대되는 흐름으로, 인스토어 리테일 미디어(ESL·디지털 사이니지) 성과 측정과 결합될 가능성이 있다(인접 트렌드).",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32147/BBY-TikTok-Shop-1-1-thegem-blog-default.jpg",
+        "pubDate": "2026-11-17",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/17/best-buy-teams-with-circana-to-give-suppliers-a-closer-look-at-sales-and-shopper-behaviour",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "에이서, 런던 웨스트필드 쇼핑몰에 무안경 3D 홀로그램 팝업 선보여",
+        "summary": "• 에이서가 웨스트필드 런던(11월 18~20일)과 웨스트필드 스트랫퍼드 시티(12월 8~10일)에서 3D 홀로그램 팝업 체험을 진행한다(11월 17일 보도).\n• HyperGram 3D 홀로그램 디스플레이로 노트북 'Swift Air 14'를 공중에 떠 있는 듯 보여주며, 3D 안경이나 헤드셋이 필요 없다.\n• 참여자에게 커리스(Currys) 25% 할인 코드를 제공하는 등 오프라인 체험과 판매를 연결했다.",
+        "implications": "[🔵 트렌드] 매장·몰 내 체험형 디스플레이 기술이 인스토어 미디어 수단으로 다양화되고 있다(인접 트렌드). 저전력 대형 전자종이와는 다른 고휘도 체험형 영역이다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32141/Acer.jpg",
+        "pubDate": "2026-11-17",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/17/acer-launches-floating-3d-hologram-technology-at-westfield-london-and-westfield-stratford-city",
+        "sourceName": "Retail Technology Innovation Hub"
+      }
+    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "weekId": "2026-11-02",
   "weekLabel": "2026.11.02 ~ 2026.11.08",
-  "searchAnalysis": "**11월 9일(월) 수집:** 11/2~11/8 범위 5건(11/3~11/5; 목요일 run 누락분 포함). 주요: M&S의 뷰전 커넥티드 스토어 도입, RTIH 어워드(뷰전·프라이서·SOLUM·한샤우 수상), JD스포츠 RFID. [커버리지] RTIH=/home·ESLs 태그·주간요약 방문(최신 11/8) / Retail Dive·Grocery Dive·Vusion·SOLUM·Retail Optimiser=WebFetch 권한 미응답(PROVENANCE_REQUIRED)으로 미확인 / Hanshow·Pricer·ZKONG·Google News RSS=검색 대체·범위 내 PR 미확인. [감사] 11/9 이후 신규는 검색상 미확인.\n[재점검 11/9] Retail Optimiser·Grocery Dive·Retail Dive·Vusion 뉴스룸 열람 성공. Kroger RFID·비전, Salling 휴머노이드 2건 추가. M&S-Vusion은 Retail Optimiser(11/6)·Vusion 뉴스룸에서도 확인(기수집).\n[소급 11/05 추가] 한샤우 3분기 매출 +88% — 2026-11-12 run에서 뒤늦게 포착(한샤우 뉴스룸).",
+  "searchAnalysis": "**11월 9일(월) 수집:** 11/2~11/8 범위 5건(11/3~11/5; 목요일 run 누락분 포함). 주요: M&S의 뷰전 커넥티드 스토어 도입, RTIH 어워드(뷰전·프라이서·SOLUM·한샤우 수상), JD스포츠 RFID. [커버리지] RTIH=/home·ESLs 태그·주간요약 방문(최신 11/8) / Retail Dive·Grocery Dive·Vusion·SOLUM·Retail Optimiser=WebFetch 권한 미응답(PROVENANCE_REQUIRED)으로 미확인 / Hanshow·Pricer·ZKONG·Google News RSS=검색 대체·범위 내 PR 미확인. [감사] 11/9 이후 신규는 검색상 미확인.\n[재점검 11/9] Retail Optimiser·Grocery Dive·Retail Dive·Vusion 뉴스룸 열람 성공. Kroger RFID·비전, Salling 휴머노이드 2건 추가. M&S-Vusion은 Retail Optimiser(11/6)·Vusion 뉴스룸에서도 확인(기수집).\n[소급 11/05 추가] 한샤우 3분기 매출 +88% — 2026-11-12 run에서 뒤늦게 포착(한샤우 뉴스룸).\n[소급 11/08 추가] 한샤우 CTO 블루투스 SIG 인터뷰(저전력 ESL·지속가능 운영) — 2026-11-19 run에서 뒤늦게 포착.",
   "sections": {
     "industryTrends": [],
     "customerAdoption": {
@@ -46,6 +46,15 @@
         "pubDate": "2026-11-05",
         "sourceUrl": "https://www.hanshow.com/en/news/hanshow-delivers-strong-q3-performance",
         "sourceName": "Hanshow"
+      },
+      {
+        "title": "한샤우 CTO 인터뷰(블루투스 SIG): 저전력 블루투스 ESL로 지속가능 매장 운영…한 글로벌 식료품 유통사 A4 353만 장 절감",
+        "summary": "• 한샤우가 블루투스 SIG 지속가능성 기획에 실린 마이클 량(Michelle Liang) CTO 겸 블루투스 ESL 워킹그룹(ESLWG) 의장 인터뷰를 공개했다(11월 8일).\n• 한 다국적 식료품 유통사는 2021년 무선 ESL 도입 이후 A4 환산 약 353만 장의 종이 사용을 줄였고, 이는 약 16.38톤 CO2e 감축에 해당한다고 밝혔다.\n• 자체 HiLPC 저전력 통신, 설비 모니터링·예지보전 솔루션 NexOptim, AI 비전, Azure 기반 SaaS를 소개했으며, 유통기한 임박 상품을 ESL로 빠르게 찾는 음식물 폐기 저감 플랫폼과의 시범도 언급했다.",
+        "implications": "[🔵 트렌드] 한샤우가 블루투스 ESL 표준화 주도권(ESLWG 의장)과 지속가능성 메시지를 결합해 마케팅하고 있다. [⚡ 액션] SOLUM도 ESL 도입에 따른 종이·탄소 절감 정량 사례를 확보해 ESG 중심 RFP에 대응할 필요가 있다.",
+        "imageUrl": "https://storage.hanshow.com/production/storage/images/pages/news/press-releases/2026.11.10 Bluetooth SIG Interview/蓝牙.jpg",
+        "pubDate": "2026-11-08",
+        "sourceUrl": "https://www.hanshow.com/en/news/from-connectivity-to-action:-building-sustainable-retail-operations",
+        "sourceName": "Hanshow Newsroom"
       }
     ],
     "technology": [
