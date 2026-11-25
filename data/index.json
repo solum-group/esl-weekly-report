@@ -217,6 +217,11 @@
   {
     "weekId": "2026-11-16",
     "weekLabel": "2026.11.16 ~ 2026.11.22",
-    "articleCount": 14
+    "articleCount": 17
+  },
+  {
+    "weekId": "2026-11-23",
+    "weekLabel": "2026.11.23 ~ 2026.11.29",
+    "articleCount": 18
   }
 ]

@@ -1,0 +1,185 @@
+{
+  "weekId": "2026-11-23",
+  "weekLabel": "2026.11.23 ~ 2026.11.29",
+  "searchAnalysis": "**11월 26일(목) 수집:** 11/23~11/26 범위 18건(뉴스룸 12건 + RSS 6건 + 검색 0건) + 소급 3건(11/16주: 타깃 Ask Target·비트론-솔워·도어대시 감시가격 부인). 주요: 한쇼-오샹 루마니아 스마트카트 파일럿 성과(만족도 97.6%·객단가 +38%, 오샹 ESL 170만 개·57개점), 스페인 말라가 Tu Super의 ESL 기반 요일·시간대 다이내믹 프라이싱(본사에서 10분 내 전 매장 가격 변경), 美 코르테스 마스토 의원 '식료품점 가격폭리 방지법' 합류, 컨슈머리포트 감시가격 법안 로비 탐사, 메타 '뮤즈' 영국 출시(아르고스 등)·월마트 Agent Gateway(MCP), 테스코 청소로봇 1,900개점, 모리슨스 디지털 스크린 300대(바우어), 러브스 주유기 스크린 700개점, 일본 패밀리마트·세븐일레븐 사이니지, 도큐백화점 AI 카메라 리테일 미디어, RELEX-autone 인수, US 푸드 재고 스캔 로봇, AS 왓슨 공급망 AI, H&M OMS 교체, 블프 사이버공격 위협, 어도비 AI 트래픽 +127%. (미국 추수감사절 주간으로 미국 매체 발행량 적음) [커버리지] Vusion=방문·무기사(최신 11/18) / Pricer=방문·무기사(최신 11/17) / Hanshow=방문·1건(11/25) / SOLUM=방문(렌더 성공, 최신 11/17 Forbes 인터뷰)·범위 내 무기사 / ZKONG=무기사(최신 9/23) / EInk=블로그 방문·ESL 무기사 / Digitimes=ESL 태그 방문·무기사(최신 9/30) / RTIH=/home+page2~6 전수·ESLs·Retail media·Acquisitions·Stores·Automation 카테고리·SOLUM/Vusion/Hanshow/Pricer 태그 교차확인·5건 / Retail Optimiser=방문(최신 11/25)·1건(dm 엣지센스 11/23은 기수집 동일건) / Retail Dive=방문(최신 11/24)·이번 주 무관련(블프 IT장애·홈디포 물류 제외), 11/19 미수집 1건 소급 / Grocery Dive=방문(최신 11/25)·2건, 11/18 미수집 1건 소급 / Supermarket News=방문(최신 11/17)·범위 내 무기사 / ESM=방문(최신 11/25)·1건, 11/20 미수집 1건 소급 / Chain Store Age=technology 방문(최신 11/25)·2건 / Google News RSS 6종=브라우저 열람·6건(Sur in English·KOLO·Consumer Reports·C-Store Dive·Digital Signage Today·Marketech APAC) / The Grocer=site: 검색·범위 내 신규 없음(테스코 로봇·모리슨스 스크린은 RTIH로 수집) / 중·한 ESL 검색=범위 내 신규 없음. [실패] CBC(캐나다 개인정보위원 감시가격 투명성)=403 차단→미수집. [제외] 리들 GB 기부 권장 종이 사이니지, 아마존-데카르트 AI칩 SW 인수(매장 연관 약함), 인사·쇼핑몰 계약 기사, ESL 시장조사 보고서 PR(11/19~20), 지역 이스포츠 'ESL' 노이즈. [감사] RTIH /home 6페이지·카테고리·태그, Retail Optimiser, Dive 토픽면, ESM, CSA 대조 결과 범위 내 추가 미수집 0건.",
+  "sections": {
+    "industryTrends": [
+      {
+        "title": "스페인 말라가 슈퍼마켓, 요일·시간대별 '다이내믹 프라이싱' 시험…ESL로 본사에서 10분 만에 전 매장 가격 변경",
+        "summary": "• 그라나다 기반 유통사 Tu Super가 말라가 지역 'Suma' 브랜드 3개 매장에 요일·시간·수요에 따라 가격을 바꾸는 다이내믹 프라이싱을 처음 도입했다. 브랜드별 최대 7단계 가격 티어를 운영한다.\n• 일요일·공휴일·대형 축구 경기 전에는 우유·맥주 등 생필품 가격이 오르고, 한산한 월요일 오전에는 내려가는 구조로, 고객 구매 패턴 분석을 바탕으로 '가격 캘린더'를 만들었다.\n• 시스템은 중앙 컴퓨터에 연결된 전자가격표시기(ESL)에 기반하며, CEO는 '본사에서 10분 안에 매장 전체 가격을 원격 변경할 수 있다'고 밝혔다.\n• 그루포 마스(Grupo Más) 등 다른 사업자도 축구 경기 등 지역 변수에 따른 수요 예측 파일럿을 진행 중이나, 대부분은 아직 유통기한 임박 신선식품 할인 용도로만 활용하고 있다.",
+        "implications": "[🔵 트렌드] 유럽에서 ESL을 '수요 기반 가격 인상'에 쓰는 실사례가 공개되면서, 미국에서 확산 중인 감시가격·ESL 규제 논쟁이 유럽으로 번질 가능성이 커졌다. [🔴 위협] '서지 프라이싱' 이미지가 ESL 자체에 대한 소비자 반감으로 이어질 수 있다. [⚡ 액션] SOLUM은 마감 할인·인건비 반영 등 투명한 가격 운영 가이드와 가격 변경 이력·감사 기능을 규제 대응 셀링 포인트로 정리할 필요가 있다.",
+        "imageUrl": "https://s1.ppllstatics.com/surinenglish/www/multimedia/local/2026/11/20/superSuma-U24686386253Xex-1200x840@Diario%20Sur.jpg",
+        "pubDate": "2026-11-24",
+        "sourceUrl": "https://www.surinenglish.com/malaga/supermarkets-looking-into-20261124000500-nt.html",
+        "sourceName": "Sur in English"
+      },
+      {
+        "title": "美 캐서린 코르테스 마스토 상원의원, '식료품점 가격폭리 방지법' 공동발의 합류…AI 감시가격 금지 전선 확대",
+        "summary": "• 네바다주 캐서린 코르테스 마스토 상원의원(민주)이 벤 레이 루한(뉴멕시코)·제프 머클리(오리건) 의원이 주도하는 'Stop Price Gouging in Grocery Stores Act'에 합류했다.\n• 법안은 대형 식료품점의 AI·개인정보 기반 감시가격(surveillance pricing)을 금지하는 내용으로, 발의 당시 대형 매장의 전자가격표시기 사용 제한 조항으로도 주목받았다.\n• 코르테스 마스토 의원은 추수감사절을 앞두고 '대기업이 AI 등 새로운 도구로 칠면조부터 크랜베리 소스까지 가격을 부풀리고 있다'며 가격폭리 근절을 강조했다.\n• 소비자물가 이슈가 부각되는 연말 시즌을 맞아 민주당 내 지지 의원이 늘어나는 흐름이다.",
+        "implications": "[🔴 위협] 연방 차원 ESL·감시가격 규제 법안의 지지 의원이 늘고 있어, 2027년 회기에서 재논의될 가능성에 대비해야 한다. [⚡ 액션] 미국 고객사와 함께 'ESL=가격 정확성·운영 효율' 메시지와 데이터(가격 오류 감소, 인건비 재배치)를 정리해 업계 단체(NGA 등) 대응에 활용할 필요가 있다.",
+        "imageUrl": "https://gray-kolo-prod.gtv-cdn.com/resizer/v2/P7JCBFNLR5A4FKMVT2623IZXY4.jpg?auth=9fee7679ffb486614b80e2e4ae560c2d993608ea78f746963c6f233858979266&width=1200&height=600&smart=true",
+        "pubDate": "2026-11-23",
+        "sourceUrl": "https://www.kolotv.com/2026/11/23/cortez-masto-joins-onto-bill-banning-use-ai-surveil-grocery-store-prices/",
+        "sourceName": "KOLO 8 News Now"
+      },
+      {
+        "title": "컨슈머리포트 탐사: 테크·식료품 업계, 30개 주 '개인화 가격 금지법'에 로비로 맞서 다수 저지·약화",
+        "summary": "• 컨슈머리포트(CR)는 올해 최소 30개 주에서 개인정보 기반 개인화(감시) 가격을 제한하는 법안이 발의됐으나, 테크·식료품·배달 업계가 대규모 로비로 상당수를 저지하거나 약화시켰다고 보도했다.\n• 메릴랜드에서는 도어대시·인스타카트·우버가 주지사실에 직접 수정 문구를 제출해 법안에 허점이 생겼다는 공공기록 자료가 공개됐다.\n• 콜로라도에서는 업계가 2~6월 110만 달러 이상을 로비에 지출(찬성 측 약 27.5만 달러)했고, 법안 통과 후에도 앨버트슨스·크로거(킹 수퍼스)·인스타카트 등이 주지사 거부권 행사를 요청했다.\n• 업계는 '할인·로열티 혜택이 사라진다'는 광고 캠페인과 자금 출처가 불분명한 풀뿌리 단체를 활용하는 공통 전략을 썼다고 CR은 분석했다.",
+        "implications": "[🔵 트렌드] 감시가격 규제를 둘러싼 업계 vs 소비자단체 대립이 격화되며, ESL이 '개인화 가격의 인프라'로 함께 거론될 위험이 지속된다. [⚡ 액션] SOLUM은 ESL이 매장 내 모든 고객에게 동일 가격을 표시하는 '투명성 장치'라는 점을 강조하는 메시지를 준비해, 개인화 가격 논쟁과 ESL을 분리하는 커뮤니케이션이 필요하다.",
+        "imageUrl": "https://article.images.consumerreports.org/image/upload/t_article_tout/v1795460229/prod/content/dam/CRO-images-2026/Special%20Projects/CR-SP-InlineHero-Surveilance-Pricing-0926",
+        "pubDate": "2026-11-24",
+        "sourceUrl": "https://www.consumerreports.org/money/prices-price-comparison/how-companies-fight-personalized-price-bans-and-often-win-a1191592981/",
+        "sourceName": "Consumer Reports"
+      },
+      {
+        "title": "블랙프라이데이 앞두고 유통업계 AI 기반 사이버공격 위협 급증…중소 유통사 사이버보험 가입률 43% 불과",
+        "summary": "• 보험사 CFC 청구 데이터에 따르면 소매·레저·숙박업 대상 랜섬웨어 공격은 11월에 월평균 대비 50% 더 빈번하다.\n• 중소 유통사의 사이버보험 가입률은 43%로 금융(81%)·기술(71%)에 비해 크게 낮다.\n• 전문가들은 AI가 공격 속도·정교함을 높이고 있어 블랙프라이데이를 '매출 기회이자 복원력 점검'으로 다뤄야 한다고 조언했다.\n• 최근 유럽 슈퍼마켓 냉장설비 해킹·아홀드 델레이즈 웹사이트 장애 등 리테일 인프라 사이버 사고가 잇따른 가운데 나온 경고다.",
+        "implications": "[🔵 트렌드] 매장 IoT(냉장·ESL·사이니지)가 공격 표면으로 부각되면서 유통사의 보안 요구 수준이 올라가고 있다. [🟢 기회] SOLUM이 11월 강조한 ESL 보안 강화(암호화·인증) 역량을 입찰 차별화 요소로 적극 활용할 수 있다.",
+        "imageUrl": "https://i.resized.co/esmmagazine/eyJkYXRhIjoie1widXJsXCI6XCJodHRwczpcXFwvXFxcL21lZGlhLm1hZGlzb25wdWJsaWNhdGlvbnMuZXVcXFwvdXBsb2Fkc1xcXC8yMDE3XFxcLzExXFxcLzI0MDg1OTU4XFxcL2JsYWNrLWZyaWRheS00Nzc4MzYyOF9sLmpwZ1wiLFwid2lkdGhcIjoxMjAwLFwiaGVpZ2h0XCI6NjI3LFwiZGVmYXVsdFwiOlwiaHR0cHM6XFxcL1xcXC9pbWcucmVzaXplZC5jb1xcXC9uby1pbWFnZS5wbmdcIixcIm9wdGlvbnNcIjpbXX0iLCJoYXNoIjoiNDk5MTIwMzJjMjU1MTg3ZGUyOTYzOWVmZjIzYjZiNzRmY2UyNTc0YiJ9/retailers-face-rising-ai-cyberattack-threat-ahead-of-black-friday-many-uninsured.jpg",
+        "pubDate": "2026-11-25",
+        "sourceUrl": "https://www.esmmagazine.com/technology/retailers-face-rising-ai-cyberattack-threat-ahead-of-black-friday-many-uninsured-326868",
+        "sourceName": "ESM Magazine"
+      },
+      {
+        "title": "어도비: 美 연말 온라인 쇼핑 11월 1~22일 825억 달러로 9.1% 증가…AI 경유 유입 트래픽 127% 급증",
+        "summary": "• 어도비 애널리틱스에 따르면 11월 1~22일 미국 소비자 온라인 지출은 825억 달러로 전년 동기 대비 9.1% 증가했다.\n• 해당 기간 매일 온라인 지출이 30억 달러를 넘겼고, 처음으로 하루 40억 달러를 넘긴 날도 이틀 있었다.\n• 생성형 AI를 통한 미국 리테일 사이트 유입 트래픽은 전년 대비 127% 늘었고, 사이버위크 기간에는 110% 증가가 예상된다.\n• 모바일 비중은 53%(438억 달러)로 높아졌다.",
+        "implications": "[🔵 트렌드] AI 에이전트 경유 쇼핑이 빠르게 커지면서 오프라인 매장은 '정확한 실시간 가격·재고 데이터'를 AI 채널과 맞추는 것이 중요해지고 있다. [🟢 기회] ESL·셸프 비전 데이터를 온라인·AI 에이전트용 가격/재고 소스로 연계하는 제안이 유효하다(인접 트렌드).",
+        "imageUrl": "https://assets1.chainstoreage.com/images/v/16_x_9_640/2026-10/online_holiday_shopping.jpg",
+        "pubDate": "2026-11-25",
+        "sourceUrl": "https://chainstoreage.com/adobe-online-holiday-spending-record-setting-825b-start",
+        "sourceName": "Chain Store Age"
+      }
+    ],
+    "customerAdoption": {
+      "슈퍼마켓": [
+        {
+          "title": "모리슨스, 바우어 미디어 아웃도어와 계약…영국 매장에 디지털 스크린 300대 신규 설치",
+          "summary": "• 바우어 미디어 아웃도어(BMO) UK가 모리슨스 매장에 디지털 스크린 300대를 추가해, 처음으로 모리슨스 매장 환경을 자사 리테일 DOOH 네트워크에 편입했다고 밝혔다.\n• 세인스버리 매장 신규 스크린과 함께 운영되며, 페스티벌 플레이스·퀸즈게이트·리바트 해머스미스 등 쇼핑몰 3곳 신규 계약도 따냈다.\n• 트래퍼드 센터 입구에는 70㎡ 규모 2D·3D 연출이 가능한 프리미엄 'Trafford MAX' 스크린을 열고 아스다 캠페인으로 시작했다.\n• BMO는 '구매 시점(point-of-purchase) 프리미엄 인벤토리에 대한 광고주 수요가 강하다'고 설명했다.",
+          "implications": "[🔵 트렌드] 모리슨스는 ESL(뷰전)·플래싱 라벨에 이어 디지털 스크린까지 매장 미디어 인벤토리를 확장 중이며, 리테일 미디어의 매장 내 구현이 가속되고 있다. [🟢 기회] 대형 스크린과 셸프 엣지(ESL·전자종이 POP)를 결합한 '매장 내 풀퍼널 미디어' 제안이 유효하다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32215/Bauer-Media-Outdoor-release-image.jpg",
+          "pubDate": "2026-11-24",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/24/bauer-media-outdoor-announces-addition-of-300-morrisons-screens-to-its-uk-retail-network",
+          "sourceName": "Retail Technology Innovation Hub"
+        }
+      ],
+      "편의점": [
+        {
+          "title": "美 트래블센터 체인 러브스, 셰프 디지털 솔루션 플랫폼으로 주유기 스크린 광고 약 700개 전 지점 확대",
+          "summary": "• 미국 트래블센터·편의점 체인 러브스(Love's)가 리테일 미디어 플랫폼 업체 셰프 디지털 솔루션(Shep)과 손잡고 주유기 스크린 광고를 약 700개 전 지점으로 단계적 확대한다.\n• 2026년 초 100개 지점 PoC를 거쳐 2027년 말까지 전면 구축을 완료할 계획이다.\n• Shep 플랫폼은 주유기 디스플레이·외부 및 매장 사이니지·메뉴보드·POS 디스플레이를 하나의 클라우드 네트워크로 연결해 콘텐츠·하드웨어·성과 분석을 통합 관리한다.\n• 러브스 미디어 그룹은 이를 옴니채널 리테일 미디어의 핵심 축으로 키울 방침이다.",
+          "implications": "[🔵 트렌드] 편의점·주유소 업태에서도 '포어코트+인스토어 스크린' 통합 리테일 미디어 네트워크가 확산되고 있다. [🟢 기회] 편의점 매대의 ESL·전자종이 POP를 같은 CMS에 묶는 통합 제안이 북미 C-스토어 공략 포인트가 될 수 있다.",
+          "imageUrl": "https://imgproxy.divecdn.com/oUpgAHfGtzYslEA70DvgCIcejUcjpsGBanOQUBT8S8s/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9yZW1vZGVsZWRfbG92ZXMuanBn.webp",
+          "pubDate": "2026-11-24",
+          "sourceUrl": "https://www.cstoredive.com/news/loves-to-scale-pump-screen-advertising-across-its-nearly-700-locations/875237/",
+          "sourceName": "C-Store Dive"
+        },
+        {
+          "title": "일본 패밀리마트·세븐일레븐, 매장 디지털 사이니지 확대…패밀리마트 1.2만 점포, 세븐일레븐 8,700개점 목표",
+          "summary": "• 일본 편의점 패밀리마트가 약 1만 2,000개 점포에 디지털 사이니지를 설치했다고 스트레이츠타임스가 보도했다.\n• 세븐일레븐은 약 3,700개 매장에서 사이니지를 가동 중이며, 수개월 내 8,700개점으로 확대할 계획이다.\n• 양사는 사이니지를 통해 구매 전환과 광고 매출(리테일 미디어)을 늘리는 것을 목표로 한다.\n• 일본 편의점 업계 전반으로 매장 내 디지털 미디어 인프라 경쟁이 본격화되고 있다.",
+          "implications": "[🔵 트렌드] 일본 편의점이 대규모 매장 미디어 네트워크를 구축하며 아시아 인스토어 리테일 미디어가 빠르게 성장 중이다. [🟢 기회] 일본 편의점은 ESL 도입이 상대적으로 더딘 시장으로, 사이니지와 연동되는 ESL·전자종이 POP 제안으로 진입 기회를 모색할 수 있다.",
+          "imageUrl": "https://nmgprod.s3.amazonaws.com/media/file/bb/fb/39913faa73697fca6dc5e1deaaee/cover_image__wqwy3W2z__AdobeStock_298468732_Editorial_U.jpeg.1600x900_q85_crop_upscale.webp",
+          "pubDate": "2026-11-23",
+          "sourceUrl": "https://www.digitalsignagetoday.com/news/japan-c-store-chains-expand-digital-signage-footprints/",
+          "sourceName": "Digital Signage Today"
+        }
+      ],
+      "백화점": [
+        {
+          "title": "도큐백화점·아빔컨설팅, 시부야 스크램블 스퀘어서 AI 카메라·사이니지 기반 리테일 미디어 실증",
+          "summary": "• 도큐백화점과 아빔컨설팅이 도쿄 시부야 스크램블 스퀘어 5층(+Q Goods)에서 AI 카메라와 디지털 사이니지를 활용한 리테일 미디어 PoC를 시작했다(1차 11/16~12/6, 2차 2027년 1/18~2/7).\n• AI 카메라가 추정한 고객 연령대·성별에 맞춰 브랜드·테넌트 광고를 송출하고, 시청률·평균 시청 시간을 AI 대시보드로 분석한다.\n• 광고 노출 데이터를 POS 매출과 대조해 구매 효과를 측정하고 다음 광고 배치를 최적화한다.\n• 영상은 매장 내 기기에서만 처리하고 녹화·외부 전송·개인식별정보 수집을 하지 않으며, 실증 종료 후 상용화 여부를 검토한다.",
+          "implications": "[🔵 트렌드] 일본에서도 '노출→구매' 측정이 가능한 인스토어 리테일 미디어 실증이 늘고 있다. [🟢 기회] ESL·셸프 카메라와 POS를 연동한 성과 측정은 SOLUM 리테일 미디어 솔루션의 핵심 가치와 맞닿아 있어, 일본 백화점·쇼핑몰 레퍼런스 확보 기회로 볼 수 있다.",
+          "imageUrl": "https://marketech-apac.com/wp-content/uploads/2026/11/Tokyu-Department-Store-ABeam-Consulting-pilot-AI-camera-digital-signage-retail-media-in-Tokyo-.webp",
+          "pubDate": "2026-11-24",
+          "sourceUrl": "https://marketech-apac.com/tokyu-department-store-abeam-consulting-pilot-ai-camera-digital-signage-retail-media-in-tokyo/",
+          "sourceName": "Marketech APAC"
+        }
+      ]
+    },
+    "majorCompanies": [
+      {
+        "title": "월마트, 메타 '뮤즈' AI 에이전트로 연말 할인 쇼핑 지원…MCP 기반 'Agent Gateway'·에이전트 전용 프로필 도입",
+        "summary": "• 월마트가 메타 뮤즈 앱에 커넥터를 열어 고객이 AI 에이전트를 통해 연말 할인 상품을 찾고 장바구니를 구성·결제할 수 있게 했다.\n• 신규 'Agent Gateway'는 MCP(모델 컨텍스트 프로토콜)를 활용해 에이전트가 더 빠르고 안정적으로 쇼핑하도록 지원하며, 고객의 전체 구매 이력을 공유하지 않고도 자주 사는 상품을 찾게 한다.\n• 'Agent Profile' 기능으로 고객은 뮤즈 전용 프로필을 승인하고 에이전트 구매 내역을 별도로 확인하며 승인 방식을 직접 정할 수 있다.\n• 월마트는 이미 ChatGPT·구글 제미나이와도 에이전틱 쇼핑을 연동했으며 자체 AI 에이전트 'Sparky' 기능도 확대 중이다.",
+        "implications": "[🔵 트렌드] 세계 최대 유통사가 외부 AI 에이전트용 표준 게이트웨이(MCP)를 구축하며 '에이전트가 쇼핑하는 시대'의 인프라를 선점하고 있다. [⚡ 액션] 월마트 매장 ESL·가격 데이터와 에이전트 채널 간 가격 일관성 요구가 커질 것이므로, ESL 플랫폼의 API·실시간 가격 동기화 기능을 강화 포인트로 검토할 필요가 있다.",
+        "imageUrl": "https://assets1.chainstoreage.com/images/v/16_x_9_640/2026-11/shop-with-muse-from-meta_0.jpg",
+        "pubDate": "2026-11-25",
+        "sourceUrl": "https://chainstoreage.com/walmart-enables-holiday-deal-finding-meta-muse-ai-agent",
+        "sourceName": "Chain Store Age"
+      },
+      {
+        "title": "테스코, 자율 청소 로봇을 익스프레스 1,300개 점포에 추가 배치…총 1,900개점으로 확대",
+        "summary": "• 테스코가 ICE·가우시움(Gausium)과 함께 6월 600개 익스프레스 점포에 도입한 자율 청소 로봇을 추가 1,300개 점포로 확대해 총 1,900개점에 배치한다.\n• 로봇은 직원과 협업하는 '코봇' 개념으로, 일상적인 바닥 청소를 맡아 직원이 고객 응대에 집중할 수 있게 한다.\n• 데이터 추적·리포팅을 기반으로 매일 일관된 청소 품질을 보장한다고 ICE는 설명했다.\n• 영국 편의점 업계 최대 규모의 매장 자동화 사례로 꼽힌다.",
+        "implications": "[🔵 트렌드] 테스코는 ESL(3,000개점 도입)·로봇 등 매장 자동화를 동시에 확대하며 '커넥티드 스토어'로 전환 중이다. [🟢 기회] 매장 운영 데이터(로봇·ESL·센서)를 통합 관리하는 플랫폼 수요가 커질 수 있어, SOLUM의 IoT 인프라·통합 관제 제안 여지가 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32227/Tesco.jpeg",
+        "pubDate": "2026-11-24",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/24/tesco-continues-roll-out-of-autonomous-cleaning-robots-across-its-express-convenience-store-estate",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "AS 왓슨, 55개 물류센터에 AI·로봇 기반 공급망 혁신 가속…재고 이동 작업 6시간→15분 단축",
+        "summary": "• 세계 최대 헬스·뷰티 유통사 AS 왓슨이 AGV·AMR·자동 피킹 시스템·AI 수요예측 등 AI·로보틱스·자동화를 55개 물류센터에 확대 적용하고 있다고 밝혔다.\n• 베네룩스 에데(Ede) 물류센터는 자동화로 같은 인력에서 처리량이 두 배로 늘었고, AI로 점포 간 재고 이동 작업 시간이 6시간에서 15분으로 줄었다.\n• 실시간 재고 가시성과 지능형 주문 라우팅으로 클릭앤컬렉트·딜리버리 등 O+O(오프라인+온라인) 역량을 강화했으며, 회전율 높은 상품의 매대 가용률 약 99%를 목표로 한다.\n• 자동화 물류센터 인력의 약 50%가 여성일 정도로 작업 환경 개선 효과도 강조했다.",
+        "implications": "[🔵 트렌드] 공급망 AI가 '매대 가용률(OSA)' KPI로 직결되면서, 매장 단의 셸프 모니터링·ESL 데이터와 물류 AI를 연결하는 수요가 커지고 있다. [🟢 기회] 왓슨스는 아시아·유럽 대형 드럭스토어 체인으로, SOLUM의 셸프 모니터링·ESL 연계 제안 대상이 될 수 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32218/Watsons-China.jpg",
+        "pubDate": "2026-11-24",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/24/as-watson-ramps-up-ai-powered-supply-chain-transformation-push-across-55-distribution-centres",
+        "sourceName": "Retail Technology Innovation Hub"
+      }
+    ],
+    "solutionProviders": [
+      {
+        "title": "한쇼, 루마니아 오샹과 '스마트 카트' 파일럿 성과 공개…만족도 97.6%·객단가 38% 상승",
+        "summary": "• 한쇼(Hanshow)가 11월 25일 오샹 루마니아·셀프체크아웃 SW 업체 shopreme과 함께 부쿠레슈티 오샹 매장에 스마트 카트 24대를 도입한 파일럿 결과를 공식 발표했다.\n• 초기 평가 기간 이용 고객 만족도 97.6%, 참여 고객 평균 객단가 38% 증가라는 예비 지표를 제시했다.\n• 오샹 루마니아는 이미 57개 점포에 한쇼 ESL 170만 개 이상을 설치했고, 38개 점포에서 shopreme 모바일 Scan & Go를 운영 중이어서 추가 POS 연동 없이 카트를 붙일 수 있었다.\n• 한쇼는 카트를 '광고 화면 추가'가 아닌 상품 탐색·장바구니 가시성·프로모션·셀프체크아웃을 잇는 인스토어 리테일 미디어 접점으로 포지셔닝했다(9월 ESM 보도된 파일럿의 성과 업데이트).",
+        "implications": "[🔴 위협] 한쇼가 ESL 설치 기반 위에 스마트 카트·리테일 미디어를 얹어 객단가 개선 수치를 앞세우고 있어, 'ESL+카트+미디어' 번들 경쟁이 본격화되고 있다. [⚡ 액션] SOLUM도 기존 ESL 고객사 대상 카트·Scan&Go 파트너(셀프체크아웃 SW) 연계 레퍼런스와 정량 KPI(객단가·만족도)를 확보해 대응 자료를 마련할 필요가 있다.",
+        "imageUrl": "https://storage.hanshow.com/production/storage/images/pages/news/press-releases/2026.09.22_Auchan%20Romania%20Smart%20Cart/Main%20image%201.png",
+        "pubDate": "2026-11-25",
+        "sourceUrl": "https://www.hanshow.com/en/news/auchan-romania-launches-smart-cart-pilot-with-hanshow-and-shopreme",
+        "sourceName": "Hanshow Newsroom"
+      }
+    ],
+    "technology": [
+      {
+        "title": "메타 개인 AI 에이전트 '뮤즈(Muse)' 영국 출시…아르고스·세인스버리·데버넘스 등 입점, ICO는 개인정보 경고",
+        "summary": "• 메타의 개인 AI 에이전트 뮤즈가 11월 24일 영국에 출시됐으며 아르고스(15만 개 이상 상품)·세인스버리·JD스포츠·데버넘스 그룹·오카도 리테일·커리스·ASOS 등이 런칭 파트너로 참여했다.\n• 고객이 상품 탐색·비교·장바구니 구성을 요청하면 뮤즈가 리테일러 사이트에서 작업을 수행하고, 최종 구매는 고객이 승인하는 구조다.\n• 영국 정보위원회(ICO)는 출시 직후 성명을 내고 에이전틱 AI 소비자 제품은 설계 단계부터 개인정보 보호를 내재화해야 한다며, 메타가 자발적 모니터링·보고 체계에 합의했다고 밝혔다.\n• 앞서 캐나다 로블로, 미국 월마트·고퍼프 등도 뮤즈 연동을 발표하며 에이전틱 커머스 경쟁이 가속되고 있다.",
+        "implications": "[🔵 트렌드] 에이전틱 커머스가 주요 유통사로 빠르게 확산되며, 매장 가격·재고 데이터의 실시간 정확성이 AI 채널 경쟁력으로 직결된다(인접 트렌드). [🟢 기회] ESL 가격 데이터와 AI 에이전트용 상품·가격 피드의 일원화(옴니채널 가격 일치)를 SOLUM 플랫폼 가치로 제시할 수 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32229/argos-store-exterior-shot-2.jpg",
+        "pubDate": "2026-11-24",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/24/argos-customers-can-now-shop-with-muse-as-metas-personal-ai-agent-goes-live-in-uk",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "RELEX 솔루션즈, 패션 특화 AI 재고계획 스타트업 '오톤(autone)' 인수…라이프스타일 사업부 신설",
+        "summary": "• 공급망·리테일 계획 SW 기업 RELEX가 런던 기반 AI 재고계획·최적화 기업 autone을 인수했다(금액 비공개).\n• autone은 패션·의류·럭셔리·라이프스타일 분야의 매입·배분·보충 의사결정을 지원하며, 갤러리 라파예트·로베르토 카발리·더 쿠플스·선스펠 등을 고객으로 두고 있다.\n• RELEX는 autone을 중심으로 패션·스포츠·라이프스타일 전담 신규 사업부 'Lifestyle'을 꾸린다.\n• 인터스포츠 프랑스 등 기존 고객은 시즌 상품 계획부터 시즌 중 재고관리까지 하나의 엔진으로 통합하는 효과를 기대하고 있다.",
+        "implications": "[🔵 트렌드] 뷰전과 파트너십을 확대한 RELEX가 버티컬 AI를 인수하며 '수요예측·보충' 영역을 강화하고 있다. [⚡ 액션] ESL·셸프 데이터를 AI 보충 엔진과 연계하는 생태계 경쟁에서 SOLUM도 RELEX·블루욘더 등 계획 SW 업체와의 연동 레퍼런스를 확보할 필요가 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32224/Acquisition.PNG",
+        "pubDate": "2026-11-24",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/11/24/relex-solutions-snaps-up-autone-to-anchor-new-fashion-sports-and-lifestyle-business-unit",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "美 US 푸드, 재고 스캔 로봇 파일럿 6개 물류창고로 확대…연말까지 시범 착수",
+        "summary": "• 미국 식자재 유통사 US 푸드(US Foods)가 재고 스캔 로봇 시범 운영을 6개 물류창고에 추가로 확대해, 연말까지 각 시설에서 파일럿을 시작할 계획이라고 데이비드 플릿먼 CEO가 투자자들에게 밝혔다.\n• 회사는 8월 실적 발표에서 처음 기술 프로젝트를 공개했으며, 창고 운영 자동화를 점유율·생산성·마진 개선 수단으로 보고 있다.\n• AI는 배송 경로 최적화, 물량·인력 예측, 품목 수요예측에도 활용되고 있다.\n• UNFI 등 식품 도매업계 전반에서 AI 기반 공급망 계획 플랫폼 도입이 확산되는 추세다.",
+        "implications": "[🔵 트렌드] 재고 스캔 로봇이 매장뿐 아니라 B2B 식자재 물류창고로 확산되며 '재고 가시성' 시장이 넓어지고 있다(인접 트렌드). [🟢 기회] 창고·백룸용 전자종이 라벨·디지털 피킹(SOLUM Digital Picking)과 스캔 로봇 데이터를 결합한 제안 여지가 있다.",
+        "imageUrl": "https://imgproxy.divecdn.com/oWqJDF5rmcWWzchhNPHeNT9UbHzw-5vgyxVWcmuw2Rs/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDQ3MjU2OTczLmpwZw==.webp",
+        "pubDate": "2026-11-25",
+        "sourceUrl": "https://www.grocerydive.com/news/us-foods-tests-inventory-scanning-robots/875705/",
+        "sourceName": "Grocery Dive"
+      },
+      {
+        "title": "크로거·웨그먼스 AI 쇼핑 어시스턴트 기반 '쿡리스트' CEO 인터뷰…건강·예산 목표 맞춘 식단·장보기 AI 지향",
+        "summary": "• 크로거·웨그먼스가 웹·앱 쇼핑 어시스턴트의 기반으로 채택한 생성형 AI 플랫폼 쿡리스트(Cooklist)의 다니엘 비티엘로 CEO가 그로서리 다이브와 인터뷰했다.\n• 2018년 레시피 앱으로 출발해 타깃을 초기 고객으로 확보한 뒤, 슈퍼마켓용 생성형 AI 쇼핑 어시스턴트 플랫폼으로 전환했다.\n• 비티엘로 CEO는 건강·라이프스타일·재정 목표를 이해해 식단과 장보기를 계획해 주는 AI가 '무엇을 먹을지' 문제의 큰 기회라고 강조했다.\n• 로열티 구매 데이터를 활용한 개인화가 핵심 경쟁력으로 제시됐다.",
+        "implications": "[🔵 트렌드] 식료품 유통사의 AI 쇼핑 어시스턴트가 '식단 계획→장바구니'로 진화하며, 매장 내 상품 위치·가격 정보와의 연결이 다음 과제로 떠오른다(인접 트렌드). [🟢 기회] ESL 기반 상품 위치 안내(플래시·내비게이션)와 AI 어시스턴트의 연동을 매장 경험 솔루션으로 제안할 수 있다.",
+        "imageUrl": "https://imgproxy.divecdn.com/A5BtMZan6ktE6NpcmGThR8hMST3MDRHM-CmJGjZnpFA/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Lcm9nZXJfT2NhZG8yLmpwZw==.webp",
+        "pubDate": "2026-11-24",
+        "sourceUrl": "https://www.grocerydive.com/news/daniel-vitiello-cooklist-agentic-ai-grocery-shopping-supermarkets/875511/",
+        "sourceName": "Grocery Dive"
+      },
+      {
+        "title": "H&M, 주문관리시스템을 SAP 하이브리스에서 플루언트 커머스로 교체…AI 에이전트 기반 컴포저블 OMS 가동",
+        "summary": "• H&M이 SAP 하이브리스 OMS를 호주 플루언트 커머스(Fluent Commerce)의 'Fluent Order Management'로 교체해 11월 가동에 들어갔다.\n• 약 50명 팀이 10개월 만에 마이그레이션을 완료했으며, 모놀리식 대신 API·이벤트 기반 컴포저블 구조를 채택한 것이 핵심 이유다.\n• 시스템은 AI 에이전트로 재고·가용성·주문 적체 데이터를 실시간 분석하고, 온라인·앱·매장 전 채널 주문의 이행 위치 선정과 피킹·배송을 조율한다.\n• 플루언트 커머스는 신규 기능·워크플로 개발에 앤트로픽의 Claude 플랫폼을 활용한다고 밝혔다.",
+        "implications": "[🔵 트렌드] 대형 패션 유통사가 매장을 이행 거점으로 쓰는 옴니채널 OMS로 전환하며, 매장 재고 정확도의 중요성이 커지고 있다(인접 트렌드). [🟢 기회] ESL 기반 매장 피킹 지원(플래시 라벨)·재고 가시성 솔루션을 '매장 주문이행(Ship-from-store)' 효율화 도구로 제안할 수 있다.",
+        "imageUrl": "https://retail-optimiser.de/wp-content/uploads/2026/11/HM-Online-Sendung-Foto-Juergen-Schwarz-via-Alamy.jpeg",
+        "pubDate": "2026-11-25",
+        "sourceUrl": "https://retail-optimiser.de/en/hm-replaces-sap-hybris-order-management-with-fluent-commerce/",
+        "sourceName": "Retail Optimiser"
+      }
+    ]
+  }
+}
