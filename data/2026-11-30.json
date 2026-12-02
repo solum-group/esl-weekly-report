@@ -1,12 +1,201 @@
 {
   "weekId": "2026-11-30",
-  "weekLabel": "2026.11.30 ~ 2026.11.30",
-  "searchAnalysis": "**11월 30일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 KST 실행, 미·유럽은 일요일·검색 색인 지연). 목요일 run에서 확장 예정.",
+  "weekLabel": "2026.11.30 ~ 2026.12.06",
+  "searchAnalysis": "**11월 30일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 KST 실행, 미·유럽은 일요일·검색 색인 지연). 목요일 run에서 확장 예정. **12월 3일(목) 수집:** 11/30~12/2 범위 20건(뉴스룸 9건 + RSS 11건 + 검색 0건). 주요: SOLUM 'Retail IoT HaLow 얼라이언스' 추진(뉴라컴·모스마이크로·SUNMI·스캔딧·심비 등 12개사 MOU, NRF 2027 공개), 오샹-액센츄어-뷰전 보르도-부리악 AI 하이퍼마켓(ESL 7.5만·스마트레일 8,500·센서 700), 스트롱포인트-뷰전 스페인 지역 유통사 ESL 약 60만 개 수주, 킹 수퍼스(크로거) 심비 탤리 로봇 콜로라도 배치, 뉴욕 ESL '서지 프라이싱' 반발(FOX5)·뉴욕주 감시가격 법안 거부권 촉구·테네시 HB 21 발의·캐나다 경쟁국 가격관행 중간결과·하원 윤리위 청문회(월마트 특허), 남아공 가격표 미교체 손실, 英 블프 -6.4%/사이버먼데이 +10.5%, 테스코 오로르 3,000개점, 웨그먼스 안면인식, 알캄포 AutoScan 전 직영점, 오픈AI dots 英 출시, 日 데리시키친 사이니지 1.12만 대, 베이카우스 6,300 스크린, 임베드사이니지-사인IQ, 리스너-제록스, 스트롱포인트 美 매장피킹 분석. [커버리지] 이번 run은 WebFetch 대신 사용자 기기 셸(curl)로 직접 순회: RTIH=홈+page2~5 전수·RSS(?format=rss, curl --compressed로 gzip 해결)·5건(카테고리/태그 페이지는 링크 미노출로 홈 전수로 대체) / Vusion=방문·1건(11/30 오샹) / SOLUM=SPA→Google News·Yahoo(PRN) 미러로 1건 / Hanshow=방문·범위 내 무기사(中 개원증권 커버리지 개시 리포트는 원문 URL 미확인으로 제외) / Pricer=방문·무기사(최신 11/11) / ZKONG·EInk=무기사 / Digitimes=방문·ESL 무기사 / Supermarket News=방문(최신 12/2)·1건 / Retail Optimiser=방문·범위 내 신규 없음 / RetailDetail=방문·무관련 / ESM=방문(최신 오샹 AI 테스트, 동일건) / Retail Dive·Grocery Dive=토픽면 403→RSS 피드 파싱 성공·ESL 관련 무기사(블프·인사) / Chain Store Age·Progressive Grocer=403·RSS 빈 응답(미확인) / The Grocer=404(미확인) / StrongPoint 뉴스룸·피드=2건 / Google News RSS 6종+다국어(한·중·일·불·독·서) 쿼리=11건 / Bing News RSS로 원문 URL 확보. [제외] 월마트 Agent Gateway 후속(SN 12/2, 기수집 이슈), RELEX-autone(기수집), 오카무라 ESL(기수집), Tu Super 말라가 다이내믹 프라이싱 후속(기수집), Sun Sentinel 감시가격 칼럼(11/29·오피니언), Simbe CMO 인사(킹 수퍼스 건에 병합), 인사·패션 매장·BNPL·결제 기사, 이스포츠 'ESL' 노이즈. [감사] RTIH 홈 5페이지·Dive RSS·SN·Google News 대조 결과 범위 내 추가 미수집 0건(단, CSA·PG·The Grocer 미확인).",
   "sections": {
-    "industryTrends": [],
-    "customerAdoption": {},
-    "majorCompanies": [],
-    "solutionProviders": [],
-    "technology": []
+    "industryTrends": [
+      {
+        "title": "美 뉴욕서 '슈퍼마켓 서지 프라이싱' 우려 확산…전자가격표(ESL) 확대에 소비자·의원 반발",
+        "summary": "• 월마트·홀푸드 등 미국 전역 식료품점에 ESL이 빠르게 보급되며, 매대 전체 가격을 몇 분 만에 바꿀 수 있게 됐다는 FOX 5 뉴욕 보도다.\n• 유통사는 업무 효율 향상을 강조하지만, 뉴욕 소비자와 주의원들은 알고리즘 기반 '서지 프라이싱'·폭리로 이어질 수 있다고 우려한다.\n• 뉴욕주에서는 식료품·약국 ESL 사용 제한과 감시 가격 금지를 담은 법안 논의가 진행 중이다.",
+        "implications": "[🔴 위협] 주요 시장인 뉴욕에서 ESL 자체가 '서지 프라이싱 도구'로 프레이밍되고 있다. [⚡ 액션] 가격 변경 이력 공개·변경 빈도 제한 등 '가격 투명성 기능'을 미국 고객사·업계단체(NGA 등)와 함께 적극 홍보할 것.",
+        "imageUrl": "https://images.foxtv.com/static-media.fox.com/fmcv3/prod/fts/pgwpo8anqld85ay6/1200/630/kkodde443xvv8lj4.jpg?ve=1&tl=1",
+        "pubDate": "2026-11-30",
+        "sourceUrl": "https://www.fox5ny.com/video/fmc-0r251qu6lhe5yvri",
+        "sourceName": "FOX 5 New York"
+      },
+      {
+        "title": "뉴욕주 감시가격 금지 법안 의회 통과…뉴욕주 경제인협회, '할인 축소 우려'로 호컬 주지사에 거부권 촉구",
+        "summary": "• 뉴욕주 의회가 개인 데이터로 일부 소비자에게 더 높은 가격을 매기는 것을 막는 '감시가격(Surveillance Pricing) 법안'을 통과시켰고, 뉴욕시도 유사 조례를 추진 중이다.\n• 뉴욕주 경제인협회(Business Council)는 법안 취지에는 공감하지만 쿠폰·로열티 할인 등 개인화 할인까지 제한될 수 있다며 주지사 거부권 행사를 요구했다.\n• 협회는 법안이 식료품·의류·외식·여행 등 전반에서 오히려 소비자 부담을 늘릴 수 있다고 주장한다.",
+        "implications": "[🔵 트렌드] 규제 쟁점이 '가격 인상 금지'에서 '개인화 할인 허용 범위'로 이동 중이다. [⚡ 액션] ESL 기반 개인화 프로모션(앱 연동 등) 기능은 뉴욕주 최종 법문(서명/거부 여부)을 확인한 뒤 미국 제안서에 반영할 것.",
+        "imageUrl": "https://npr.brightspotcdn.com/dims4/default/e7bdc66/2147483647/strip/true/crop/1706x896+0+126/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc0%2Fb7%2Fdea17493466485d7640e4693f361%2Fmarshalls-mall-1-ed.jpg",
+        "pubDate": "2026-12-01",
+        "sourceUrl": "https://www.waer.org/news/2026-12-01/nys-surveillance-pricing-bill-could-limit-discounts-business-council-urges-veto",
+        "sourceName": "WAER"
+      },
+      {
+        "title": "美 테네시주, '개인화 알고리즘 가격 책정' 금지 법안(HB 21) 발의",
+        "summary": "• 존 레이 클레먼스 테네시주 하원의원(민주)이 11월 30일 개인화 알고리즘 가격 책정을 금지하는 HB 21을 발의했다.\n• 법안은 이를 1977년 테네시 소비자보호법상 불공정·기만 행위로 규정한다.\n• 같은 상품을 옆 사람보다 비싸게 사는 상황을 막는 것이 취지이며, 클레먼스 의원은 2026년 회기에도 유사 법안을 냈으나 무산됐다.\n• 뉴저지는 7월 감시가격 보호법에 서명하는 등 주 단위 입법이 확산 중이다.",
+        "implications": "[🔵 트렌드] 남부 주로도 감시가격 규제 발의가 확산되고 있다. ESL 자체 금지가 아닌 '개인 데이터 기반 차등가격' 금지가 주류라는 점을 고객 커뮤니케이션에 활용할 수 있다.",
+        "imageUrl": "https://gray-wsmv-prod.gtv-cdn.com/resizer/v2/UGSOOULTYRCRVAGU4KVY3645MQ.png?auth=61540ee7324e5f45ea1e46d9eb3c9d08e7024f2d19ffb182faaa7caea13f579f&width=1200&height=600&smart=true",
+        "pubDate": "2026-12-01",
+        "sourceUrl": "https://www.wsmv.com/2026/12/01/proposed-tennessee-bill-would-ban-personalized-algorithmic-pricing/",
+        "sourceName": "WSMV"
+      },
+      {
+        "title": "캐나다 경쟁국, '개인화·다이내믹 프라이싱 등 복잡한 식료품 가격 관행에 소비자 우려' 중간 결과 발표",
+        "summary": "• 캐나다 경쟁국(Competition Bureau)이 6월 착수한 식품 공급망 경쟁 검토의 중간 업데이트를 11월 30일 발표했다.\n• 약 200개 기업·단체·소비자 의견 수렴 결과, 개인화 가격·로열티 할인·다이내믹 프라이싱·묶음 할인 등으로 가격 비교가 어려워졌다는 우려가 제기됐다.\n• 일부 응답자는 소수 대기업이 가공·도매·운송을 장악한 수직적 집중과 시장 지배력 문제도 지적했다.",
+        "implications": "[🔵 트렌드] 캐나다도 가격 투명성 규제 논의가 본격화했다. [🟢 기회] 단위가격·프로모션 조건을 명확히 표시하는 ESL의 '가격 비교 용이성' 기능을 캐나다 유통사(로블로·소비스 등) 대상 규제 대응 솔루션으로 포지셔닝할 수 있다.",
+        "imageUrl": "https://www.theglobeandmail.com/resizer/v2/YHXRZF4AARHN5C3NNIWVLXJCWE.jpg?auth=6e01181e402e2cf3c615b23c23cf3f7d174f880a4d9174363e9d870ac5c48fa1&width=1200&height=800&quality=80&smart=true",
+        "pubDate": "2026-11-30",
+        "sourceUrl": "https://www.theglobeandmail.com/business/article-canadians-concerned-about-complexity-of-grocery-pricing-practices/",
+        "sourceName": "The Globe and Mail (The Canadian Press)"
+      },
+      {
+        "title": "캐나다 하원 윤리위 청문회서 월마트·아마존·에어캐나다 '감시가격 미사용' 증언…월마트 관련 특허 추궁",
+        "summary": "• 11월 30일 캐나다 하원 윤리위원회의 감시가격 연구 청문회에서 에어캐나다·티켓마스터·아마존·월마트와 유통업 단체가 모두 감시가격을 쓰지 않는다고 밝혔다.\n• 월마트 캐나다는 감시가격을 뒷받침할 수 있는 특허를 출원한 데 대해 '특허는 개념일 뿐 상용화·고객 적용을 의미하지 않는다'고 해명했다.\n• 미국 시민단체 그라운드워크 콜래버러티브는 10월 보고서에서 월마트의 관련 특허들을 지적한 바 있다.",
+        "implications": "[🔵 트렌드] 북미 의회 차원에서 유통사의 가격 기술(특허 포함)이 감시 대상이 됐다. 고객사가 ESL 도입 시 '개인화 가격 미사용' 선언을 요구받을 가능성에 대비한 기능·정책 가이드를 준비할 것.",
+        "imageUrl": "https://www.theglobeandmail.com/resizer/v2/A5PSKLYQCJERBOZZYLQT5LGSBI.jpg?auth=581ec83903b28aea878f57dda6ad7000b843e3a6c19e203184c908f799f25a1b&width=1200&height=800&quality=80&smart=true",
+        "pubDate": "2026-12-01",
+        "sourceUrl": "https://www.theglobeandmail.com/business/article-major-companies-deny-using-surveillance-pricing-at-committee-hearing/",
+        "sourceName": "The Globe and Mail (The Canadian Press)"
+      },
+      {
+        "title": "남아공, 연말 프로모션 가격표 미교체 시 하루 30만 랜드 손실 가능…'표시 가격 우선' 소비자보호법 리스크",
+        "summary": "• 남아공 소비자보호법 23조는 표시 가격보다 비싸게 받을 수 없고, 두 가격이 표시되면 낮은 가격이 적용되도록 규정한다.\n• 블랙프라이데이 프로모션 종료 후 시스템 가격은 즉시 복귀해도 종이 프로모션 태그가 매대에 남으면 계산대에서 낮은 가격을 적용해야 한다.\n• R20 차이 상품이 한 매장에서 300개 팔리면 R6,000, 50개 매장이면 하루 R30만 손실이 발생할 수 있으며, 본사는 1월에야 원인 불명의 마진 손실로 확인한다는 분석이다.\n• '명백한 착오' 면책(23조 9항)은 표시 수정과 고객 고지가 전제돼 범위가 매우 좁다.",
+        "implications": "[🟢 기회] 종이 가격표 교체 지연에 따른 마진 손실을 정량화한 사례로, ESL ROI 논리에 그대로 활용 가능하다. [⚡ 액션] 남아공(쇼프라이트·픽앤페이 등) 대상 연말 성수기 가격 정합성 사례로 영업 자료화할 것.",
+        "imageUrl": "https://biz-file.com/c/2612/829482-1200x624.jpg?7",
+        "pubDate": "2026-12-02",
+        "sourceUrl": "https://www.bizcommunity.com/article/festive-shelf-price-mistakes-could-cost-retailers-r300000-in-a-day-851063a",
+        "sourceName": "Bizcommunity"
+      },
+      {
+        "title": "英 블랙프라이데이 온라인 매출 -6.4%로 2021년 이후 최악…사이버먼데이 +10.5%가 피크 주간 견인(IMRG)",
+        "summary": "• IMRG에 따르면 2026년 블랙프라이데이 영국 온라인 매출은 전년 대비 6.4% 감소해 2021년 이후 최저 성과를 냈다.\n• 반면 사이버먼데이는 10.5% 성장하며 6년 만의 최고 증가율을 기록해 피크 주간 전체 실적을 끌어올렸다.\n• IMRG는 주문 유입과 전환율이 주간 내내 부진해 유통사들이 큰 압박을 받았다고 평가했다.",
+        "implications": "[🔵 트렌드] 영국 유통사의 연말 실적 압박은 2027년 매장 CAPEX 의사결정에 영향을 줄 수 있다. 비용 절감형(인건비·가격 오류 손실 절감) ESL ROI 메시지를 강화할 시점이다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32328/sainsburyscobhamedit_11-1.jpg",
+        "pubDate": "2026-12-02",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/2/cyber-monday-comes-to-the-rescue-of-uk-online-retailers-as-black-friday-2026-bombs-imrg",
+        "sourceName": "Retail Technology Innovation Hub"
+      }
+    ],
+    "customerAdoption": {
+      "하이퍼마켓": [
+        {
+          "title": "오샹, 액센츄어·뷰전과 보르도-부리악 차세대 하이퍼마켓서 AI 매장 운영 테스트…ESL 7.5만 개·스마트레일 8,500개",
+          "summary": "• 오샹 리테일이 11월 24일 개점한 보르도-부리악 하이퍼마켓을 실증 매장으로 삼아 액센츄어·뷰전과 AI 기반 매장 운영 솔루션을 대규모 시험 도입했다.\n• 매장에는 ESL 7만 5,000개 이상, 스마트 레일 8,500개 이상, 뷰전 센서 700개가 설치돼 진열대를 완전히 디지털화하고 상품 위치·실시간 매장 정보를 제공한다.\n• 액센츄어 'Intelligent Store Brain'이 뷰전 인프라 신호를 오샹의 판매·재고·발주 데이터와 결합해 우선순위 작업으로 변환, 직원 앱으로 전달한다(결품 실시간 알림 → 상품 스캔 시 해당 ESL 점등).\n• 전 직원이 새 도구 교육을 받았으며, 오샹은 '하이퍼마켓을 다시 발견의 장소로' 만드는 차세대 하이퍼마켓 모델의 일부로 추진한다.",
+          "implications": "[🔴 위협] 뷰전이 ESL+스마트레일+센서+SI(액센츄어) 결합으로 '매장 운영 OS' 레퍼런스를 프랑스 대형 유통사에서 확보했다. [⚡ 액션] SOLUM도 대형 SI·클라우드 파트너와 결합한 결품 감지→작업 지시→ESL 점등 워크플로 패키지를 하이퍼마켓 세그먼트용으로 정식화할 필요가 있다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32308/auchan-news.jpg-copy.jpg",
+          "pubDate": "2026-11-30",
+          "sourceUrl": "https://www.prnewswire.com/news-releases/auchan-retail-accenture-and-vusion-reinvent-everyday-store-operations-with-ai-302952375.html",
+          "sourceName": "PR Newswire"
+        }
+      ],
+      "슈퍼마켓": [
+        {
+          "title": "스페인 지역 식료품 유통사, 경쟁입찰 통해 스트롱포인트-뷰전 커넥티드 스토어 도입…ESL 약 60만 개",
+          "summary": "• 스트롱포인트가 스페인의 한 지역 식료품 유통사로부터 뷰전 '엣지센스' 플랫폼과 ESL 공급 계약을 경쟁입찰로 수주했다(12월 1일 발표).\n• 2026년 말부터 2027년에 걸쳐 단계적으로 배치되며 규모는 ESL 약 60만 개다.\n• 스트롱포인트 스페인이 공급·설치·서비스·지원을 맡는 주계약자이며, 뷰전과의 다면적 파트너십의 성과로 소개됐다.\n• 스트롱포인트는 10월에도 스페인 지역 유통사의 뷰전 솔루션 주문을 발표한 바 있어 스페인에서 뷰전 채널 확장이 이어지고 있다.",
+          "implications": "[🔴 위협] 뷰전이 현지 리셀러(스트롱포인트)를 통해 스페인 중견 유통사 입찰을 연속 수주 중이다. [⚡ 액션] 스페인·이베리아 시장에서 SOLUM 현지 설치·유지보수 파트너 역량을 점검하고 입찰 대응 체계를 강화할 것.",
+          "imageUrl": "",
+          "pubDate": "2026-12-01",
+          "sourceUrl": "https://www.strongpoint.com/news/spanish-grocery-retailer-partners-with-strongpoint-to-bring-vusion-connected-store-solutions-to-its-stores/",
+          "sourceName": "StrongPoint"
+        },
+        {
+          "title": "크로거 계열 킹 수퍼스, 콜로라도 매장에 심비 '탤리' 셸프 스캔 로봇 도입…가격 오류·결품 감지",
+          "summary": "• 크로거 계열 킹 수퍼스(King Soopers)가 콜로라도 전역 매장에 심비 로보틱스의 자율 재고 로봇 '탤리(Tally)'를 투입했다.\n• 탤리는 고해상도 360도 어안 카메라로 가격 오류·결품·오진열 상품을 감지하며, 크로거는 지난해부터 미국 매장에 로봇을 도입해 왔다.\n• 킹 수퍼스는 직원이 결품 진열대를 더 빠르게 파악·대응하고 고객 응대에 시간을 쓸 수 있다고 설명했다.\n• 같은 주 심비는 케이틀린 앨런을 CMO로 승진시키며 '피지컬 AI·스토어 인텔리전스' 사업의 글로벌 확장을 예고했다.",
+          "implications": "[🔵 트렌드] 셸프 스캔 로봇의 '가격 오류 감지'는 ESL의 가격 정확성 가치와 겹치면서도 상호보완적이다. [🟢 기회] 심비는 SOLUM HaLow 얼라이언스 참여사이므로, 로봇 감지 결과→ESL 가격·재고 표시 자동 보정 연계를 크로거 계열에 공동 제안할 여지가 있다.",
+          "imageUrl": "https://media.9news.com/assets/KUSA/images/acfcca73-467a-48e8-bb48-95f3b8de0cd6/20261123T153639/acfcca73-467a-48e8-bb48-95f3b8de0cd6_1920x1080.jpg",
+          "pubDate": "2026-11-30",
+          "sourceUrl": "https://www.9news.com/article/life/style/colorado-guide/tally-king-soopers-robots-aisles-workers/73-a7023b1a-750f-407d-933c-82a674d2c30b",
+          "sourceName": "9NEWS"
+        }
+      ]
+    },
+    "majorCompanies": [
+      {
+        "title": "테스코, 오로르(Auror) 범죄 신고 플랫폼 영국 3,000개 전 매장 확대…시범 200개점서 상습범 293명 식별",
+        "summary": "• 테스코가 약 200개 매장 시범 운영 후 오로르의 소매 범죄 신고·인텔리전스 플랫폼을 영국 전 매장(약 3,000개)으로 확대한다.\n• 시범 기간 상습 절도범 293명을 식별했으며, 상위 10%가 전체 범죄 손실의 68%와 연결됐고 약 4명 중 1명은 직원에게 위협·폭언을 했다.\n• 개별 사건을 연결해 증거를 강화하고 경찰 수사로 이어지게 하는 것이 핵심 가치라고 테스코는 설명했다.",
+        "implications": "[🔵 트렌드] 영국 유통사의 매장 기술 투자 우선순위에 '손실 방지'가 크게 부상했다. ESL·카메라·센서 데이터와 손실 방지 플랫폼을 연계하는 시나리오를 검토할 만하다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32311/Tesco.jpg",
+        "pubDate": "2026-12-01",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/1/tesco-deploys-auror-crime-reporting-platform-across-store-estate-following-trial-earlier-this-year",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "웨그먼스, 뉴욕 일부 매장 안면인식 기술 사용 공개…먼로카운티 생체정보 고지 의무화 조례 영향",
+        "summary": "• 뉴욕주 먼로카운티가 생체정보 수집 시 고객 고지를 의무화하는 조례를 시행하면서 웨그먼스 일부 매장의 안면인식 사용이 드러났다.\n• 먼로카운티 3개 매장에 '안전한 쇼핑 환경 유지 목적으로만 사용하며 제3자와 공유하지 않는다'는 안내문이 게시됐다.\n• 웨그먼스는 뉴욕시 등 소수 매장에서 사용 중이라고 밝혔으나 구체적 위치는 공개하지 않았다.",
+        "implications": "[🔴 위협] 매장 내 카메라·비전 기술에 대한 프라이버시 규제·여론이 강화되고 있다. 비전 기반 셸프 모니터링 제안 시 '사람 미식별·온디바이스 처리' 설계를 명확히 할 것.",
+        "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt58a1f8f560a1ab0e/blt702a537db4223176/6b10683f73c623639a2e5955/The_Wegmans_corporate_logo_hangs_outside_their_Astor_Place_grocery_store_in_New_York_City.webp?disable=upscale&width=1200&height=630&fit=crop",
+        "pubDate": "2026-12-02",
+        "sourceUrl": "https://www.supermarketnews.com/grocery-technology/more-wegmans-stores-are-using-facial-recognition-tech",
+        "sourceName": "Supermarket News"
+      },
+      {
+        "title": "알캄포, 쇼프림과 모바일 '스캔&페이' AutoScan을 스페인 전 직영점으로 확대 완료",
+        "summary": "• 오샹 계열 스페인 알캄포가 쇼프림(shopreme)과 개발한 모바일 스캔&페이 'AutoScan'을 스페인 전 직영 매장으로 확대했다.\n• 7월 마드리드·카탈루냐·카스티야라만차 약 40개점에서 시작해 직영 전 매장(약 374개)으로 넓혔다.\n• 고객은 Club Alcampo 앱으로 상품을 스캔한 뒤 QR코드로 셀프계산대나 유인 계산대에서 결제하며, 직원용 감독 앱과 다층 손실방지 소프트웨어가 함께 쓰인다.",
+        "implications": "[🔵 트렌드] 오샹 그룹은 프랑스(뷰전 AI 하이퍼마켓)와 스페인(스캔&페이)에서 동시에 매장 디지털화를 가속 중이다. 스캔&페이 앱과 ESL 상품 위치 안내 연동을 오샹 계열 제안 포인트로 검토할 것.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32312/shopreme.jpeg",
+        "pubDate": "2026-12-01",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/1/alcampo-wraps-autoscan-scan-and-pay-roll-out-with-shopreme-across-stores-in-spain",
+        "sourceName": "Retail Technology Innovation Hub"
+      }
+    ],
+    "solutionProviders": [
+      {
+        "title": "SOLUM, 12개 글로벌 기술기업과 '리테일 IoT HaLow 얼라이언스' 출범 추진…NRF 2027서 비전 공개",
+        "summary": "• SOLUM이 Wi-Fi HaLow(IEEE 802.11ah, sub-1GHz) 기반 리테일 IoT 생태계 구축을 위해 반도체·IoT·리테일테크 12개사와 얼라이언스 참여 MOU를 체결했다.\n• 참여사는 뉴라컴·모스마이크로(HaLow 칩), SUNMI(상업용 단말), 스캔딧(데이터 캡처), 심비(Simbe, 재고 로봇), 인픽슨(RTLS), 퀵카트(스마트카트), 반트론·VOS·넥스컴·임베디드웍스·802.11 Networks 등이다.\n• ESL·대형 e-페이퍼·카메라·센서·POS·스마트카트 등 매장 기기가 늘며 2.4GHz 혼잡과 프로토콜별 게이트웨이 문제가 커지는데, HaLow는 장거리·장애물 투과·AP당 다수 단말·네이티브 IP로 게이트웨이 의존을 줄인다.\n• SOLUM은 HaLow를 리테일 AI 비전 'AIR(AI Infrastructure for Retail)'의 첫 축(Architecture) 핵심 기술로 규정하고, 1월 10~12일 NRF 2027(부스 #4966)에서 얼라이언스 비전과 HaLow 매장 연결 인프라를 공개한다.",
+        "implications": "[🟢 기회] ESL 통신 인프라를 매장 전체 IoT 백본으로 격상시키는 플랫폼 전략으로, 뷰전 엣지센스(독자 인프라+파트너)와 정면 경쟁 구도가 형성된다. [⚡ 액션] NRF 2027 전까지 참여사별 상호운용 데모(심비 로봇·SUNMI 단말·스마트카트)와 기존 ESL 고객의 HaLow 전환 경로·TCO 메시지를 확정하고, 얼라이언스 개방 구조(참여 기준·인증)를 빠르게 공지해 추가 파트너를 선점할 것.",
+        "imageUrl": "https://s.yimg.com/lo/mysterio/api/b9bd854b1030f33c3095a8ea343d6d202c33107f0cbdeccce2220b262681dde2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2Ffa44823a0e1243248da6f5854f68c776.jpg",
+        "pubDate": "2026-12-01",
+        "sourceUrl": "https://finance.yahoo.com/technology/articles/solum-plans-launch-retail-iot-140000123.html",
+        "sourceName": "PR Newswire (Yahoo Finance)"
+      }
+    ],
+    "technology": [
+      {
+        "title": "오픈AI, 챗GPT 개인 비서 'dots' 영국 출시…테스코·존루이스·M&S·JD스포츠 등 런칭 파트너",
+        "summary": "• 오픈AI가 챗GPT 개인 비서 'dots'를 영국 Plus·Pro 구독자(18세 이상)에게 출시했다.\n• 테스코, 존루이스, M&S, JD스포츠, 머니슈퍼마켓, 체커트레이드, 오픈테이블 등이 런칭 파트너로 참여했다.\n• 테스코는 AI 비서가 상품 조사·비교·장보기 계획을 돕는 방식을 탐색한다고 밝혔다.",
+        "implications": "[🔵 트렌드] 에이전틱 커머스가 영국 대형 유통사로 확산되며 '매장 가격·재고 데이터의 실시간성'이 AI 에이전트 노출의 전제가 되고 있다. ESL 가격 데이터와 온라인·에이전트 채널 가격 동기화 가치를 강조할 수 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32339/Redlands-Poole1.jpg",
+        "pubDate": "2026-12-02",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/2/tesco-john-lewis-mands-and-jd-sports-among-launch-partners-as-openai-goes-live-in-uk-with-dots",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "日 '데리시 키친', 식품 슈퍼 디지털 사이니지 약 1만 1,200대로 리테일 미디어 사업 확대",
+        "summary": "• 레시피 동영상 미디어 '데리시 키친'을 운영하는 에브리가 전국 식품 슈퍼 매장에 디지털 사이니지 약 1만 1,200대를 설치해 식품 슈퍼 사이니지 대수 국내 1위를 기록했다.\n• 2018년 매장 사이니지 도입을 시작해 2019년 이토추식품과 자본·업무 제휴로 전국 확대를 가속했다.\n• 식품 구매의 95% 이상이 실점포에서 일어난다는 점에 착안해 온라인 레시피 접점과 매장 구매를 데이터로 연결하며, 최근 보험·캐시리스 결제 등 비식품 광고로도 확장했다.",
+        "implications": "[🔵 트렌드] 일본 식품 슈퍼의 인스토어 리테일 미디어가 사이니지 중심으로 빠르게 성장 중이다. [🟢 기회] 일본 ESL 수요(식품 소비세 인하) 국면과 맞물려 ESL+선반 사이니지 결합 리테일 미디어를 일본 유통사에 제안할 수 있다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-01",
+        "sourceUrl": "https://diamond-rm.net/management/563925/",
+        "sourceName": "ダイヤモンド・チェーンストアオンライン"
+      },
+      {
+        "title": "핀란드 베이카우스, 도오랩스·크레인웍스에 6,300개 판매시점 디스플레이 네트워크 운영 맡겨",
+        "summary": "• 핀란드 국영 복권·게임 운영사 베이카우스가 공개 입찰을 통해 도오랩스(Doohlabs)와 자매사 크레인웍스에 전국 6,300개 이상 POS 디스플레이 네트워크 운영을 맡겼다.\n• 대형 유통 체인 매장과 자체 매장 스크린이 대상이며, 도오랩스 'In-Store IMPACT' 플랫폼이 콘텐츠 자동화·시스템 연동을, 크레인웍스가 설치·운영·유지보수를 담당한다.\n• 베이카우스는 2027년 7월 온라인 독점권 상실을 앞두고 오프라인 접점을 강화하고 있다.",
+        "implications": "[🔵 트렌드] 북유럽에서 유통 매장 내 제3자 광고·정보 스크린 네트워크가 대형화하고 있다. 매장 공간을 둘러싼 디스플레이 경쟁 속에서 ESL·e-페이퍼 사이니지의 저전력·자동 콘텐츠 운영 강점을 부각할 것.",
+        "imageUrl": "https://igamingbusiness.com/wp-content/uploads/2020/09/flag-of-finland-123273_1920.jpg",
+        "pubDate": "2026-12-02",
+        "sourceUrl": "https://igamingbusiness.com/strategy/veikkaus-picks-doohlabs-and-craneworks-for-6300-screen-retail-network/",
+        "sourceName": "iGaming Business"
+      },
+      {
+        "title": "임베드 사이니지, 비전 인텔리전스 스타트업 사인IQ 지분 49% 인수…시청 측정·셸프 재고 추적 결합",
+        "summary": "• 클라우드 디지털 사이니지 소프트웨어 기업 임베드 사이니지가 비전 인텔리전스 스타트업 사인IQ(SignIQ) 지분 49%를 인수했다.\n• 사인IQ는 일반 카메라·CCTV·AI 카메라로 화면 노출 기회·체류·주목도를 측정하고, 선반·냉장고 재고 수준까지 추적한다.\n• 모든 추론을 기기에서 처리(영상 스트리밍 없음)해 프라이버시 위험을 줄이며, 리테일 미디어 네트워크·DOOH 사업자의 검증된 오디언스 데이터 수요를 겨냥한다.",
+        "implications": "[🔵 트렌드] 사이니지 업체가 비전 기반 재고 추적으로 영역을 넓히며 ESL+카메라 재고 솔루션과 경쟁 접점이 생기고 있다. 리테일 미디어 효과 측정(attribution) 기능은 SOLUM RMN 제안의 필수 요소로 검토할 것.",
+        "imageUrl": "",
+        "pubDate": "2026-12-01",
+        "sourceUrl": "https://www.avinteractive.com/news/business/embed-signage-acquires-49-of-vision-intelligence-startup-01-12-2026/",
+        "sourceName": "AV Magazine"
+      },
+      {
+        "title": "리스너·제록스 '옵트라 엣지' 협업…매장 IoT 기기를 초음파 근접 인증 리테일 미디어 접점으로",
+        "summary": "• 초음파 데이터 전송 기업 리스너(LISNR)가 제록스와 협력해 Radius SDK를 제록스 '옵트라 엣지(Optra Edge)' 기기에 탑재한다.\n• 옵트라 기기는 온디바이스 컴퓨터 비전으로 매장 유동·체류·대기열·화면 주목도를 측정하며, 리스너 연동으로 고객 스마트폰 앱과 비가청 초음파로 근접 상호작용을 일으킨다.\n• 선반 프로모션, 매장 스크린 광고 노출 확인, 비접촉 결제 연계, 길안내 등에 활용돼 오프라인 미디어와 모바일 참여 간 '어트리뷰션 공백'을 메우는 것이 목표다.",
+        "implications": "[🔵 트렌드] 인스토어 리테일 미디어의 핵심 과제가 '노출 검증·측정'으로 이동하고 있다. ESL·선반 디스플레이와 고객 앱 근접 연동(NFC·BLE 등)을 통한 측정 가능한 셸프 미디어 기능을 강화할 필요가 있다.",
+        "imageUrl": "https://bloximages.newyork1.vip.townnews.com/newspressnow.com/content/tncms/assets/v3/editorial/0/3b/03b659e4-d1e3-5fa2-aa38-4cbd2af50b62/6b1064ad97079.image.jpg?crop=1200%2C630%2C0%2C22",
+        "pubDate": "2026-12-02",
+        "sourceUrl": "https://www.newspressnow.com/news/national_news/business/lisnr-and-xerox-optra-edge-bring-ultrasonic-proximity-engagement-to-the-edge-turning-in-store/article_e9aba034-2243-5f9f-8b78-56e75788bcd5.html",
+        "sourceName": "KOREWIRE (News-Press Now)"
+      },
+      {
+        "title": "스트롱포인트 '미국 식료품 유통사, 매장 피킹 개선으로 연 10억 달러 이상 놓치고 있다'…유럽형 매장 기반 이커머스 제안",
+        "summary": "• 스트롱포인트가 미국 식료품 유통사가 매장 기반 온라인 주문 피킹 운영모델 개선으로 최소 연 10억 달러를 확보할 수 있다는 분석을 발표했다.\n• 맥킨지는 매장 기반 풀필먼트가 온라인 비중 12~15%에서 한계에 이른다고 봤지만, 스트롱포인트의 한 유럽 고객은 온라인 주문용으로 재설계한 매장에서 이커머스 비중 40% 이상을 운영한다.\n• 도어대시의 인스타카트 인수 추진 속에 제3자 플랫폼 과의존은 '트로이 목마'가 될 수 있다며 자체 이커머스 보유를 강조했다.",
+        "implications": "[🟢 기회] 매장 피킹 효율화는 ESL 점등(pick-to-light)·상품 위치 안내의 직접적 활용처다. 미국 유통사 대상으로 ESL 기반 피킹 생산성 개선 사례를 묶어 제안할 수 있다.",
+        "imageUrl": "https://www.strongpoint.com/app/uploads/2024/06/dsc1893_r-scaled.jpg",
+        "pubDate": "2026-11-30",
+        "sourceUrl": "https://www.strongpoint.com/news/u-s-grocery-retailers-are-leaving-1-billion-a-year-on-the-shelf-strongpoint-says/",
+        "sourceName": "StrongPoint"
+      }
+    ]
   }
 }
