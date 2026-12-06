@@ -1,7 +1,7 @@
 {
   "weekId": "2026-11-30",
   "weekLabel": "2026.11.30 ~ 2026.12.06",
-  "searchAnalysis": "**11월 30일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 KST 실행, 미·유럽은 일요일·검색 색인 지연). 목요일 run에서 확장 예정. **12월 3일(목) 수집:** 11/30~12/2 범위 20건(뉴스룸 9건 + RSS 11건 + 검색 0건). 주요: SOLUM 'Retail IoT HaLow 얼라이언스' 추진(뉴라컴·모스마이크로·SUNMI·스캔딧·심비 등 12개사 MOU, NRF 2027 공개), 오샹-액센츄어-뷰전 보르도-부리악 AI 하이퍼마켓(ESL 7.5만·스마트레일 8,500·센서 700), 스트롱포인트-뷰전 스페인 지역 유통사 ESL 약 60만 개 수주, 킹 수퍼스(크로거) 심비 탤리 로봇 콜로라도 배치, 뉴욕 ESL '서지 프라이싱' 반발(FOX5)·뉴욕주 감시가격 법안 거부권 촉구·테네시 HB 21 발의·캐나다 경쟁국 가격관행 중간결과·하원 윤리위 청문회(월마트 특허), 남아공 가격표 미교체 손실, 英 블프 -6.4%/사이버먼데이 +10.5%, 테스코 오로르 3,000개점, 웨그먼스 안면인식, 알캄포 AutoScan 전 직영점, 오픈AI dots 英 출시, 日 데리시키친 사이니지 1.12만 대, 베이카우스 6,300 스크린, 임베드사이니지-사인IQ, 리스너-제록스, 스트롱포인트 美 매장피킹 분석. [커버리지] 이번 run은 WebFetch 대신 사용자 기기 셸(curl)로 직접 순회: RTIH=홈+page2~5 전수·RSS(?format=rss, curl --compressed로 gzip 해결)·5건(카테고리/태그 페이지는 링크 미노출로 홈 전수로 대체) / Vusion=방문·1건(11/30 오샹) / SOLUM=SPA→Google News·Yahoo(PRN) 미러로 1건 / Hanshow=방문·범위 내 무기사(中 개원증권 커버리지 개시 리포트는 원문 URL 미확인으로 제외) / Pricer=방문·무기사(최신 11/11) / ZKONG·EInk=무기사 / Digitimes=방문·ESL 무기사 / Supermarket News=방문(최신 12/2)·1건 / Retail Optimiser=방문·범위 내 신규 없음 / RetailDetail=방문·무관련 / ESM=방문(최신 오샹 AI 테스트, 동일건) / Retail Dive·Grocery Dive=토픽면 403→RSS 피드 파싱 성공·ESL 관련 무기사(블프·인사) / Chain Store Age·Progressive Grocer=403·RSS 빈 응답(미확인) / The Grocer=404(미확인) / StrongPoint 뉴스룸·피드=2건 / Google News RSS 6종+다국어(한·중·일·불·독·서) 쿼리=11건 / Bing News RSS로 원문 URL 확보. [제외] 월마트 Agent Gateway 후속(SN 12/2, 기수집 이슈), RELEX-autone(기수집), 오카무라 ESL(기수집), Tu Super 말라가 다이내믹 프라이싱 후속(기수집), Sun Sentinel 감시가격 칼럼(11/29·오피니언), Simbe CMO 인사(킹 수퍼스 건에 병합), 인사·패션 매장·BNPL·결제 기사, 이스포츠 'ESL' 노이즈. [감사] RTIH 홈 5페이지·Dive RSS·SN·Google News 대조 결과 범위 내 추가 미수집 0건(단, CSA·PG·The Grocer 미확인).",
+  "searchAnalysis": "**11월 30일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 KST 실행, 미·유럽은 일요일·검색 색인 지연). 목요일 run에서 확장 예정. **12월 3일(목) 수집:** 11/30~12/2 범위 20건(뉴스룸 9건 + RSS 11건 + 검색 0건). 주요: SOLUM 'Retail IoT HaLow 얼라이언스' 추진(뉴라컴·모스마이크로·SUNMI·스캔딧·심비 등 12개사 MOU, NRF 2027 공개), 오샹-액센츄어-뷰전 보르도-부리악 AI 하이퍼마켓(ESL 7.5만·스마트레일 8,500·센서 700), 스트롱포인트-뷰전 스페인 지역 유통사 ESL 약 60만 개 수주, 킹 수퍼스(크로거) 심비 탤리 로봇 콜로라도 배치, 뉴욕 ESL '서지 프라이싱' 반발(FOX5)·뉴욕주 감시가격 법안 거부권 촉구·테네시 HB 21 발의·캐나다 경쟁국 가격관행 중간결과·하원 윤리위 청문회(월마트 특허), 남아공 가격표 미교체 손실, 英 블프 -6.4%/사이버먼데이 +10.5%, 테스코 오로르 3,000개점, 웨그먼스 안면인식, 알캄포 AutoScan 전 직영점, 오픈AI dots 英 출시, 日 데리시키친 사이니지 1.12만 대, 베이카우스 6,300 스크린, 임베드사이니지-사인IQ, 리스너-제록스, 스트롱포인트 美 매장피킹 분석. [커버리지] 이번 run은 WebFetch 대신 사용자 기기 셸(curl)로 직접 순회: RTIH=홈+page2~5 전수·RSS(?format=rss, curl --compressed로 gzip 해결)·5건(카테고리/태그 페이지는 링크 미노출로 홈 전수로 대체) / Vusion=방문·1건(11/30 오샹) / SOLUM=SPA→Google News·Yahoo(PRN) 미러로 1건 / Hanshow=방문·범위 내 무기사(中 개원증권 커버리지 개시 리포트는 원문 URL 미확인으로 제외) / Pricer=방문·무기사(최신 11/11) / ZKONG·EInk=무기사 / Digitimes=방문·ESL 무기사 / Supermarket News=방문(최신 12/2)·1건 / Retail Optimiser=방문·범위 내 신규 없음 / RetailDetail=방문·무관련 / ESM=방문(최신 오샹 AI 테스트, 동일건) / Retail Dive·Grocery Dive=토픽면 403→RSS 피드 파싱 성공·ESL 관련 무기사(블프·인사) / Chain Store Age·Progressive Grocer=403·RSS 빈 응답(미확인) / The Grocer=404(미확인) / StrongPoint 뉴스룸·피드=2건 / Google News RSS 6종+다국어(한·중·일·불·독·서) 쿼리=11건 / Bing News RSS로 원문 URL 확보. [제외] 월마트 Agent Gateway 후속(SN 12/2, 기수집 이슈), RELEX-autone(기수집), 오카무라 ESL(기수집), Tu Super 말라가 다이내믹 프라이싱 후속(기수집), Sun Sentinel 감시가격 칼럼(11/29·오피니언), Simbe CMO 인사(킹 수퍼스 건에 병합), 인사·패션 매장·BNPL·결제 기사, 이스포츠 'ESL' 노이즈. [감사] RTIH 홈 5페이지·Dive RSS·SN·Google News 대조 결과 범위 내 추가 미수집 0건(단, CSA·PG·The Grocer 미확인). **12월 7일(월) 보완 수집:** 12/3~12/6 범위 +13건. 주요: 슈퍼마켓뉴스 美 DSL 확산 총정리(월마트 Shop to Light 500만 회·크로거 3,600만 개·웨이크펀-SOLUM 350만 개·ZKONG/행쇼 독립점), 월마트 Shop to Light 분석(모던리테일), 달러제너럴 FTC 가격 불일치 소송, 내슈빌 크로거 과다청구 옥외광고, 온타리오 농업연맹 감시가격 금지 결의, 크로거 3Q 리테일 미디어 +27%, 도어대시-인스타카트 합병 상원 반독점 우려, 인스타카트 클레멘타인 AI 광고, 아홀드 델레즈 W23 AI 5개사 투자, 델레즈 냉장설비 사이버보안 강화, 뷰전 주가 7일 -13.7%, 리테일 로봇 결품 대응(리테일브루). [커버리지] 사용자 기기 셸(curl)로 순회: RTIH=홈+page2~3 전수·12/3~12/6 기사 확인(SOLUM HaLow MOU 12/3은 기수집 동일건, 인사·패션·배달 기사 제외) / Supermarket News=RSS 방문(최신 12/4)·3건 / Grocery Dive·Retail Dive=RSS 파싱 성공(본문 403→Bing 뉴스 스니펫·미러로 대체) / Vusion·Hanshow·Pricer·StrongPoint 뉴스룸=범위 내 신규 PR 없음(Pricer Cision RSS 404) / ESM·Chain Store Age·Progressive Grocer RSS=빈 응답(미확인) / Google News RSS 13종(영·한·중·일·불·독·서)=후보 다수 / Bing News RSS로 원문 URL·스니펫 확보 / 내장 브라우저는 사이트 승인 필요로 미사용(TWICE·Retail Dive·Retail Brew는 스니펫 기반). [제외] SOLUM HaLow 얼라이언스 후속 보도(WIoT·Sixteen:Nine·RTIH, 기수집), 캐나다 감시가격 청문회 후속(Yahoo, 기수집), 디치코 AI 재고(기수집 11/10 동일건), 살링 휴머노이드 로봇(IGD 12/2·기수집 이슈), 스페인 말라가 다이내믹 프라이싱(11/25 기사), 오샹 부리악 개점(기수집 프로젝트), 행쇼 특허·주가, 로손 로봇 라멘, 인사 기사. [감사] 범위 내 미수집 ESL 직접 기사 0건 확인(CFA 'Big Box Big Brother' 리포트는 원문 URL 미확인으로 제외).",
   "sections": {
     "industryTrends": [
       {
@@ -66,6 +66,60 @@
         "pubDate": "2026-12-02",
         "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/2/cyber-monday-comes-to-the-rescue-of-uk-online-retailers-as-black-friday-2026-bombs-imrg",
         "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "美 식료품 업계 '디지털 셸프 라벨' 기능 고도화…월마트·크로거·홀푸드·웨이크펀 확산, 중소 독립점까지 도입",
+        "summary": "• 슈퍼마켓 뉴스는 디지털 셸프 라벨(DSL)이 비용 절감·가격 정확성·리테일 미디어 지원으로 식품 유통의 핵심 혁신이 되고 있다고 정리했다. FMI에 따르면 슈퍼마켓은 주당 평균 7,000개 이상의 종이 가격표를 교체한다.\n• 월마트는 뷰전과 2026년 말까지 미국 전 매장 DSL 전환을 추진 중이며, LED 점등 'Shop to Light'는 출시 수개월 만에 500만 회 사용됐다. 크로거는 1,100개점에 3,600만 개를 설치했고 2029년까지 2,400개점 이상으로 확대한다.\n• 웨이크펀(ShopRite 모회사)은 SOLUM과 100개 이상 매장에 DSL 350만 개를 도입했다. 홀푸드(150개점 이상)와 H-E-B도 도입을 늘리고 있다.\n• 독립점 사례로 웨스트사이드 마켓(뷰전), 브루클린 체스트넛 슈퍼마켓(ZKONG, 주당 직원 1일분 절감), 아이다호 리긴스(행쇼·Aperion by Hussmann)가 소개됐다. 기사는 뷰전의 프라이서 인수 제안도 언급했다.",
+        "implications": "[🟢 기회] 웨이크펀-SOLUM(350만 개)이 월마트·크로거와 함께 미국 대표 사례로 다뤄져 레퍼런스 가치가 크다. [🔴 위협] 뷰전은 월마트와 프라이서 인수로, ZKONG·행쇼는 중소 독립점 채널로 미국 시장을 넓히고 있다. [⚡ 액션] Bain 분석처럼 중소 독립점의 도입 비용이 낮아지는 흐름에 맞춰 리셀러·통합사업자 채널과 ROI 사례 콘텐츠를 강화할 필요가 있다.",
+        "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt58a1f8f560a1ab0e/blta98e38e2b273ac6f/6b11b8c6b947e5266706a7ce/Digital_shelf_labels_in_a_produce_section.png?disable=upscale&width=1200&height=630&fit=crop",
+        "pubDate": "2026-12-03",
+        "sourceUrl": "https://www.supermarketnews.com/grocery-technology/digital-shelf-labels-offer-increasing-functionality",
+        "sourceName": "Supermarket News"
+      },
+      {
+        "title": "'고객 우선' 관점의 전자가격표(ESL) 도입 전략…UPC 이후 최대 매장 인프라 변화",
+        "summary": "• 가전 유통 전문지 트와이스(TWICE)는 ESL이 20세기 후반 UPC 바코드처럼 리테일 지형을 바꾸며, 종이 가격표를 네트워크로 연결된 e-ink 디스플레이로 대체하고 있다고 평가했다.\n• 기사는 ComQi 등 업계 자료를 인용해 ESL을 단순 비용 절감이 아닌 고객 신뢰·경험 관점에서 도입해야 한다고 강조했다.\n• 감시가격 논란이 커지는 상황이어서 가격 투명성과 고객 커뮤니케이션을 우선하는 도입 접근이 주목받고 있다.\n• 가전·전자제품 유통 채널로도 ESL 논의가 넓어지고 있다. *(검색 스니펫 기반)*",
+        "implications": "[🔵 트렌드] 식료품을 넘어 가전 유통에서도 '고객 우선' ESL 도입 담론이 커지고 있다. [⚡ 액션] 가격 투명성(가격 변경 이력·고지)과 고객용 기능(제품 위치 안내, 상세 정보 QR)을 앞세운 메시지를 가전·전자 리테일 영업 자료에 반영할 필요가 있다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-04",
+        "sourceUrl": "https://www.twice.com/retailing/taking-a-customer-first-approach-to-electronic-shelf-label-adoption-in-retail",
+        "sourceName": "TWICE"
+      },
+      {
+        "title": "달러제너럴, FTC·20개 주 '가격 불일치' 소송 속 3분기 실적 발표…'매장 인력 투자로 대응' 입장",
+        "summary": "• 리테일 다이브에 따르면 달러제너럴은 3분기 실적 발표에서 진열대 표시 가격과 계산대 가격이 다르다는 FTC·20개 주 소송에 직접 언급하지 않고, 기존 인력 투자를 옹호했다.\n• 달러제너럴은 앞서 10월 뉴욕주와 과다청구 의혹으로 190만 달러 합의를 했고, 이후 FTC와 20개 주가 더 큰 소송을 제기했다.\n• 매장 인력을 늘리는 것만으로 가격표 오류 문제를 해결할 수 있는지가 쟁점이다.\n• 같은 날 달러제너럴은 3분기 이익이 16% 늘었다며 연간 가이던스를 올렸다. *(검색 스니펫 기반)*",
+        "implications": "[🟢 기회] 대형 할인점의 가격표 불일치가 연방·주 차원의 법적 리스크로 번진 대표 사례로, ESL의 '진열대=계산대 가격 일치' 가치를 증명하는 근거다. [⚡ 액션] 달러제너럴(약 2만 개점)과 패밀리달러 등 저가 소형 포맷을 대상으로 컴플라이언스 리스크 절감 ROI 제안을 검토할 만하다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-03",
+        "sourceUrl": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/",
+        "sourceName": "Retail Dive"
+      },
+      {
+        "title": "美 내슈빌에 '크로거 과다청구' 고발 옥외광고…소비자단체, 가격 불일치 제보 수백 건 공개",
+        "summary": "• 한 소비자 옹호단체가 테네시주 내슈빌에서 크로거를 겨냥한 옥외광고 캠페인을 시작했다. 테네시 쇼핑객 수백 명의 가격 불일치·과다청구·식품 품질 제보를 근거로 내세웠다.\n• 이 단체는 앞서 휴스턴에서도 'Kroger Hurts Families' 광고를 내보내며 가격·데이터 관행을 문제 삼았다.\n• 크로거는 1,100개점 이상에 디지털 셸프 라벨을 설치해 확대 중이며, 감시가격·다이내믹 프라이싱 논란과 맞물려 여론 압박이 커지고 있다. *(검색 스니펫 기반)*",
+        "implications": "[🔴 위협] ESL을 대규모로 도입한 유통사를 겨냥한 소비자 캠페인이 이어지면 ESL에 대한 부정적 인식이 퍼질 수 있다. [🟢 기회] 원인이 가격 불일치(진열대≠계산대)라면 ESL·POS 동기화로 해결된다는 점을 강조할 수 있다. [⚡ 액션] 가격 정확도 감사 리포트 기능을 고객사 대응 도구로 제안할 필요가 있다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-04",
+        "sourceUrl": "https://www.msn.com/en-us/news/other/nashville-billboards-allege-kroger-overcharges-heres-what-to-know/ar-AA2iSd3o",
+        "sourceName": "The Tennessean (MSN)"
+      },
+      {
+        "title": "캐나다 온타리오 농업연맹, 식료품점 '감시가격' 금지 결의…주·연방 정부에 입법 촉구",
+        "summary": "• 온타리오 농업연맹(OFA)은 연례총회에서 식료품 유통사의 알고리즘 기반 '감시가격'을 금지하도록 온타리오주와 연방 정부에 로비하는 결의안을 96.2% 찬성으로 통과시켰다.\n• 결의안은 감시가격을 고객별 추적·구매 이력으로 맞춤 가격을 매기는 관행으로 정의하면서, 시간대별로 가격을 바꾸는 다이내믹 프라이싱까지 포함하는 넓은 개념으로도 언급했다.\n• 기사는 디지털 가격표를 쓰면 매장 가격도 주유소 전광판처럼 빠르게 바꿀 수 있다는 우려를 소개했다.\n• 캐나다 경쟁국 조사와 하원 청문회에 이어 1차 산업계까지 규제 요구에 가세했다.",
+        "implications": "[🔴 위협] 캐나다에서 감시가격 규제 요구가 생산자 단체로까지 넓어지며, ESL을 '빠른 가격 변경 도구'로 보는 프레임이 강해지고 있다. [⚡ 액션] 캐나다 고객사(로블로·소비스 등)와 공동으로 가격 변경 빈도 제한·이력 공개 같은 거버넌스 기능을 제시해 규제 리스크에 대비해야 한다.",
+        "imageUrl": "https://farmersforum.com/wp-content/uploads/2026/12/OFA-Ed-Lee-WEB-600x387.jpg",
+        "pubDate": "2026-12-03",
+        "sourceUrl": "https://farmersforum.com/farmers-denounce-grocery-store-surveillance-pricing/",
+        "sourceName": "Farmers Forum"
+      },
+      {
+        "title": "美 민주당 상원의원 4명, 도어대시-인스타카트 합병에 반독점 우려…'배달앱 지출 77% 이상 장악'",
+        "summary": "• 코리 부커 등 민주당 상원의원 4명이 법무부에 서한을 보내 도어대시의 인스타카트 인수(약 170억 달러)가 반독점법을 위반할 수 있다고 지적했다(로이터 보도 인용).\n• 의원들은 두 회사를 합치면 배달앱 소비자 지출의 77% 이상을 차지해 수수료 인상과 배달원 임금 하락이 우려된다고 밝혔다.\n• 두 회사는 10월 합병에 합의했고 거래 종결 시점을 2027년 말~2028년 상반기로 예상한다. 도어대시는 지역 식료품점의 경쟁력 강화를 내세우고 있다.",
+        "implications": "[🔵 트렌드] 인스타카트는 Caper 스마트카트·Carrot Ads 등 매장 내 기술과 리테일 미디어의 핵심 플레이어여서, 합병 여부에 따라 미국 매장 디지털화 생태계가 재편될 수 있다. [⚡ 액션] 인스타카트의 매장 내 솔루션(Caper·Shop to Light 연동 피킹)과 ESL의 연동 전략을 합병 심사 진행과 함께 지켜볼 필요가 있다.",
+        "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt58a1f8f560a1ab0e/blta0e4e501690c523e/6b12fc035ab9c0dafa41c954/The_logos_of_DoorDash_and_Instacart_joined_together.webp?disable=upscale&width=1200&height=630&fit=crop",
+        "pubDate": "2026-12-04",
+        "sourceUrl": "https://www.supermarketnews.com/mergers-acquisitions/senators-question-doordash-instacart-merger",
+        "sourceName": "Supermarket News"
       }
     ],
     "customerAdoption": {
@@ -128,6 +182,33 @@
         "pubDate": "2026-12-01",
         "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/1/alcampo-wraps-autoscan-scan-and-pay-roll-out-with-shopreme-across-stores-in-spain",
         "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "월마트 'Shop to Light', 고객이 앱으로 ESL 점등해 상품 찾기…월 사용량 2배 증가, '충동구매 감소' 우려도",
+        "summary": "• 월마트는 10월 고객이 앱에서 상품을 검색하면 해당 디지털 셸프 라벨의 LED가 깜빡여 위치를 알려주는 'Shop to Light'를 공식 출시했다. 8월 시범 이후 월 사용량이 2배로 늘었다.\n• 이 기능은 기존 DSL에 내장된 LED를 활용해 추가 비용이 적다. 매장 직원용 재고 보충(Stock to Light)과 온라인 주문 피킹(Pick to Light)에도 같은 기술을 쓴다.\n• 애널리스트들은 고객이 매장을 둘러보다 고마진 상품을 발견하는 기회가 줄 수 있다고 지적했다. 대신 고객의 매장 내 검색 데이터를 확보할 수 있다는 장점도 있다.\n• 월마트는 FAQ에서 가격이 자동으로 바뀌지 않는다고 거듭 강조하며 감시가격 우려를 차단했다.",
+        "implications": "[🔵 트렌드] ESL LED가 직원 업무 도구에서 고객용 내비게이션·데이터 수집 수단으로 진화하고 있다. [⚡ 액션] SOLUM ESL의 LED·NFC 기능을 고객 앱 연동 '상품 찾기'와 피킹 시나리오로 패키지화하고, 검색 데이터를 리테일 미디어 타깃팅에 연결하는 방안을 제안할 수 있다.",
+        "imageUrl": "https://www.modernretail.co/wp-content/uploads/sites/5/2026/12/IMG_2337-1.jpeg",
+        "pubDate": "2026-12-03",
+        "sourceUrl": "https://www.modernretail.co/operations/walmarts-shop-to-light-may-hinder-discovery-but-it-has-its-wins/",
+        "sourceName": "Modern Retail"
+      },
+      {
+        "title": "크로거 3분기 리테일 미디어 매출 27% 증가·이커머스 16% 성장…동일점 매출은 0.1%로 정체",
+        "summary": "• 크로거는 3분기(11월 7일 마감) 매출 349억 달러, 조정 EPS 1.23달러(+17%)를 기록하고 연간 이익 전망을 상향했다.\n• 조정 이커머스 매출은 16%, 리테일 미디어 매출은 27% 늘었다. 연료를 제외한 동일점 매출은 0.1% 증가에 그쳤다.\n• 그레그 포란 CEO는 비용 절감이 계획보다 빠르게 진행돼 투자 재원을 충당하고 있다며, 매출 성장을 최우선 과제로 꼽았다.\n• 크로거는 1,100개점에 디지털 셸프 라벨 3,600만 개를 설치했고, 2029년까지 2,400개점 이상으로 확대할 계획이다.",
+        "implications": "[🟢 기회] 매출이 정체된 가운데 리테일 미디어(+27%)와 비용 절감이 수익을 이끌고 있어, ESL·디지털 셸프 기반 매장 미디어 수익화의 설득력이 높아진다. [⚡ 액션] 크로거 사례를 근거로 ESL과 매장 미디어를 결합한 수익 모델을 미국 중견 유통사에 제안할 수 있다.",
+        "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt58a1f8f560a1ab0e/bltd60b0b2c174c972b/6b11a8af19ff2683ace32c2b/Kroger_delivery_trucks.png?disable=upscale&width=1200&height=630&fit=crop",
+        "pubDate": "2026-12-03",
+        "sourceUrl": "https://www.supermarketnews.com/finance/kroger-raises-earnings-outlook-after-17-growth-in-adjusted-third-quarter-eps",
+        "sourceName": "Supermarket News"
+      },
+      {
+        "title": "벨기에 델레즈, 11월 냉장·냉동 설비 사이버공격 이후 매장 보안 강화 조치 공개",
+        "summary": "• 11월 유럽 여러 나라 슈퍼마켓의 냉장 시스템을 마비시킨 사이버공격 한 달 뒤, 아홀드 델레즈의 벨기에 델레즈 매장들이 재발 방지 조치를 공개했다.\n• 당시 공격으로 벨기에·룩셈부르크 등 수십 개 매장의 냉장·냉동고가 영향을 받아 식품 손실이 컸다.\n• 매장 IoT·설비 네트워크의 보안이 유통사의 운영 리스크로 떠올랐다. *(검색 스니펫 기반)*",
+        "implications": "[🔴 위협] 매장에 연결된 IoT 기기가 공격 경로가 될 수 있다는 인식이 퍼지면서, 대규모 무선 기기인 ESL 네트워크에도 보안 검증 요구가 강해질 전망이다. [⚡ 액션] ESL 게이트웨이·서버의 보안 인증(암호화·망분리·보안 업데이트 체계)을 유럽 영업 자료 전면에 내세울 필요가 있다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-04",
+        "sourceUrl": "https://www.msn.com/en-us/money/general/belgian-supermarket-upgrades-freezer-security-after-cyberattacks/vi-AA2iUGKK",
+        "sourceName": "Reuters (MSN)"
       }
     ],
     "solutionProviders": [
@@ -139,6 +220,15 @@
         "pubDate": "2026-12-01",
         "sourceUrl": "https://finance.yahoo.com/technology/articles/solum-plans-launch-retail-iot-140000123.html",
         "sourceName": "PR Newswire (Yahoo Finance)"
+      },
+      {
+        "title": "뷰전 주가 7일간 13.7% 하락해 SBF 120 하위권…11월 반등분 상당 부분 반납",
+        "summary": "• 프랑스 ESL 업체 뷰전 주가가 12월 4일 장중 2.32% 내린 136.85유로를 기록하며 SBF 120 구성 종목 중 109위로 밀렸다.\n• 7일간 하락률은 13.66%로 11월 반등분 상당 부분을 반납했지만, 3개월 기준으로는 12.45% 올라 있다.\n• 주가는 20일 이동평균선(147.22유로) 아래로 내려와 50일선 근처에서 움직이고 있다.\n• 뷰전은 프라이서 공개매수, In-Store Media 인수, 오샹 AI 하이퍼마켓 등 확장을 이어가고 있다.",
+        "implications": "[🔵 트렌드] 공격적인 M&A로 확장 중인 뷰전에 대한 시장 평가가 엇갈리고 있다. [⚡ 액션] 프라이서 통합 과정에서 생길 수 있는 고객 이탈(유럽 프라이서 고객)을 겨냥한 전환 프로그램을 검토할 시점이다.",
+        "imageUrl": "https://www.ideal-investisseur.fr/img/0-202611191441-6afefc8f818f8.jpg",
+        "pubDate": "2026-12-04",
+        "sourceUrl": "https://www.ideal-investisseur.fr/actions-b/laction-vusion-lache-135-sur-sept-jours-et-glisse-en-queue-du-sbf-120/31026.html",
+        "sourceName": "Idéal Investisseur"
       }
     ],
     "technology": [
@@ -195,6 +285,33 @@
         "pubDate": "2026-11-30",
         "sourceUrl": "https://www.strongpoint.com/news/u-s-grocery-retailers-are-leaving-1-billion-a-year-on-the-shelf-strongpoint-says/",
         "sourceName": "StrongPoint"
+      },
+      {
+        "title": "아홀드 델레즈, 리테일 VC 'W23 글로벌' 통해 해피로봇 등 AI 스타트업 5곳 추가 투자",
+        "summary": "• 아홀드 델레즈·테스코·울워스 등 5개 식료품 유통사가 참여한 벤처펀드 W23 글로벌이 해피로봇, 라리딘, 헬리오스 AI, 휴먼리, 아틀리에 등 5개사에 새로 투자했다.\n• 해피로봇은 배송 슬롯 확인, 지연 화물 추적, 도착 시간 재조정 같은 공급망 조율 업무를 AI 에이전트로 자동화한다.\n• 투자 대상은 모두 창고·공급망·운영 프로세스의 효율과 회복력을 높이는 AI 기업이다. 7월 5개사에 이은 추가 투자다.\n• W23 글로벌의 잉그리드 마에스 CEO는 '진열대 상품 가용성은 수천 개 공급망 요소의 조율에 달려 있다'고 말했다.",
+        "implications": "[🔵 트렌드] 유럽 대형 유통사들이 공동 펀드로 에이전틱 AI·운영 자동화에 투자하며 매장 운영 기술 생태계를 키우고 있다. [⚡ 액션] W23 포트폴리오(아홀드 델레즈·테스코 등 SOLUM 주요 고객 포함)와 ESL 데이터(가격·재고) 연동 파트너십 기회를 찾아볼 만하다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32354/HappyRobot.jpeg",
+        "pubDate": "2026-12-04",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/4/ahold-delhaize-backs-five-new-w23-global-investments-including-happyrobot-and-atelier",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "인스타카트, AI 쇼핑 어시스턴트 '클레멘타인'에 광고 첫 도입…매장 재고 기반 스폰서드 상품 노출",
+        "summary": "• 인스타카트는 12월 3일 AI 쇼핑 어시스턴트 '클레멘타인'에서 처음으로 광고 테스트를 시작했다고 밝혔다.\n• 첫 형식은 마켓플레이스에서 운영해 온 '스폰서드 상품'이다. 클레멘타인의 답변 옆에 광고임을 표시해 노출하며, 이용 중인 매장의 재고 상품만 보여준다.\n• 인스타카트는 앞으로 다른 광고 형식도 추가할 계획이다.\n• 리테일 미디어가 검색·디스플레이에서 대화형 AI 에이전트 영역으로 넓어지고 있다.",
+        "implications": "[🔵 트렌드] 리테일 미디어가 AI 어시스턴트로 확장되고 있으며, 광고를 '매장 재고'와 연동하는 방식이 표준이 되고 있다. [⚡ 액션] ESL·매장 재고 데이터를 온라인 AI 광고와 매장 셸프 노출을 잇는 옴니채널 미디어의 데이터 기반으로 포지셔닝할 수 있다.",
+        "imageUrl": "https://www.pymnts.com/wp-content/uploads/2026/12/Instacart-Clementine-AI-Assistant.png?quality=82",
+        "pubDate": "2026-12-04",
+        "sourceUrl": "https://www.pymnts.com/news/artificial-intelligence/2026/instacart-tests-ads-in-ai-shopping-assistant-clementine/",
+        "sourceName": "PYMNTS"
+      },
+      {
+        "title": "결품과의 전쟁에 나선 리테일 로봇…주요 로봇 기업 2곳, 유통사 고객 확대",
+        "summary": "• 리테일 브루는 주요 리테일 로봇 기업 2곳이 결품 감소를 위한 신뢰할 수 있는 도구를 내세우며 유통사 고객을 늘리고 있다고 보도했다.\n• 셸프 스캔 로봇이 매장 통로를 돌며 결품·가격 오류·진열 위치를 감지해 직원 업무로 연결하는 방식이 확산되고 있다.\n• 같은 주 킹 수퍼스(크로거)의 심비 탤리 도입, 디치코의 심비 전 매장 확대 등 실제 도입 사례가 이어지고 있다. *(검색 스니펫 기반)*",
+        "implications": "[🔵 트렌드] 매장 재고 가시성 시장에서 로봇, 고정 카메라(뷰전 Captana 등), ESL 연동 센서가 경쟁하고 있다. [🟢 기회] SOLUM은 리테일 IoT HaLow 얼라이언스에 심비를 파트너로 확보한 만큼, 로봇 데이터와 ESL을 연동한 결품 대응(점등 알림·재진열 지시)을 공동 솔루션으로 내세울 수 있다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-03",
+        "sourceUrl": "https://www.retailbrew.com/stories/how-robots-are-helping-in-the-battle-against-out-of-stocks",
+        "sourceName": "Retail Brew"
       }
     ]
   }
