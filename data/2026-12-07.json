@@ -1,12 +1,201 @@
 {
   "weekId": "2026-12-07",
-  "weekLabel": "2026.12.07 ~ 2026.12.07",
-  "searchAnalysis": "**12월 7일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 KST 실행, 미·유럽은 일요일·검색 색인 지연, 한국어 Google News 확인 결과 관련 기사 없음). 목요일 run에서 확장 예정.",
+  "weekLabel": "2026.12.07 ~ 2026.12.13",
+  "searchAnalysis": "**12월 7일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 KST 실행, 미·유럽은 일요일·검색 색인 지연, 한국어 Google News 확인 결과 관련 기사 없음). 목요일 run에서 확장 예정. **12월 10일(목) 수집:** 12/7~12/10 범위 20건(뉴스룸 8건 + RSS 12건 + 검색 0건). 주요: 크로거 CEO '셸프 스캔 로봇 1,000개점·ESL 1,100개점'을 연 40억 달러 비용절감과 연결, 월마트 DSL 전 매장(2027 초) 앞두고 감시가격 재부인('사람이 아닌 상품에 가격'), 숍라이트(웨이크펀) DSL 개인화 불가 해명, RELEX 'ESL 논란은 데이터 문제', 일리노이 감시가격 공개·옵트아웃 법안, 델타 AI 운임 집단소송, 日 페이디×CREiST ESL+BNPL 월 납부액 표시(업계 최초), 이마트·GS리테일 사이니지 AI 카메라 RMN 측정, 뷰전 CDP 기후 A 리스트, 그레이오렌지 RFID+비전 손실방지, 리들 GB £1.2억 70개점 AI 셀프계산대, 테스코 Save to Clubcard, 아마존 신선 당일배송 3,000개 도시, 모리슨스-내시 440개점, 마타스-케벨 RMN, 어댑트-비스타 560 스크린, 리테일허브 시드, 메타 Muse EU, 英 11월 소매판매 +0.6%. [커버리지] 사용자 기기 셸(curl)로 순회: RTIH=홈+page2~3 전수(12/7~12/9 기사 확인·7건) / Vusion=방문·1건(12/7 CDP) / Hanshow=방문·범위 내 무기사(최신 11/10) / Pricer=SPA·Cision RSS 404→Google News 무기사 / SOLUM·ZKONG·EInk=SPA→Google News(한·영) 무기사(SOLUM HaLow 후속 라운드업만) / StrongPoint=무기사 / Supermarket News RSS=방문(최신 12/9)·ESL 무관 / Retail Dive·Grocery Dive·C-Store Dive RSS=파싱 성공(본문 403→Bing 뉴스 스니펫) / ESM·Retail Optimiser·RetailDetail RSS=방문·1건 / Chain Store Age·Progressive Grocer=403(미확인) / The Grocer RSS 404(미확인) / Google News RSS 30종(영·한·일·중·불·독·서)=후보 다수 / MSN 상세 API로 원문 확보. [제외] 오샹 루마니아 한쇼 스마트카트(11/25 기수집), 콜루이트 Easy Checkout(기수집), 샌프란시스코 셀프계산대 제한(기수집 이슈), 테네시 HB21·뉴욕시 감시가격 조례 서명 대기(후속), 크로거 탤리 시티마켓(크로거 건에 병합), 월마트 DSL 4,300개점 재보도(월마트 건에 병합), IGD 모리슨스 커넥티드 스토어(페이월·본문 미확인), ZhSunyco ESL 홍보성 PR, 晶宏·東方科脈 주가 기사, 행쇼 주가·여신한도, E Ink 소비자 기기(트래커·태블릿), 인사·패션·스폰서드 기사. [감사] RTIH 홈 3페이지·Dive/SN/ESM RSS·Google News 대조 결과 범위 내 ESL 직접 미수집 0건(단, CSA·PG·The Grocer 미확인).",
   "sections": {
-    "industryTrends": [],
-    "customerAdoption": {},
-    "majorCompanies": [],
-    "solutionProviders": [],
-    "technology": []
+    "industryTrends": [
+      {
+        "title": "美 ESL 논란의 해법은?…RELEX '가격 오류는 데이터 문제이지 ESL 문제가 아니다'",
+        "summary": "• FTC의 개인화 가격(감시가격) 조사로 월마트·타깃·인스타카트가 조사 대상에 오르면서, 가격 변경을 빠르게 만드는 전자가격표(ESL)가 가격 투명성 논쟁의 중심에 섰다.\n• RELEX 솔루션즈 북미 머천다이징 디렉터 아사 파쿼는 美 ESL 도입이 유럽 대비 초기 단계이며, 전면 도입 비용이 커 식료품점들이 ROI가 나는 영역부터 신중하게 확대 중이라고 진단했다.\n• 도입 동인으로 가격 정확성, 수작업 감소, 프로모션 실행 속도를 꼽았고, 최근 화제가 된 단위가격 오류 사례는 '종이 라벨도 같은 오류를 낸다'며 데이터 무결성 문제라고 선을 그었다.\n• ESL은 종이 라벨 교체 업무와 인쇄 폐기물을 줄여 직원이 진열·고객 응대에 시간을 쓰게 한다고 강조했다.",
+        "implications": "[🔵 트렌드] 美 업계가 'ESL=감시가격' 프레임에 대해 '가격 정확성·운영효율 도구'라는 반론을 체계화하고 있다. [⚡ 액션] SOLUM은 美 고객사·협회용으로 '가격 정합성(셸프=POS) 보장, 개인 식별 미수행' 기술 근거 자료(팩트시트)를 선제 배포할 필요가 있다.",
+        "imageUrl": "https://storage.ghost.io/c/d5/56/d5565e70-3c67-4547-9c79-7758ce6fc700/content/images/size/w1200/2026/12/980c1812-c729-4616-9be0-dd16e8f08ff3.png",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://massmarketretailers.com/navigating-the-esl-controversy/",
+        "sourceName": "Mass Market Retailers"
+      },
+      {
+        "title": "숍라이트(웨이크펀), '감시·다이내믹 프라이싱 미사용' 재확인…'디지털 셸프 라벨은 고객 추적·개인화 가격 불가'",
+        "summary": "• 웨이크펀 산하 숍라이트가 감시가격(surveillance pricing)과 다이내믹 프라이싱을 사용하지 않는다는 입장을 공식 재확인했다.\n• 매장에 도입 중인 디지털 셸프 라벨(DSL)이 쇼핑객을 추적하거나 개인별로 가격을 달리하는 기능이 없다고 명확히 했다.\n• 뉴저지·뉴욕 등에서 ESL을 감시가격 도구로 보는 입법·여론 압력이 커지는 가운데 나온 대응이다.\n• 웨이크펀은 SOLUM ESL 대규모 도입 고객으로, 美 대형 협동조합 차원의 '투명성 커뮤니케이션' 사례다. *(검색 스니펫 기반)*",
+        "implications": "[🔴 위협] 핵심 고객사가 직접 해명에 나설 만큼 ESL 규제 리스크가 고객 커뮤니케이션 비용으로 전이되고 있다. [⚡ 액션] SOLUM은 웨이크펀과 공동으로 '가격 변경 로그 공개·변경 빈도 제한' 같은 신뢰 기능을 제품화해 고객의 해명 부담을 덜어줄 필요가 있다.",
+        "imageUrl": "https://assets.farmjournal.com/dims4/default/65ab5b9/2147483647/strip/true/crop/1200x675+0+63/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk1-prod-farm-journal.s3.us-east-2.amazonaws.com%2Fbrightspot%2F76%2Ff9%2F3a610efc4fdab11604a44f728f8d%2F10-14-26-jersey-city-020.jpg",
+        "pubDate": "2026-12-08",
+        "sourceUrl": "https://www.thepacker.com/news/retail/shoprite-reaffirms-pricing-transparency-clarifies-digital-shelf-label-use",
+        "sourceName": "The Packer"
+      },
+      {
+        "title": "美 일리노이주, 감시가격 공개·옵트아웃 법안 조율…상원 수정안에 '로열티 프로그램 위축' 우려",
+        "summary": "• 일리노이주 의회가 온라인 판매 기업이 감시가격으로 가격을 정했는지 공개하고, 소비자가 옵트아웃해 '기준 가격'을 볼 수 있게 하는 법안을 조율 중이다.\n• 해당 법안은 5월 하원을 통과했으나 상원 수정안이 로열티·리워드 프로그램에 영향을 줄 수 있어 하원 발의자(마우라 허쇼어 의원)가 우려를 표했다.\n• 발의자 측은 '전면 금지가 아닌 균형'을 강조하며 데이터 보호와 할인 프로그램 유지 사이 절충을 모색 중이다.\n• 뉴욕주·뉴욕시·테네시 등과 함께 감시가격 규제가 주(州) 단위로 확산되는 흐름이다.",
+        "implications": "[🔵 트렌드] 감시가격 규제가 '금지'에서 '공개·옵트아웃' 모델로 분화하고 있다. [⚡ 액션] ESL 가격 변경 이력·근거를 감사 가능하게 남기는 기능은 공개 의무형 규제 대응에 직접 쓰일 수 있어 美 제품 로드맵에 반영 검토가 필요하다.",
+        "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA28XSgP.img",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://www.axios.com/local/chicago/2026/12/09/illinois-surveillance-pricing-ban-personal-data-retailers",
+        "sourceName": "Axios Chicago"
+      },
+      {
+        "title": "델타항공, 'AI 개인화 운임(감시가격)' 집단소송 피소…페처·세이버도 공동 피고",
+        "summary": "• 델타항공 고객 8명이 12월 1일 조지아주 연방법원에 델타와 AI 가격 업체 페처(Fetcherr)·세이버(Sabre)를 상대로 집단소송을 제기한 사실이 12월 7일 보도됐다.\n• 원고들은 델타가 고객 개인정보로 생성한 프로필을 AI 운임 모델에 투입해 개인별 운임을 매긴다며, 자사 개인정보처리방침 위반이라고 주장했다.\n• 델타는 개인 데이터 기반 개인화 운임을 부인했으며, FTC도 월마트 등 9개사에 개인화 가격 관련 자료를 요구한 상태다.\n• 감시가격 논쟁이 법정 소송 단계로 번지면서 소매·항공 전반의 알고리즘 가격 책정에 대한 법적 리스크가 커지고 있다.",
+        "implications": "[🔴 위협] 감시가격이 소송 리스크로 구체화되면 '가격을 빠르게 바꾸는 인프라'인 ESL도 여론상 연루될 수 있다. [🔵 트렌드] '상품 가격 vs 사람별 가격'의 구분이 업계 방어 논리의 핵심이 되고 있어, SOLUM 메시지도 이 프레임에 맞출 필요가 있다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-07",
+        "sourceUrl": "https://gizmodo.com/delta-air-lines-sued-over-alleged-ai-surveillance-pricing-2000850029",
+        "sourceName": "Gizmodo"
+      },
+      {
+        "title": "英 11월 소매판매 +0.6%로 둔화…블랙프라이데이 효과 실종, 생활비 부담에 비식품 부진",
+        "summary": "• 영국소매협회(BRC)에 따르면 11월 영국 소매판매는 전년 대비 0.6% 증가에 그쳐 전년 동월(1.4%)과 3개월 평균(1.1%)을 모두 밑돌았다.\n• 높은 생활비로 소비자들이 식품 위주로 지출하면서 비식품 판매가 부진했고, 오프라인보다 온라인이 상대적으로 선방했다.\n• BRC는 소비심리 약화와 세금·규제 누적 부담이 가격에 전가되고 있다며 정부 대응을 촉구했다.\n• 게임(GTA VI)·헬스&뷰티·완구 등 일부 카테고리만 강세를 보였다.",
+        "implications": "[🔵 트렌드] 英 유통사의 수익성 압박이 커질수록 인건비 절감형 투자(ESL·셀프체크아웃) 수요는 유지되나, CAPEX 집행 속도는 보수화될 수 있다. [⚡ 액션] 英 영업은 단기 회수형 ROI(인력 절감·프로모션 실행) 중심 제안이 유효하다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32381/Christmas-shopping.PNG",
+        "pubDate": "2026-12-08",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/8/black-friday-2027-flops-as-uk-festive-spending-falters-amid-cost-of-living-crisis",
+        "sourceName": "Retail Technology Innovation Hub"
+      }
+    ],
+    "customerAdoption": {
+      "하이퍼마켓·편의점": [
+        {
+          "title": "이마트 110개점·GS리테일 170개점, 매장 사이니지에 AI 카메라…리테일 미디어 광고 효과 정밀 측정",
+          "summary": "• 이마트가 전국 약 110개 매장의 디지털 사이니지에 AI 카메라를 설치해 광고 노출 인원·주목 시간·성별·연령대를 분석하고 있다.\n• GS리테일도 GS25·GS더프레시의 '탑뷰'·'GSTV' 사이니지 중 AI 카메라 설치 매장을 연초 약 100개에서 170여 개로 늘렸다(0.3초 응시=노출, 3초=관심).\n• 얼굴 이미지는 저장하지 않고 분석 정보만 추출해 개인정보를 보호한다고 밝혔다.\n• 이마트 RMN 매출은 지난해 약 20% 증가했고, 국내 RMN 시장은 2025년 5.8조 원에서 2030년 9.57조 원으로 성장 전망(스타티스타)이다.",
+          "implications": "[🟢 기회] 국내 대형 유통사가 매장 미디어의 '측정 가능성'에 투자하고 있다. [⚡ 액션] SOLUM은 이마트·GS리테일 대상으로 ESL·셸프 사이니지 노출 데이터와 AI 카메라 측정을 결합한 '셸프 단위 RMN 성과 측정' 제안을 추진할 수 있다.",
+          "imageUrl": "https://wimg.sedaily.com/news/cms/2026/12/07/news-p.v1.20261204.7bc532b8d2654211b7dabdf3b393f56a_Z1.png",
+          "pubDate": "2026-12-07",
+          "sourceUrl": "https://www.sedaily.com/article/20123740",
+          "sourceName": "서울경제"
+        },
+        {
+          "title": "토론토 유니언역 버스터미널에 아마존 'Just Walk Out' 무계산 편의점 'Epic On The Go' 개점",
+          "summary": "• 아다리아 벤딩 서비스가 토론토 유니언역 버스터미널에서 아마존 Just Walk Out 기술 기반 무계산 편의점 'Epic On The Go'를 운영 중이다.\n• 고객은 결제 카드를 태그해 입장하고 상품을 들고 나가면 자동 결제되며, 초기 객단가는 약 9캐나다달러·2개 남짓이다.\n• 아다리아는 재고 시스템을 아마존 플랫폼과 연동해 상품 정보·가격을 동기화하고, 직원은 진열·신선식품 회전·고객 응대를 맡는다.\n• 반복 방문, 시간대별 수요, 시스템 안정성을 추적하며 포맷 확대 여부를 평가 중이다.",
+          "implications": "[🔵 트렌드] 무인·무계산 매장은 '가격·상품 정보 동기화'가 필수 전제다. 무인 매장 확산 시 실시간 가격 표시(ESL) 수요가 함께 커질 수 있어 캐나다 교통 거점 무인 리테일 운영사 대상 협력 기회를 살필 만하다.",
+          "imageUrl": "https://nmgprod.s3.amazonaws.com/media/file/bd/00/c279c278604f0ae9f80acbc15ac3/cover_image__5CRAqWAb__Epic_On_The_Go_store.jpg.1600x900_q85_crop_upscale.webp",
+          "pubDate": "2026-12-08",
+          "sourceUrl": "https://www.vendingtimes.com/news/toronto-bus-terminal-micro-market-lets-commuters-skip-checkout/",
+          "sourceName": "Vending Times"
+        }
+      ],
+      "헬스&뷰티": [
+        {
+          "title": "北유럽 헬스·뷰티 유통 마타스 그룹, 케벨(Kevel)과 마타스·KICKS 리테일 미디어 단일 플랫폼 통합",
+          "summary": "• 덴마크 등 북유럽 헬스·뷰티 유통사 마타스 그룹이 광고기술 업체 케벨과 제휴해 마타스·KICKS 두 브랜드의 리테일 미디어를 단일 플랫폼으로 통합했다.\n• 덴마크·스웨덴·노르웨이·핀란드 4개국에 걸쳐 케벨 애드서버·콘솔로 광고를 통합 운영하며, 기존 광고 서빙 업체에서 이전했다.\n• 스폰서드 리스팅을 먼저 출시했고 매니지드 온사이트 디스플레이 광고를 이어 도입했다.\n• 로레알 등 브랜드가 초기부터 참여해 구매 경로 내 광고 효과를 강조했다.",
+          "implications": "[🔵 트렌드] 중견 유통사도 RMN을 자체 통제형 플랫폼으로 통합하는 추세다. 온사이트 중심 RMN이 성숙하면 다음 단계는 인스토어(셸프·사이니지) 확장이므로, ESL 기반 인스토어 미디어 연계 제안의 잠재 수요로 볼 수 있다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32402/Matas-Group.jpg",
+          "pubDate": "2026-12-09",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/9/matas-group-teams-with-kevel-to-bring-matas-and-kicks-retail-media-ops-together-on-single-platform-across-scandinavia",
+          "sourceName": "Retail Technology Innovation Hub"
+        }
+      ]
+    },
+    "majorCompanies": [
+      {
+        "title": "크로거 CEO, '셸프 스캔 로봇 1,000개점·디지털 가격표 1,100개점'…매장 기술로 연 40억 달러 비용절감 목표",
+        "summary": "• 크로거 그렉 포란 CEO가 3분기 실적 발표 후 매장 기술 확대를 연 40억 달러 비용절감 목표와 직접 연결했다.\n• 크로거는 현재 1,000개 이상 매장에 셸프 스캔 로봇(심비 탤리)을, 1,100개 매장에 디지털 가격표(ESL)를 운영 중이다.\n• 콜로라도의 시티마켓·킹 수퍼스 등 크로거 계열 매장에서는 탤리 로봇이 재고·가격 오류 점검에 투입되고 있다(Post Independent, 12/7).\n• 크로거는 약세 점포 개선과 기술·약국 사업을 성장 동력으로 제시했다(Grocery Dive). *(검색 스니펫 기반)*",
+        "implications": "[🟢 기회] 美 최대 슈퍼마켓 체인이 ESL·로봇을 '비용절감 핵심 레버'로 공식화했다. 약 2,700개 매장 중 ESL은 아직 40% 수준이라 잔여 확대 여지가 크다. [⚡ 액션] SOLUM은 크로거 잔여 매장 확대 RFP를 대비해 로봇(심비)·ESL 데이터 연동(가격오류 자동 교정) 레퍼런스를 준비해야 한다.",
+        "imageUrl": "https://swiftmedia.s3.amazonaws.com/mountain.swiftcom.com/images/sites/6/2026/12/07163330/TallyGlenwoodSprings2-scaled-1-1024x706.jpg",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://www.bizjournals.com/louisville/news/2026/12/09/kroger-earnings-robots-digital-shelf-expansion.html",
+        "sourceName": "The Business Journals"
+      },
+      {
+        "title": "월마트 '사람이 아니라 상품에 가격을 매긴다'…DSL 전 매장 도입 앞두고 감시가격 의혹 재차 부인",
+        "summary": "• 월마트 브룩스 포레스트 부사장(직원 도구 담당)은 NewsNation 인터뷰에서 '고객이 누구인지, 지불 능력, 날씨나 구매 긴급성에 따라 가격을 바꾸지 않는다'고 밝혔다.\n• 앞서 월마트 캐나다도 하원 청문회에서 '상품에 가격을 매길 뿐 사람에게 매기지 않는다'고 증언했다.\n• 월마트는 10월 기준 약 4,300개 매장에 디지털 셸프 라벨(DSL)을 설치했으며 2027년 초까지 전 매장 도입을 완료할 예정이다(Worcester Telegram).\n• 싱크탱크 그라운드워크 콜라보레이티브가 DSL·AI 비서 스파키를 통한 개인화 가격 가능성을 제기했으나, 월마트는 '효율·비용 절감용'이라며 부인했다.",
+        "implications": "[🔵 트렌드] 세계 최대 ESL 고객이 '가격 일관성(EDLP)' 메시지로 ESL 규제 논란을 정면 돌파하고 있다. [⚡ 액션] SOLUM은 '시간대·개인별 가격 변경 차단 정책'을 시스템 설정으로 증명할 수 있는 거버넌스 기능을 美 마케팅 메시지에 포함할 필요가 있다.",
+        "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2j9xfq.img",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://www.newsnationnow.com/the-hill/walmart-denies-surveillance-pricing/",
+        "sourceName": "NewsNation"
+      },
+      {
+        "title": "리들 GB, 1.2억 파운드 들여 70여 개 매장 리뉴얼…AI 카메라 셀프계산대로 농산물 자동 인식",
+        "summary": "• 리들 GB가 1억 2,000만 파운드(약 1.44억 유로)를 투자해 70개 이상 매장을 새 디자인으로 전환한다.\n• 셀프계산대에 AI 카메라를 도입해 낱개 과일·채소를 자동 인식·계량하며, 대형 세로형 화면과 내장 저울을 갖춘다.\n• 넓고 밝은 통로, 매장 전면 신선식품 배치·냉장 용량 확대, 디지털 입구 스크린 등도 포함된다.\n• 주간 장보기 고객 증가에 대응해 '더 빠르고 매끄러운 쇼핑'을 목표로 한다.",
+        "implications": "[🟢 기회] 대규모 리뉴얼은 ESL·디지털 사이니지 동시 도입의 최적 타이밍이다. [⚡ 액션] 리들 그룹의 ESL 공급 구조를 점검하고, 英 리뉴얼 매장 대상 ESL+입구 사이니지 통합 제안을 검토할 필요가 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32391/Lidl.jpg",
+        "pubDate": "2026-12-08",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/8/lidl-gb-rolls-out-ai-powered-produce-recognition-at-self-service-tills-across-store-estate",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "테스코, 셀프계산대 접근성 설정을 클럽카드에 저장하는 'Save to Clubcard' 영국·아일랜드 전 매장 도입",
+        "summary": "• 테스코가 고객이 셀프계산대에서 큰 글씨·화면 색상 등 접근성 설정을 클럽카드에 저장하고, 다음 방문 시 카드 탭·스캔으로 자동 적용하는 기능을 출시했다.\n• 테스코는 이를 '슈퍼마켓 최초'라고 소개했으며, 영국·아일랜드 전 셀프계산대에서 이용 가능하다.\n• 로열티 ID 기반으로 매장 내 디바이스 경험을 개인화하는 사례다.\n• 테스코는 앞서 오로르(Auror) 범죄 신고 플랫폼 3,000개 전 매장 확대도 발표한 바 있다.",
+        "implications": "[🔵 트렌드] 로열티 카드가 매장 디바이스 개인화 키로 쓰이기 시작했다. 다만 ESL에서는 '개인화'가 감시가격 논란과 맞닿아 있어, 가격이 아닌 접근성·정보 표시 영역에 한정하는 설계가 바람직하다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32393/Tesco.jpeg",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/9/tesco-claims-a-supermarket-first-as-it-rolls-out-save-to-clubcard-feature-for-self-checkouts",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "아마존, 신선식품 당일배송 美 3,000개 이상 도시로 확대…알렉사 쇼핑 위임·숙성도 선호 설정 등 신기능",
+        "summary": "• 아마존이 신선식품 포함 당일배송을 미국 3,000개 이상 도시·타운으로 확대했다고 밝혔다.\n• 프라임 회원은 25달러 이상 주문 시 무료 당일배송을 받으며, 올해 베스트셀러 상위 10개가 모두 신선 농산물(1위 아보카도)이다.\n• 배송 시간대·추적 개선, 가구 장보기 목록, '알렉사 포 쇼핑'에 장보기 위임, 농산물 숙성도 선호 설정 등이 추가됐다.\n• 온라인 신선식품 경쟁 심화로 오프라인 식료품점의 운영 효율 압박이 커지고 있다.",
+        "implications": "[🔵 트렌드] 아마존의 신선 당일배송 확대는 오프라인 식료품점에 가격·결품 대응 속도 경쟁을 강요한다. [🟢 기회] 매장 피킹 효율(ESL 피킹 라이트·재고 가시성) 제안의 설득력이 높아진다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32394/grocery-everyday-essentials-unpacked.jpg",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/9/amazon-hits-same-day-fresh-grocery-delivery-milestone-in-us-as-new-features-go-live",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "모리슨스, 내시(Nash) AI로 1시간 퀵커머스 'Morrisons Now' 440개점 운영…배송 파트너 AI 배차",
+        "summary": "• 모리슨스의 1시간 내 신선식품 배송 서비스 'Morrisons Now'가 출시 1년 만에 440개 매장에서 운영 중이다.\n• 매장 피킹 후 내시 AI가 주문별로 최적 배송 파트너를 선택·배차·실시간 추적하며, 파트너 취소 시 자동 재배정한다.\n• 올해는 파트너별 배송 신뢰도를 예측·학습하는 'Dynamic Dispatch AI Agent'를 추가 도입했다.\n• 매장을 퀵커머스 거점으로 활용하는 '스토어 풀필먼트' 모델의 확산 사례다.",
+        "implications": "[🟢 기회] 매장 기반 1시간 배송은 매장 피킹 속도가 핵심이다. ESL 피킹 라이트·정확한 재고 위치 데이터가 피킹 생산성을 높이는 만큼, 英 유통사 대상 '퀵커머스용 ESL 피킹' 패키지 제안을 검토할 만하다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32398/morrisons_pricecuts03.jpg",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/9/440-stores-now-live-as-morrisons-and-nash-tap-ai-to-roll-out-rapid-grocery-delivery-service",
+        "sourceName": "Retail Technology Innovation Hub"
+      }
+    ],
+    "solutionProviders": [
+      {
+        "title": "뷰전, CDP 기후변화 'A 리스트' 등재…2026년 공시 기준 최고 등급",
+        "summary": "• 뷰전(Vusion)이 2026년 CDP 기후변화 평가에서 최고 등급인 'A 리스트'에 포함됐다고 12월 7일 발표했다.\n• CDP는 투명한 보고, 기후 거버넌스, 온실가스 감축 실행력을 기준으로 A 등급을 부여한다.\n• 뷰전은 기후 책임을 거버넌스·전략·운영 전반에 내재화하고 탄소 발자국 감축에서 실질적 진전을 이뤘다고 밝혔다.\n• 유럽 대형 유통사 입찰에서 ESG 평가 비중이 커지는 가운데 차별화 요소로 활용될 전망이다.",
+        "implications": "[🔴 위협] 유럽 RFP에서 공급사 ESG 등급이 평가 항목으로 쓰이는 만큼, 뷰전의 CDP A 등급은 입찰 경쟁력 요소다. [⚡ 액션] SOLUM도 CDP 등급·제품 탄소발자국(PCF)·배터리 수명 데이터를 정비해 유럽 입찰용 ESG 패키지를 강화해야 한다.",
+        "imageUrl": "https://retailtimes.co.uk/wp-content/uploads/2026/12/Climate-CDP-Vusion-Picture-1024x574.jpg",
+        "pubDate": "2026-12-07",
+        "sourceUrl": "https://retailtimes.co.uk/vusion-achieves-cdp-climate-a-list/",
+        "sourceName": "Retail Times"
+      },
+      {
+        "title": "그레이오렌지, RFID+컴퓨터 비전 결합 손실방지 모듈 'Loss Intelligence' 출시…기존 카메라·리더 활용",
+        "summary": "• 그레이오렌지가 매장 재고 플랫폼 gStore의 모듈로 RFID와 컴퓨터 비전을 기본 결합한 손실방지 도구 'Loss Intelligence'를 출시했다.\n• 품목 단위 RFID 데이터와 비전 모델을 기존 보안 카메라 시스템에서 돌려, 사람과 상품의 상호작용을 실시간으로 파악한다(신규 하드웨어 불필요, 수 시간 내 배치).\n• 상품이 사라지면 자동으로 사건 파일을 생성·채워 자산보호팀의 조사 속도를 높인다.\n• 그레이오렌지 조사에서 매장 관리자 61%가 단속 강화 이후에도 소매 범죄 개선이 없다고 답했다.",
+        "implications": "[🔵 트렌드] '기존 인프라 위에 AI 레이어를 얹는' 무(無)하드웨어 확장이 매장 솔루션의 새 표준이 되고 있다. [🟢 기회] SOLUM ESL 인프라(AP·NFC)를 재고·손실 데이터 플랫폼과 연동하는 파트너십 모델을 검토할 만하다.",
+        "imageUrl": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/09/1342983.jpg",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://www.manilatimes.net/2026/12/09/tmt-newswire/globenewswire/greyorange-launches-ai-powered-asset-protection-tool-to-combat-retail-theft/2486864",
+        "sourceName": "GlobeNewswire (Manila Times)"
+      }
+    ],
+    "technology": [
+      {
+        "title": "日 페이디, CREiST와 '전자가격표(ESL)×BNPL' 업계 첫 결합…가격표에 무이자 할부 '월 납부액' 표시",
+        "summary": "• 후불결제(BNPL) '페이디'를 운영하는 Paidy가 CREiST와 제휴해 전자가격표(ESL)에 상품 가격과 함께 '월 납부액'을 표시하는 매장 구매 경험을 추진한다고 발표했다.\n• 예: 9만 8,000엔 상품을 12회 무이자 분할 시 '페이디라면 월 8,167엔부터'처럼 결제 이미지를 매대에서 바로 제시한다.\n• ESL을 '가격 확인 도구'에서 '구매를 촉진하는 미디어'로 진화시키는 것이 목표로, EC에서 쓰던 할부금액 위젯을 매장으로 확장한 것이다.\n• Paidy는 2026년 2월부터 3·6·12회 무이자 분할을 대면 결제로 본격 전개 중이다.",
+        "implications": "[🟢 기회] ESL이 결제·금융사의 '매대 광고 지면'으로 쓰이는 새 수익 모델이다. [⚡ 액션] SOLUM은 日 가전·홈센터 고객사를 대상으로 결제사(BNPL·카드사) 프로모션 연동 ESL 템플릿·API를 패키지화해 ESL 리테일 미디어 매출원을 넓힐 수 있다.",
+        "imageUrl": "https://paymentnavi.com/wp-content/uploads/2026/12/20261208paidy.png",
+        "pubDate": "2026-12-08",
+        "sourceUrl": "https://paymentnavi.com/paymentnews/187651.html",
+        "sourceName": "ペイメントナビ"
+      },
+      {
+        "title": "UAE 스타트업 리테일허브, 셸프 결품 AI로 120만 달러 시드 유치…하루 40만 장 셸프 이미지 분석",
+        "summary": "• UAE 기반 리테일허브(Retailhub)가 21 벤처스 주도로 120만 달러 시드 투자를 유치해 GCC 확장에 나선다.\n• AI로 매대 이미지를 분석해 식료품점·배달 플랫폼의 결품을 실시간으로 파악하며, 하루 40만 장 이상의 셸프 이미지를 처리한다.\n• 탈라바트(Talabat)와 UAE·오만·카타르에서 서비스 중이며 최근 사우디 지역 배달 플랫폼으로 확장했다.\n• 창업자는 이전 식료품 배달 사업에서 결품을 최대 문제로 겪어 창업했다고 밝혔다.",
+        "implications": "[🔵 트렌드] 중동에서도 셸프 가시성(OSA) AI가 투자를 받고 있다. [🟢 기회] 중동 ESL 고객에게 ESL+셸프 카메라(결품 감지) 통합 솔루션을 제안하거나, 현지 비전 스타트업과 제휴할 여지가 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32385/Retailhub.jpg",
+        "pubDate": "2026-12-08",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/8/retailhub-pulls-in-12-million-to-scale-ai-powered-grocery-retail-technology-across-the-gcc",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "캐나다 어댑트 미디어, 비스타 미디어 풀스택 도입…편의점·리테일 560여 개 스크린 네트워크 프로그래매틱화",
+        "summary": "• 캐나다 옥외광고 업체 어댑트 미디어가 T-모바일 애드버타이징 계열 비스타 미디어를 풀스택 기술 파트너로 선정했다.\n• 인스토어 리테일 미디어와 관공서 환경에 걸친 560여 개 디지털 스크린 전체에 비스타 기술 스택을 적용한다.\n• 운영 자동화와 프로그래매틱 광고 집행을 지원해 네트워크 확장 기반을 마련한다.\n• 편의점 중심 인스토어 스크린이 프로그래매틱 DOOH 생태계로 편입되는 흐름이다.",
+        "implications": "[🔵 트렌드] 인스토어 스크린의 프로그래매틱 거래가 표준화되고 있다. [⚡ 액션] SOLUM의 리테일 미디어(ESL·셸프 사이니지)도 비스타 등 DOOH SSP와의 연동을 확보해야 광고주 예산 접근성이 높아진다.",
+        "imageUrl": "https://nmgprod.s3.amazonaws.com/media/file/c0/25/750f43ee57538f290580f3900a1c/cover_image__hMCYsyol__Vistar_media_adapt_media.webp.1600x900_q85_crop_upscale.webp",
+        "pubDate": "2026-12-09",
+        "sourceUrl": "https://www.digitalsignagetoday.com/news/adapt-media-taps-vistar-media-to-grow-retail-network-in-canada/",
+        "sourceName": "Digital Signage Today"
+      },
+      {
+        "title": "메타 AI 에이전트 'Muse' EU 출시…까르푸·프낙 다르티 등 유통사 즉시 합류",
+        "summary": "• 메타가 개인 AI 에이전트 'Muse'를 미국 출시 3개월 만에 EU에 출시했으며, 미국에서는 1,000만 명 이용자를 확보했다.\n• Muse는 정보 검색뿐 아니라 심부름·여행 예약·온라인 구매까지 자율적으로 수행한다.\n• 까르푸, 프낙 다르티, 베스티에르 콜렉티브 등 수십 개 유통사가 출시와 동시에 참여했다.\n• 성인에게 월 사용 한도 내 무료로 제공된다.",
+        "implications": "[🔵 트렌드] 에이전틱 커머스가 유럽 대형 유통사로 확산되고 있다. AI 에이전트가 장바구니를 구성할수록 오프라인 매장의 '실시간 가격·재고 데이터 정확성'이 에이전트 연동의 전제가 되므로, ESL 가격 데이터의 API 개방 가치가 커진다.",
+        "imageUrl": "https://www.retaildetail.eu/wp-content/uploads/sites/2/2026/12/shutterstock_meta-muse-1.jpg",
+        "pubDate": "2026-12-08",
+        "sourceUrl": "https://www.retaildetail.eu/news/general/from-carrefour-to-fnac-retailers-are-jumping-on-metas-ai-agent-muse/",
+        "sourceName": "RetailDetail EU"
+      }
+    ]
   }
 }
