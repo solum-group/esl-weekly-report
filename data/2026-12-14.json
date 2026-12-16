@@ -1,12 +1,219 @@
 {
   "weekId": "2026-12-14",
-  "weekLabel": "2026.12.14 ~ 2026.12.14",
-  "searchAnalysis": "**12월 14일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 KST 실행, 미·유럽은 일요일·검색 색인 지연, 한국어·일본어 Google News 확인 결과 관련 기사 없음). 목요일 run에서 확장 예정.",
+  "weekLabel": "2026.12.14 ~ 2026.12.20",
+  "searchAnalysis": "**12월 14일(월) 수집:** 오늘 발행 기사 아직 미확인(월요일 01시 KST 실행, 미·유럽은 일요일·검색 색인 지연, 한국어·일본어 Google News 확인 결과 관련 기사 없음). 목요일 run에서 확장 예정. **12월 17일(목) 수집:** 12/14~12/17 범위 22건(뉴스룸 6건 + RSS 6건 + 검색 10건). 주요: 뉴욕시 감시가격 금지 조례 12/14 발효 직후 호컬 주지사가 주법 대폭 완화·시 조례 선점 수정안 제시, 포칸 하원의원 ESL 연방 가드레일 촉구, 日 식품 소비세 1% 인하법 성립(2027.4)→전자붕찰 수요, 뷰전×렐렉스 AIoT 셸프 데이터-AI 예측 결합(유통사 2곳 시범), 英 컴퍼니 샵 그룹 프라이서 ESL 실시간 마크다운, 브리스톨 팜스 심비 Tally 전 매장, 까르푸 유카 점수 표시(ESL 확대 거론), E Ink 美 책임자 'ESL=통로 리테일 미디어', E Ink AUO 부지 매입, 샘스클럽 인클럽 쇼케이스 미디어, DGMN×빅해피 DOOH, 타깃 10년 만의 최대 매장 혁신, 월마트 래피드 리모델, A2Z 스마트카트 가이던스 상향, 에버신 통합 비전 AI, 앨버트슨스 AI 약국 비서, 아마존 나우·배송 로봇, 테스코-윙 드론, 노멀-야비 mPOS, 유럽 유통 사이버공격 연쇄. [커버리지] 사용자 기기 셸(curl)로 순회: RTIH=홈+카테고리(ESLs·Retail media·Acquisitions·Stores·Automation)+태그(SOLUM·Vusion·Hanshow·Pricer·In-Store Media) 전수(12/14~12/16 기사 확인·6건) / Vusion 뉴스룸=방문·범위 내 무기사(최신 12/7; Relex 건은 Retail Optimiser로 포착) / Hanshow=방문·무기사(최신 11/10) / Pricer=방문·무기사(최신 11/11) / SOLUM·ZKONG·EInk 블로그=SPA(날짜 파싱 불가)→Google News(영·한·일·중) 확인 / Digitimes=방문·ESL 무관 / Retail Dive·Grocery Dive·C-Store Dive RSS=파싱 성공 / ESM·Retail Optimiser·RetailDetail·Supermarket News·Digital Signage Today RSS=방문 / Chain Store Age·Progressive Grocer=403(Google News site: 열거로 대체) / The Grocer RSS 404→Google News site: 열거 / Google News RSS 20여 종(영·한·일·중·불·독)+Bing 뉴스 RSS(원문 URL 확보). [STALE·차단] Progressive Grocer 본문 403(WebFetch도 실패)→NewsBreak·검색 스니펫 기반 요약 / NHK 본문 일부만 노출→관련 보도(오카무라·ZKONG ESL) 보강. [제외] SOLUM-Scandit-Simbe HaLow 얼라이언스(Retail Optimiser 12/15, 11/30 주차 기수집 건 재보도), 월마트 DSL 전 매장 2027 재보도(오클라호만·커머셜어필·CBS·Retail Customer Experience, 지난주 수집 건과 동일), 워싱턴포스트 'ESL은 가격을 올리지 않는다' 칼럼(페이월·본문 미확인), 오카무라 ESL(11/23 기수집), 심비 3,000대 돌파(9월 발표 재게재), 그레이오렌지 Site Bionics 인수(10월 발표), Hackster ZBee213 Zigbee ESL 펌웨어(취미용), IRIS Optronics 전자종이 수상·Bigme·인스타360 소비자 기기, 汉朔 주가·자금흐름 기사, Vusion 주가 하락 기사(시세성), Co-op DRS 기기, 세코노미 실적, 인사·식품 신제품 기사. [감사] RTIH 카테고리·태그 7종 교차·Retail Dive/Grocery Dive/ESM/Grocer site: 열거 대조 결과 범위 내 미수집 ESL 관련 기사 0건 추가(주말 12/11~12/13분은 월요일 run 수집분과 대조, 신규 ESL 기사 없음).",
   "sections": {
-    "industryTrends": [],
-    "customerAdoption": {},
-    "majorCompanies": [],
-    "solutionProviders": [],
-    "technology": []
+    "industryTrends": [
+      {
+        "title": "美 호컬 뉴욕주지사, 주(州) 감시가격 금지법 '대폭 완화' 수정안 제시…12/14 발효된 뉴욕시 조례까지 무력화 우려",
+        "summary": "• 뉴욕시 감시가격 금지 조례(Local Law 176)가 맘다니 시장의 서명·거부 없이 자동 성립해 12월 14일 발효됐다. 개인정보로 개별 고객 가격을 정하면 위반 건당 최대 1,000달러 벌금이며, 할인·쿠폰·로열티 프로그램은 예외다.\n• 그러나 호컬 주지사는 6월 의회를 통과한 주 단위 'One Fair Price Act'에 대해 '챕터 수정안'을 제시, 개인화 가격을 가장 많이 쓰는 업종을 면제하고 기존 알고리즘 가격 공개법 일부까지 축소하는 안을 내놨다(아메리칸 프로스펙트, 소식통 4명).\n• 수정안은 주법이 뉴욕시 조례를 선점(preempt)하도록 해 시 조례를 사실상 무효화할 수 있으며, 업계는 100만 달러 이상을 로비에 투입했다.\n• 법안 발의자(토레스 하원의원·메이 상원의원)가 수정안을 거부하면 주지사는 서명 또는 거부권 중 택일해야 하며, 소비자단체는 '수정안보다 거부권이 낫다'는 입장이다.",
+        "implications": "[🔵 트렌드] 미국 감시가격 규제가 '도시 강화 vs 주 완화'로 갈라지며 규제 지형이 불확실해졌다. [⚡ 액션] SOLUM은 뉴욕 지역 유통사 대상으로 ESL 가격 변경 이력·감사 로그(모든 고객 동일가 증빙) 기능을 컴플라이언스 패키지로 제시해 규제 리스크를 기회로 전환해야 한다.",
+        "imageUrl": "https://i0.wp.com/prospect.org/wp-content/uploads/2026/12/Dayen-NY-surveillance-pricing-121626.jpg?fit=2000%2C1333&ssl=1",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://prospect.org/2026/12/16/hochul-poised-to-gut-state-surveillance-pricing-bill/",
+        "sourceName": "The American Prospect"
+      },
+      {
+        "title": "美 위스콘신 포칸 하원의원 '디지털 가격표, 강력한 가드레일 없으면 남용 소지'…의회 차원 연방 규제 촉구",
+        "summary": "• 월마트·크로거·베스트바이 등 대형 유통사의 디지털 가격표(ESL) 확산에 대해 마크 포칸(위스콘신 2지구) 하원의원이 '강력한 가드레일 없이는 크게 남용돼 소비자에게 피해를 줄 수 있다'고 우려를 표명했다.\n• 포칸 의원은 기술이 더 확산되기 전에 연방 차원에서 의회가 신속히 대응해야 한다고 주장했다.\n• 월마트 존 퍼너 CEO는 '고객이 누구인지나 시간대에 따라 다른 가격을 매기지 않으며 앞으로도 그럴 것'이라는 입장을 재확인했다.\n• 연방거래위원회(FTC)도 대형 유통사의 고객 데이터 기반 가격 책정 방식을 조사 중이다.",
+        "implications": "[🔴 위협] ESL 규제 논의가 주·시 단위에서 연방 의회로 번질 조짐이다. [⚡ 액션] SOLUM은 美 업계단체·고객사와 함께 'ESL=가격 정확성·인력 효율 도구'라는 근거 데이터(가격 오류 감소율, 변경 이력 투명성)를 선제적으로 제공해 입법 논의에 대응할 필요가 있다.",
+        "imageUrl": "https://bloximages.newyork1.vip.townnews.com/news8000.com/content/tncms/assets/v3/editorial/c/68/c68c7df5-7097-4453-a719-d0ac454d36d6/6b21f6fa64495.image.png?crop=757%2C397%2C0%2C12",
+        "pubDate": "2026-12-15",
+        "sourceUrl": "https://www.news8000.com/news/local-news/digital-price-tags-spread-to-major-retailers-raising-consumer-concerns/article_3f04388e-ce22-49cb-9a5c-f249f098d5ee.html",
+        "sourceName": "News 8000 (WKBT)"
+      },
+      {
+        "title": "日 식료품 소비세 1% 인하법 성립…2027년 4월 값표 일제 교체 앞두고 사무가구 대기업 '전자가격표(전자붕찰)' 판매 공세",
+        "summary": "• 일본 참의원이 12월 14일 식료품 소비세율을 2027년 4월부터 2년간 1%로 낮추는 소비세 감세 관련법을 가결·성립시켰다.\n• NHK는 소매점에서 값표 교체 작업 부담 증가가 우려되는 가운데, 사무가구 대기업이 상품명·가격을 디지털로 표시하는 '전자붕찰(ESL)' 판매를 강화하며 상기회를 노린다고 보도했다.\n• 앞서 오카무라는 中 ZKONG 하드웨어와 결합해 매장 인테리어 디자인과 연동되는 ESL을 11월 출시했으며, 일본 시장에는 VusionGroup·파나소닉 커넥트·테라오카세이코 등이 경쟁 중이다.\n• 정부는 값표 교체가 늦어질 경우를 대비해 세율 변경 전후 2개월간 '총액표시' 특례도 마련했다. *(NHK 본문 일부·관련 보도 기반)*",
+        "implications": "[🟢 기회] 2027년 4월 세율 변경(8%→1%)과 2년 뒤 원복까지 최소 두 차례 일제 가격 변경이 확정돼 일본 ESL 수요가 구조적으로 확대된다. [⚡ 액션] SOLUM은 일본 파트너와 '세율 전환 일괄 업데이트' 레퍼런스·도입 일정 패키지를 1분기 내 제안해 오카무라(ZKONG)·Vusion에 앞서 수요를 선점해야 한다.",
+        "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91502/20261214de91502_E0000274435_1_l.jpg",
+        "pubDate": "2026-12-14",
+        "sourceUrl": "https://news.web.nhk/newsweb/na/nd-20261214de91502",
+        "sourceName": "NHK"
+      },
+      {
+        "title": "유럽 유통 사이버공격 연쇄…세인즈버리 'Food to Order'·씨디스카운트·XXL 뉴트리션 고객 데이터 유출",
+        "summary": "• 영국 세인즈버리는 식사 주문 플랫폼 'Food to Order'에서 데이터 보안 사고가 발생해 이름·전화번호·이메일·주소 등이 무단 접근됐을 수 있다고 밝혔다(비밀번호·넥타 카드·결제카드 정보는 무관).\n• 같은 주 프랑스 씨디스카운트, XXL 뉴트리션, 영국 디 레인지·뉴룩 등도 잇달아 사이버공격·데이터 유출을 공개했고, 마케팅·로열티 플랫폼 Yotpo 침해로 여러 유통사 고객 데이터가 유출됐다.\n• 앞서 2025년 4월 M&S는 사이버공격으로 온라인 판매가 마비돼 약 3억 파운드의 이익 손실을 입었다.\n• 매장·온라인 시스템 연결이 늘면서 유통업 전반의 사이버 보안 리스크가 경영 이슈로 부상하고 있다.",
+        "implications": "[🔴 위협] 커넥티드 스토어 확산으로 ESL·IoT 인프라도 공격 표면이 된다. [⚡ 액션] SOLUM은 ESL 플랫폼(AIMS)의 보안 인증(ISO 27001·암호화·네트워크 분리) 현황을 영업 자료 전면에 배치하고, 유통사 보안 실사(RFP) 대응 체계를 강화해야 한다.",
+        "imageUrl": "https://www.retaildetail.eu/wp-content/uploads/sites/2/2026/12/shutterstock_1933009943.jpg",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://www.retaildetail.eu/news/general/cyberattacks-are-now-also-affecting-sainsburys-cdiscount-xxl-nutrition/",
+        "sourceName": "RetailDetail EU"
+      }
+    ],
+    "customerAdoption": {
+      "슈퍼마켓": [
+        {
+          "title": "美 브리스톨 팜스, 심비(Simbe) 'Tally' 셸프 스캔 로봇·스토어 인텔리전스 전 매장 확대…7개점 파일럿 후 사용량 약 2배",
+          "summary": "• 남부 캘리포니아 프리미엄 식료품점 브리스톨 팜스가 2026년 7개점 파일럿을 거쳐 심비의 스토어 인텔리전스 플랫폼을 전 매장으로 확대, 기술 사용량을 거의 두 배로 늘린다.\n• 자율주행 로봇 'Tally'가 하루 여러 차례 통로를 돌며 결품·가격 오류·위치 오류를 찾아 담당 직원에게 알리고, 다음 스캔에서 수정 여부를 확인한다.\n• 수집된 셸프 데이터는 가격 정확성 향상, 결품 감소는 물론 온라인 카탈로그를 실제 진열과 일치시키는 데 활용된다.\n• 브리스톨 팜스는 2023년부터 심비 고객이며, 매장 책임자는 '가격 확인 같은 문제를 찾는 시간이 줄어 고객 응대에 집중할 수 있다'고 밝혔다.",
+          "implications": "[🔵 트렌드] 셸프 스캔 로봇이 '가격 정확성 검증' 기능을 담당하며 ESL과 상호보완 관계가 강화되고 있다. [🟢 기회] SOLUM은 Simbe와 HaLow 얼라이언스 협력을 바탕으로 'ESL 가격 × Tally 검증' 연동 사례를 美 중소 프리미엄 식료품 체인에 공동 제안할 수 있다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32460/Simbe-Tally.jpg",
+          "pubDate": "2026-12-15",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/15/us-retailer-bristol-farms-expands-simbe-technology-including-tally-robot-chainwide-following-pilot",
+          "sourceName": "Retail Technology Innovation Hub"
+        },
+        {
+          "title": "美 스테이터 브로스(166개점), 이글아이 AI 개인화 엔진 도입…앱에 '개인 맞춤 게임형 챌린지' 단계적 출시",
+          "summary": "• 남부 캘리포니아 166개 매장을 운영하는 스테이터 브로스 마켓이 이글아이(Eagle Eye)의 AI 개인화 엔진을 선택했다.\n• 첫 단계로 기존 모바일 앱에 'Personalised Challenges'를 도입해, AI가 고객별 증분 구매 목표를 설정하는 게임형 미션으로 일상 구매에 보상을 제공한다.\n• 같은 솔루션이 테스코 클럽카드 챌린지, 까르푸·모리슨스·오샹·E.르클레르 프로그램에도 쓰이고 있다.\n• 기능은 단계적으로 출시되며, 이글아이는 북미 수요 증가를 강조했다.",
+          "implications": "[🔵 트렌드] 美 식료품점의 '개인화'는 가격이 아닌 로열티 보상·프로모션 영역으로 집중되고 있다(감시가격 규제 회피). [🟢 기회] SOLUM은 ESL을 앱 개인화 프로모션의 매장 내 '확인 지점'(셸프 QR·NFC)으로 연결하는 시나리오를 제안할 수 있다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32479/209_ChinoPreserve_3000x1000.jpg",
+          "pubDate": "2026-12-16",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/16/us-grocery-retailer-stater-bros-markets-taps-eagle-eye-ai-powered-personalisation-engine",
+          "sourceName": "Retail Technology Innovation Hub"
+        }
+      ],
+      "할인점": [
+        {
+          "title": "英 최대 잉여식품 유통사 컴퍼니 샵 그룹, 프라이서(Pricer) ESL 도입…유통기한 임박 상품 '실시간 마크다운'으로 음식물 폐기 감축",
+          "summary": "• 영국 최대 상업용 잉여식품·생활용품 재유통사 컴퍼니 샵 그룹이 종이 가격표를 걷어내고 프라이서 전자가격표(ESL)를 도입했다.\n• 중앙 가격 시스템과 무선으로 연결돼 수천 개 SKU의 가격을 몇 시간이 아닌 몇 초 만에 변경할 수 있으며, 예컨대 20% 할인 상품이 팔리지 않으면 오후 피크 시간에 50%로 즉시 추가 인하할 수 있다.\n• 수작업 가격표 교체 시간을 매대 관리·고객 응대로 돌리고, POS와 자동 동기화해 계산대 가격 불일치를 없앴다.\n• 매장 수익은 취약지역 사회적 기업 '커뮤니티 샵' 운영 재원으로 쓰여, 음식물 폐기 감축과 사회적 가치를 동시에 달성한다는 평가다.",
+          "implications": "[🔴 위협] 프라이서가 Vusion 인수 이슈 속에서도 '음식물 폐기 감축형 다이내믹 마크다운' 레퍼런스를 확보했다. [⚡ 액션] SOLUM은 영국 신선·할인 채널에 유통기한 연동 자동 마크다운(ESL+재고 데이터) 사례와 ROI(폐기율·인건비 절감)를 정량화한 제안서를 준비해야 한다.",
+          "imageUrl": "",
+          "pubDate": "2026-12-14",
+          "sourceUrl": "https://internationalsupermarketnews.com/beating-the-best-before-clock-how-digital-shelf-labels-are-turning-supermarket-food-waste-into-profit/",
+          "sourceName": "International Supermarket News"
+        },
+        {
+          "title": "덴마크 할인 유통 노멀(Normal), 15개국 약 1,100개 매장에 야비(Yabie) 모바일 POS 배치",
+          "summary": "• 스웨덴 리테일 테크 기업 야비가 덴마크 할인 유통사 노멀의 스칸디나비아·유럽 본토 15개국 약 1,100개 매장에 모바일 POS(mPOS)를 배치했다.\n• mPOS는 고정 POS 장애 시 백업 역할을 넘어 혼잡 시간대 줄 서기 해소 등 매출 창출 도구로 활용된다.\n• 노멀 CIO는 '어떤 상황에서도 영업을 지속할 수 있는 회복력을 확보했다'고 밝혔다.\n• 유럽 할인 체인이 체크아웃 회복력·유연성 확보를 위해 매장 디지털 인프라를 표준화하는 흐름이다.",
+          "implications": "[🔵 트렌드] 대규모 다국가 할인 체인이 매장 IT를 단일 벤더로 표준화하는 추세다. [🟢 기회] SOLUM은 노멀처럼 빠르게 확장하는 유럽 할인 체인에 ESL+mPOS 연동(가격 동기화) 패키지를 제안해 다국가 일괄 도입을 노릴 수 있다.",
+          "imageUrl": "https://storage.googleapis.com/rtih-storage/32472/Normal.jpeg",
+          "pubDate": "2026-12-16",
+          "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/16/danish-discount-retailer-normal-taps-yabie-mobile-pos-software-across-1100-stores-and-15-countries",
+          "sourceName": "Retail Technology Innovation Hub"
+        }
+      ]
+    },
+    "majorCompanies": [
+      {
+        "title": "타깃, '10년 만의 최대 매장 혁신'…판매 공간 40% 이상 재구성·센터스토어 식료품 절반 재배치",
+        "summary": "• 타깃이 10년 만의 최대 규모 매장 혁신을 발표, 지금까지 매장 판매 공간의 40% 이상을 새로운 구역으로 전환하고 100만 시간 이상을 투입했다.\n• 식품 부문에서는 10여 년 만의 최대 변화로 센터스토어 식료품 구색의 절반을 재구성하고 신선·베이커리·스낵 공간을 확대했다.\n• 600개 이상 매장에 90개 글로벌 브랜드 1,600여 개 상품의 새 뷰티 공간, 1,600여 개점에 '팬 숍', 200여 개점에 '베이비 부티크'를 도입했다.\n• 전용 집기·사이니지로 탐색성을 높이고, 식료품 직원 유니폼도 바꿔 고객 응대를 강화했다.",
+        "implications": "[🟢 기회] 대규모 플래노그램 재구성은 셸프 가격표 전면 교체 시점이다. [⚡ 액션] 타깃은 이미 ESL을 확대 중인 만큼, SOLUM은 리셋 주기에 맞춘 셸프 레일·ESL 일괄 교체 및 재고·플래노그램 연동 기능으로 추가 점포 수주를 공략해야 한다.",
+        "imageUrl": "https://eu-images.contentstack.com/v3/assets/blt58a1f8f560a1ab0e/blt619c149567193b2e/6b218c4e9d42ba2fa13e8f86/The_front_of_a_Target_store.png?disable=upscale&width=1200&height=630&fit=crop",
+        "pubDate": "2026-12-15",
+        "sourceUrl": "https://www.supermarketnews.com/grocery-operations/target-continues-to-evolve-its-grocery-section",
+        "sourceName": "Supermarket News"
+      },
+      {
+        "title": "월마트, 네이버후드 마켓 '4주 래피드 리모델' 2026년 25개점 이상 완료…2027년에도 지속",
+        "summary": "• 월마트가 미국 네이버후드 마켓(평균 약 4만 ft²) 포맷의 4주 단기 리모델을 2026년 25개점 이상 완료했다.\n• 리모델에는 브랜딩·사이니지 교체, LED 조명, 통로 확장, 온라인 식료품 서비스 업그레이드 등이 포함되며, 공사 기간 중 약국·주유소는 대체로 운영을 유지한다.\n• 월마트는 10월 말 기준 676개 네이버후드 마켓을 운영 중이며, 2027년에도 프로그램을 이어갈 계획이다(규모 미공개).\n• 월마트는 연말까지 전 매장 디지털 셸프 라벨(DSL) 전환을 진행 중이어서 소형 포맷 현대화와 맞물린다.",
+        "implications": "[🔵 트렌드] 월마트가 소형 포맷까지 '빠른 리모델'로 매장 경험을 표준화하고 있다. [⚡ 액션] 단기 리모델 모델은 '설치 속도'가 핵심이므로, SOLUM은 美 유통사 대상으로 ESL 대량 설치·전환 리드타임 단축 역량(현장 설치 파트너·자동 페어링)을 강조해야 한다.",
+        "imageUrl": "https://imgproxy.divecdn.com/docchog7L4B-dz5ex7SpLAOu7bbIrnaUPQY4VYf0MT0/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9XYWxtYXJ0X3N0b3JlX2Zyb250X2R1cmluZ19hX3N0b3JlX3JlbW9kZWwuanBn.webp",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
+        "sourceName": "Retail Dive"
+      },
+      {
+        "title": "샘스클럽 커넥트, 매장 내 '인클럽 쇼케이스 미디어'·메타 리타기팅 출시…파일럿서 매출 15%↑·장바구니 83%↑",
+        "summary": "• 월마트 산하 샘스클럽의 리테일 미디어 네트워크 '샘스클럽 커넥트'가 매장 고객 동선 핵심 구역에 영상과 상품 진열을 결합한 'In-Club Showcase Media'를 출시했다.\n• 시용 유도·사용법 시연·연관 상품 페어링 등 5개 포맷으로 구성되며, 일부 식품 쇼케이스는 시식도 제공한다.\n• 세제 브랜드 파일럿에서 매출 15% 상승, 장바구니 규모 83% 증가를 기록했으며, 2027년 초부터 더 많은 클럽에서 대조군 비교로 증분 효과를 측정한다.\n• 동시에 페이스북·인스타그램에서 회원 대상 오프사이트 리타기팅도 제공한다(인클럽 매출의 약 33%가 전년 미구매 브랜드).",
+        "implications": "[🔵 트렌드] 인스토어 리테일 미디어가 '측정 가능한 증분 효과' 중심으로 진화 중이다. [🟢 기회] SOLUM은 ESL·셸프 디스플레이를 쇼케이스 미디어와 연동한 '선반 단위 캠페인 측정' 솔루션을 월마트 계열 RMN 생태계에 제안할 수 있다.",
+        "imageUrl": "https://theshelbyreport.com/wp-content/uploads/2026/12/Sams-Club-showcase-media-lead-e1797438612368.webp",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://theshelbyreport.com/2026/12/16/sams-club-connect-adds-in-club-video-showcases-meta-retargeting-for-advertisers/",
+        "sourceName": "The Shelby Report"
+      },
+      {
+        "title": "달러제너럴 미디어 네트워크, 빅해피와 제휴…2.1만 개 매장 인근 3D 디지털옥외광고(DOOH)로 리테일 미디어 확장",
+        "summary": "• 달러제너럴 미디어 네트워크(DGMN)가 빅해피(Big Happy)와 제휴해 2만 1,000여 개 달러제너럴 매장 인근 스크린에 시네마틱 3D DOOH 캠페인을 송출한다.\n• 매장 방문 전 단계에서 브랜드 인지도를 높이고, 달러제너럴·빅해피의 매출·방문 측정으로 오프사이트 투자의 성과를 검증한다.\n• 광고주는 빅해피의 전국 100만 개 이상 DOOH 스크린 네트워크로 캠페인을 확장할 수 있으며, 3D 광고 제작은 평균 21일 이내다.\n• 매장 내 미디어 중심이던 DGMN이 매장 밖 스크린까지 아우르는 풀퍼널 전략으로 확장하는 신호다.",
+        "implications": "[🔵 트렌드] 소형 할인점 RMN이 '매장 안→매장 밖'으로 확장하며 매장 내 접점의 측정·연결 가치가 커진다. [🟢 기회] SOLUM은 DOOH→매장 셸프(ESL 강조 표시·플래시)로 이어지는 캠페인 연속성 시나리오를 달러제너럴 등 소형 포맷 유통사에 제안할 수 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32480/Dollar-General.jpeg",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/16/dollar-general-media-network-enlists-big-happy-for-cinematic-3d-digital-out-of-home-campaigns-push",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "까르푸, 전 상품 '유카(Yuka) 점수' 온라인 표시 통보…전자가격표에 가격과 함께 표시하는 매장 확대도 거론",
+        "summary": "• 알렉상드르 봉파르 까르푸 CEO가 12월 8일 전 공급사에 서한을 보내, 브랜드 동의 여부와 관계없이 온라인몰의 모든 상품에 유카(식품 성분 평가 앱) 점수를 표시하겠다고 통보했다(유통 전문가 올리비에 도베르 보도).\n• 지금까지 유카 점수는 까르푸 PB 상품에만 표시돼 왔다.\n• 도베르는 향후 매장 전자가격표(ESL)에 가격 옆으로 유카 점수를 표시하는 것도 기술적으로 가능하다며 오프라인 확대 가능성을 언급했다.\n• 다만 현재 공급사 통보는 온라인몰에 한정되며, 매장 표시 일정은 제시되지 않았다.",
+        "implications": "[🟢 기회] ESL이 가격 외 '영양·건강 점수' 정보 채널로 확장되는 사례다. [⚡ 액션] SOLUM은 Nutri-Score·제3자 점수(유카 등)를 ESL 템플릿에 API로 실시간 반영하는 기능을 프랑스·유럽 고객에 데모로 제시할 필요가 있다.",
+        "imageUrl": "https://media-mcetv.ouest-france.fr/wp-content/uploads/2026/12/carrefour-note-yuka-magasin-rayons.jpg",
+        "pubDate": "2026-12-15",
+        "sourceUrl": "https://mcetv.ouest-france.fr/2026/carrefour-note-yuka-magasin-rayons/",
+        "sourceName": "MCE TV (Ouest-France)"
+      },
+      {
+        "title": "테스코, 윙(Wing)과 英 랭커셔 촐리서 드론 식료품 배송 시범 준비",
+        "summary": "• 테스코가 알파벳 계열 드론 배송 기업 윙과 손잡고 랭커셔 촐리에서 드론 식료품 배송 시범을 진행한다고 발표했다.\n• 소량 주문을 고객 집까지 빠르게 배송할 수 있는지 실제 식료품 환경에서 검증하는 것이 목적이다.\n• 테스코 그룹 혁신 책임자는 '소량 상품이 급히 필요한 고객을 위한 또 하나의 유연한 옵션'이라고 설명했다.\n• 윙은 미국에서 월마트와 대규모 드론 배송을 확대 중이며, 이번 제휴로 영국 시장에 본격 진출한다.",
+        "implications": "[🔵 트렌드] 매장이 퀵커머스·드론 배송의 '전진 거점'이 되면서 매장 내 피킹 효율이 중요해진다. [🟢 기회] SOLUM은 ESL 플래시 기반 '픽투라이트(pick-to-light)'로 매장 피킹 속도를 높이는 기능을 테스코 등 영국 고객에 제안할 수 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32489/Tesco.jpg",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/16/tesco-preps-wing-powered-drone-grocery-delivery-trial-in-chorley-lancashire",
+        "sourceName": "Retail Technology Innovation Hub"
+      },
+      {
+        "title": "아마존 '아마존 나우' 30분 배송, 美 300개 이상 도시로 확대…소형 거점 기반 신선식품 24시간 배송",
+        "summary": "• 아마존의 30분 배송 서비스 '아마존 나우'가 LA·시카고·휴스턴·마이애미·워싱턴DC 등 300개 이상 도시로 확대됐다.\n• 고객 생활권 인근 소형 시설 네트워크로 운영되며, 대부분 지역에서 신선 농산물·유제품·베이커리 등 수천 개 품목을 24시간 주문할 수 있다.\n• 연말까지 프라임 회원은 25달러 이상 무료, 2027년부터는 건당 3.99달러(비회원 13.99달러)다.\n• 불과 1주일 전 신선식품 당일배송을 3,000개 이상 도시로 넓힌 데 이은 공세로, 오프라인 식료품점과의 즉시배송 경쟁이 격화되고 있다.",
+        "implications": "[🔴 위협] 초고속 배송 확대는 오프라인 식료품점의 객수 압박 요인이다. [🟢 기회] 대응 차원에서 유통사의 매장 기반 풀필먼트 투자(피킹·재고 정확도)가 늘어날 것이므로, SOLUM은 ESL+재고 정확도 솔루션을 '매장=마이크로 풀필먼트 센터' 관점으로 포지셔닝해야 한다.",
+        "imageUrl": "https://imgproxy.divecdn.com/r8KrjrWkkBR6IHMz1EAau0QkuIzXdN0cKuIp5QvT80I/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hYm91dC1hbWF6b24taGVyby1hbWF6b24tbm93LWV4cGFuc2lvbi1hbWF6b24tbmV3cy13bC0yMDI2MTIxNC5qcGc=.webp",
+        "pubDate": "2026-12-15",
+        "sourceUrl": "https://www.grocerydive.com/news/amazon-now-rapid-30-minute-delivery-expansion/877306/",
+        "sourceName": "Grocery Dive"
+      },
+      {
+        "title": "앨버트슨스, 구글 제미나이 기반 '에이전틱 AI 약국 비서' 약 1,600개 매장 약국으로 확대",
+        "summary": "• 앨버트슨스가 구글 클라우드 제미나이로 개발한 에이전틱 AI 약국 비서를 이달 말까지 전국 약 1,600개 매장 내 약국으로 확대한다.\n• 고객은 처방 상태 확인, 리필 관리, 매장·약국 운영시간 확인 등을 AI로 처리할 수 있으며, 약사는 대면 진료 서비스에 더 많은 시간을 쓸 수 있다.\n• 앨버트슨스·세이프웨이·주얼오스코·본스·애크미 등 여러 배너에 적용된다.\n• 앨버트슨스는 구글 AI 모드·제미나이 앱 연동(UCP), AI 품질관리 도구 등 전사적 AI 통합을 추진 중이다.",
+        "implications": "[🔵 트렌드] 美 대형 식료품 체인이 에이전틱 AI를 매장 운영 전반으로 확장하고 있다. [🟢 기회] SOLUM은 AI 에이전트가 ESL·재고 데이터를 호출해 매장 작업을 지시하는 'AI 에이전트용 셸프 데이터 API'를 앨버트슨스 등 고객의 AI 로드맵에 연결할 수 있다.",
+        "imageUrl": "https://storage.ghost.io/c/d5/56/d5565e70-3c67-4547-9c79-7758ce6fc700/content/images/2026/12/albertsons-fall-issue.jpg",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://massmarketretailers.com/albertsons-expands-ai-powered-pharmacy-assistant-to-1-600-locations-nationwide/",
+        "sourceName": "Mass Market Retailers"
+      }
+    ],
+    "solutionProviders": [
+      {
+        "title": "뷰전(Vusion)·렐렉스(Relex), AIoT 실시간 셸프 데이터와 AI 수요예측·보충 결합…유통사 2곳서 실매장 시범",
+        "summary": "• 뷰전과 렐렉스가 협력을 강화해, 뷰전 AIoT 플랫폼(스마트 라벨·컴퓨터 비전·센서)이 수집한 실시간 셸프 데이터를 렐렉스의 AI 수요예측·보충·구색 계획 기능에 직접 연결한다.\n• 빈 진열대나 진열 문제를 감지해 기간계 재고와 대조함으로써 재고 정확도를 높이고, 보충·플래노그램 조정 등 시정 조치를 제안한다.\n• 현재 이름이 공개되지 않은 유통사 2곳이 실매장 운영에서 공동 적용을 시범 중이며, 양사 공통 고객으로 dm·오샹·리들·에데카·M&S가 거론된다.\n• 티에리 가두 뷰전 CEO는 'AI가 물리적 매장을 이해하고 그 안에서 행동하게 하는 인프라를 구축 중'이라고 밝혔다.",
+        "implications": "[🔴 위협] 뷰전이 ESL 인프라를 '매장 AI의 데이터 레이어'로 포지셔닝하며 렐렉스 같은 계획 솔루션과 묶어 락인을 강화하고 있다. [⚡ 액션] SOLUM은 렐렉스·블루욘더 등 수요예측 벤더와 셸프 데이터 연동 파트너십을 조속히 공식화하고, NRF 2027에서 HaLow 얼라이언스와 함께 '오픈 데이터 레이어' 메시지로 대응해야 한다.",
+        "imageUrl": "https://retail-optimiser.de/wp-content/uploads/2026/12/controle_rayon_sur_terminal_portable_1024.jpeg",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://retail-optimiser.de/en/vusion-and-relex-aim-to-jointly-unlock-new-potential-for-ai-in-retail/",
+        "sourceName": "Retail Optimiser"
+      },
+      {
+        "title": "A2Z 커스투메이트, 4분기 매출 가이던스 2,400만~2,500만 달러로 상향…스마트카트 누적 목표 2.2만 대·2027년 1분기 해외 진출",
+        "summary": "• 스마트카트 기업 A2Z 커스투메이트가 4분기 매출 전망을 2,400만~2,500만 달러로 제시했다(3분기 1,090만 달러).\n• 연말까지 누적 1만 대 스마트카트 납품을 달성할 계획이며, 수주 확대에 따라 누적 납품 목표를 1만 9,000대에서 2만 2,000대로 상향했다.\n• 2027년 1분기부터 신규 해외 유통사에 스마트카트를 공급하며 국제 확장을 본격화한다(중남미 확대 보도).\n• 회사는 생산·배치 역량 투자와 유통 파트너 관계 확대가 성장을 견인했다고 설명했다.",
+        "implications": "[🔵 트렌드] 스마트카트가 리테일 미디어·셀프 계산을 결합한 매장 디바이스로 빠르게 규모화되고 있다. [🟢 기회] SOLUM은 HaLow 얼라이언스(KwikKart 등 카트 업체 포함)를 활용해 스마트카트-ESL 위치·프로모션 연동을 차별화 포인트로 삼을 수 있다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/a2z-cust2mate-advances-international-expansion-and-increases-fourth-quarter-outlook-302969210.html",
+        "sourceName": "PR Newswire"
+      },
+      {
+        "title": "에버신(Everseen), '통합 비전 AI 플랫폼' 출시…계산대 손실방지를 매장 전체 가시성으로 확장",
+        "summary": "• 셀프계산대 손실방지 비전 AI 기업 에버신이 계산대 너머 매장 전체의 활동을 연결해 손실 원인을 파악·대응하는 'Unified Vision AI Platform'을 출시했다.\n• 1만 개 이상 매장의 데이터로 학습했으며, 현재 파일럿 가능하고 2026년 말 고객 2곳에서 가동, 2027년 2분기 말 정식 출시 예정이다.\n• 조 화이트 CEO는 '계산대 손실이라는 가장 어려운 문제를 해결한 방식으로 매장 나머지 영역에 접근한다'고 밝혔다.\n• NRF 2027(부스 #6203)에서 공개되며, 에버신은 2026 RTIH 리테일 테크 Hot 100 1위 기업이다.",
+        "implications": "[🔵 트렌드] 매장 비전 AI가 손실방지→매장 운영 전반으로 확장되며 셸프 데이터 경쟁이 치열해진다. [⚡ 액션] SOLUM은 자사 셸프 카메라·ESL 데이터와 에버신 같은 비전 플랫폼 간 연동 가능성을 검토해 '경쟁 아닌 연동' 포지션을 확보할 필요가 있다.",
+        "imageUrl": "https://storage.googleapis.com/rtih-storage/32478/Everseen-NRF-27.jpg",
+        "pubDate": "2026-12-15",
+        "sourceUrl": "https://retailtechinnovationhub.com/home/2026/12/15/2026-rtih-retail-technology-hot-100-list-star-everseen-launches-unified-vision-ai-platform",
+        "sourceName": "Retail Technology Innovation Hub"
+      }
+    ],
+    "technology": [
+      {
+        "title": "E Ink 美 사업 총괄 '진화하는 ESL로 매장 통로가 리테일 미디어의 차세대 전선'…2027년 커넥티드 스토어 전망",
+        "summary": "• 프로그레시브 그로서가 E Ink 미국 지역사업부 책임자 브라이언 찬과 2027년 커넥티드 스토어·디지털 매장 인프라를 주제로 인터뷰했다.\n• 찬은 2027년 이후 커넥티드 식료품점이 쇼핑객에게 더 유용해지고 직원에게 고객 응대 시간을 돌려주는 방향으로 진화하며, ESL이 그 핵심이라고 밝혔다.\n• 쇼핑객 측면에서는 더 명확한 상품 정보와 눈에 띄는 프로모션 표시가 가능해져, 물리적 통로가 리테일 미디어의 새 접점이 된다는 관점을 제시했다.\n• 전자종이 원천 공급사가 리테일 미디어 활용을 직접 강조하며 컬러 ESL 수요를 견인하는 모습이다. *(검색 스니펫 기반)*",
+        "implications": "[🟢 기회] 패널 공급사까지 'ESL=인스토어 미디어'를 내세우는 만큼 컬러 ESL(Spectra 6 등) 전환 수요가 커질 전망이다. [⚡ 액션] SOLUM은 E Ink와 공동 마케팅으로 컬러 ESL 기반 셸프 광고 성과 사례를 2027년 초 美 식료품 채널에 확산해야 한다.",
+        "imageUrl": "",
+        "pubDate": "2026-12-14",
+        "sourceUrl": "https://progressivegrocer.com/esls-evolve-physical-aisles-become-next-frontier-retail-media",
+        "sourceName": "Progressive Grocer"
+      },
+      {
+        "title": "E Ink, AUO 린커우 부지 약 27.4억 대만달러에 매입…전자종이 연구개발·생산 거점 확보",
+        "summary": "• 대만 디스플레이 기업 AUO가 신베이시 린커우 부지를 전자종이 공급사 E Ink에 약 27억 4,000만 대만달러(약 8,293만 달러)에 매각하기로 했다.\n• E Ink는 SiPix 인수 이후 10여 년간 해당 부지 일부를 임차해 왔으며, 거래 완료 시 기존 공장과 인접 유휴부지를 포함해 약 1만 3,710㎡를 소유하게 된다.\n• E Ink는 이를 장기 연구개발·생산 기반으로 활용할 계획이다.\n• AUO는 TSMC·ASE·웨스턴디지털 등에 공장을 매각하는 자산 재편을 이번 거래로 마무리한다.",
+        "implications": "[🔵 트렌드] ESL 핵심 소재 공급사 E Ink가 대만 내 R&D·생산 거점을 자산화하며 장기 공급 능력을 강화하고 있다. [⚡ 액션] SOLUM은 차세대 컬러·저전력 패널 로드맵과 장기 공급 물량 협의를 E Ink와 조기에 진행해 2027년 대형 롤아웃 수요에 대비해야 한다.",
+        "imageUrl": "https://img.taipeitimes.com/images/2026/12/15/p09-261215-aa2.jpg",
+        "pubDate": "2026-12-15",
+        "sourceUrl": "https://www.taipeitimes.com/News/biz/archives/2026/12/15/2003869464",
+        "sourceName": "Taipei Times"
+      },
+      {
+        "title": "아마존, 美 텍사스서 배송기사 보조 로봇 시험…리브(Rivr) 인수 후 라스트마일 자동화 확대",
+        "summary": "• 아마존이 텍사스에서 배송차량에서 현관까지 소포를 옮기는 등 배송기사를 보조하는 로봇을 시험 중이다.\n• 올해 인수한 로보틱스 기업 리브(Rivr)의 기술로, 리브는 2025년 오스틴 시범에서 약 95%의 배송 성공률을 기록한 바 있다.\n• 아마존은 계단·보도 등 변화하는 실외 환경 주행이 '상당한 기술 과제'라며 초기 개발 단계임을 강조했다(2022년 자율배송 로봇 Scout 시험은 중단).\n• 아마존은 배송기사용 스마트 안경 수천 대 보급 등 라스트마일 혁신을 연이어 확대하고 있다.",
+        "implications": "[🔵 트렌드] 물리적 AI·로봇이 물류에서 매장·라스트마일로 확산 중이다(인접 트렌드). [🟢 기회] 매장 내 로봇 운용이 늘수록 셸프 위치·상태 데이터를 제공하는 ESL 인프라의 가치가 커지므로, SOLUM은 로봇 내비게이션용 셸프 위치 데이터 연동을 로드맵에 반영할 수 있다.",
+        "imageUrl": "https://imgproxy.divecdn.com/L47ha9cT0vYYsuiJR4t5BT4kNKzh-FkukApxbrie2iM/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hbWF6b25yb2JvdC5qcGc=.webp",
+        "pubDate": "2026-12-16",
+        "sourceUrl": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+        "sourceName": "Retail Dive"
+      }
+    ]
   }
 }
